@@ -1,19 +1,77 @@
-# Week 12 – AI & Ecology
+# Week 12, Make #11: AI & Ecology
+
+**Track:** *Track A: Carbon Footprint Visualization*  
+**Format:** Research Infographic & Comparative Environmental Dossier  
+**Author:** Isabel Tse (DH 101)  
+**Theme:** Carbon Footprint, Datacenter Power, GPT-3 Training Emissions, and Systemic Climate Accountability
+
+---
 
 ## The Artifact
-Describe or embed your artifact here.
-Include images, links, or media as appropriate.
 
-## Process Notes
-How did you make this?
-What tools did you use?
-What decisions did you make?
+![Make 11: AI & Ecology - Carbon Footprint Infographic comparing GPT-3 training emissions (~522 tons CO2) to flights, household energy, urban trees, and national footprints](../assets/images/week12-carbon-footprint.png)
 
-## Reflection
-Respond to this week’s reflection prompt in 200–300 words.
+### Key Infographic Comparisons: GPT-3 Training = ~522 Tons of CO2
+How does the carbon emissions produced by a single GPT-3 training run compare to everyday metrics?
 
-## Attribution & AI Use
-- Tools used:
-- AI prompts (summary):
-- What AI generated:
-- What you changed or decided:
+1. ✈️ **Flights:** For one single training run of GPT-3 (~522 tons CO2), the emissions equal approximately **560 passenger flights from New York City to London**.
+2. 🏡 **Households:** The average U.S. household emits ~48 metric tons of CO2 per year. One GPT-3 training run produces the equivalent of **11.5 years of an average American household's total emissions**.
+3. 🌳 **Trees:** The EPA estimates that an urban tree grown for 10 years absorbs ~0.060 metric tons of CO2. It would require **9,200 urban trees grown for a decade** to sequester the 522 tons of CO2 emitted from that single training run.
+4. 🌍 **Countries:** Annually, AI systems have a projected carbon footprint of up to **102.6 million metric tons (Mt) of CO2**—roughly equivalent to the entire annual emissions of mid-sized nations such as **Colombia** or **Nigeria**.
+
+---
+
+## My Research
+
+AI has environmental consequences that are often overlooked because people mainly experience it through screens and online applications. My research focuses on the carbon emissions and electricity required to train and operate AI models. My research also showed that estimating AI’s environmental impact is difficult because companies do not always disclose complete information about their energy consumption. Therefore, many of the numbers used to measure AI’s environmental footprint are estimates rather than exact measures.
+
+---
+
+## Research Documentation
+
+For this project, I researched the environmental impact of artificial intelligence, focusing on the carbon emissions and electricity required to train AI models. I used several sources, including an article published this year, “How Much Electricity Does AI Consume?”, which explains that AI accounts for approximately 0.5% of global electricity consumption in 2025. I also used an article called “How Much Energy Does AI Use?” to understand the difference between energy needed to train AI models and energy required for individual requests. 
+
+Another important source was the ML CO2 Calculator from GitHub, which demonstrates how carbon emissions depend on computer hardware, and the electricity source. To make the information easier to understand, I used the University of Michigan’s 2025 carbon footprint factsheet to see the estimates on what average households produce in terms of energy and I compared it to how much energy is used to train GPT-3 models. 
+
+The hardest information to find was the exact carbon footprint per AI request. This is because estimates vary depending on the models and companies don’t always disclose their energy consumption. There are also several uncertainties because the exact environmental impact of AI is difficult to measure. Carbon emissions also vary depending on locations and energy sources, and technology companies make it difficult to calculate emissions accurately. Additionally, carbon emissions do not represent the entire environmental impact of AI. Lastly, AI technology is constantly changing and improving (meaning more energy usage). 
+
+Overall, my research showed me that AI has environmental costs beyond what users see on their screens.
+
+---
+
+## Artist Statement
+
+For my project, I focused on the carbon emissions produced by artificial intelligence. The environmental cost that concerns me the most is the amount of electricity required to operate AI systems and the increasing demand placed on data centers. I think this is important because AI is becoming a normal part of everyday life, but most people don’t consider the physical resources required to make it work. 
+
+One of my main creative decisions was using comparisons to make large amounts of carbon emissions easier to understand. I compared the amount of carbon dioxide emissions it takes to train one GPT-3 model to household emissions, airplane flights, and even trees. I wanted viewers to understand the scale of the environmental impact rather than just look at the numbers and think “oh, that’s a lot”. 
+
+I believe AI can become more sustainable, but that means companies need to develop more energy-efficient models, use renewable energy, and become more transparent about their environmental impact. Governments should also establish environmental standards that encourage companies to reduce emissions. This ties to personal responsibility as well. As an AI user myself, I need to be more conscious of when and why I use the technology. And I don’t think completely avoiding AI is necessary because it can be useful for education and creativity. However, people should understand that digital technology still has environmental consequences.
+
+---
+
+## Personal Reflection: Everyday AI Use
+
+I find that I use AI to help simplify and explain assignments or terms to me. On average, I probably go into an AI search engine 5-6 times a week. The amount of energy I use is equivalent to the amount of electricity used if I run a microwave for ~20 seconds or keep a 10watt LED light bulb on for about 10 minutes. 
+
+I am willing to start resorting to Google instead of an AI chatbot for things as simple as asking for definitions of words and phrases. This could save about half the energy I currently use. 
+
+Something I cannot change is probably asking the chatbot to simplify assignments for me to understand. At this point, the chatbot knows how to explain things to me for my own personal understanding, and because it is a useful and helpful tool for me and this is something that the Google search engine cannot do, I won’t change this part of my AI usage.
+
+---
+
+## Systemic vs. Individual Action
+
+Individuals can change the way they use AI and learn to use it in a way where it acts as a tool. Currently, people use it to do simple things and even input unnecessary prompts. Individuals should start using it for things that regular search engines/technology can’t do. 
+
+Except, individuals cannot do it all themselves. I think that the main reason AI is overused is because people don’t know the impact it has. There needs to be a systemic change. This can include putting educating pop-ups on the AI pages themselves. This way, users can understand the effect that their usage has on the planet and technology. This change would make people more mindful about AI use since it forces people to have knowledge on the topic. AI companies are responsible for their product.
+
+---
+
+## Data Sources & Attributions
+* Hannah Ritchie, *“AI & Electricity 2025”* ([Substack](https://hannahritchie.substack.com/p/ai-electricity-2025))
+* Layer3Labs, *“How Much Energy Does AI Use?”* ([Guide](https://www.layer3labs.io/guides/how-much-energy-does-ai-use))
+* ML CO2 Impact Calculator: Sasha Luccioni et al. ([GitHub](https://mlco2.github.io/impact/))
+* Advanced Science News, *“Calculating the True Environmental Costs of AI”* ([Article](https://www.advancedsciencenews.com/calculating-the-true-environmental-costs-of-ai/))
+* Nature, *“The Carbon Footprint of AI Computation”* ([Nature s41598-024-54271-x](https://www.nature.com/articles/s41598-024-54271-x))
+* University of Michigan Center for Sustainable Systems, *“2025 Carbon Footprint Factsheet”* ([Factsheet CSS09-05](https://css.umich.edu/sites/default/files/2025-09/CSS09-05_0.pdf))
+* U.S. Environmental Protection Agency (EPA), *“Greenhouse Gas Equivalencies Calculator Revision History”* ([EPA Calculator](https://www.epa.gov/energy/greenhouse-gas-equivalencies-calculator-revision-history))

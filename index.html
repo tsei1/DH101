@@ -142,21 +142,53 @@
 
         <div class="summary-card summary-card-feature">
           <div class="summary-card-header">
-            <span class="week-pill">Week 05</span>
-            <span class="mini-tag">Make #4</span>
+            <span class="week-pill">Week 12</span>
+            <span class="mini-tag">Make #11</span>
           </div>
-          <h2 class="summary-card-title">GIF and Remix Culture</h2>
+          <h2 class="summary-card-title">AI &amp; Ecology: Carbon Footprint</h2>
           <p class="summary-card-desc">
-            Explore “Outta there!” and the Week 5 reflection on looping media, remix, and authorship.
+            Visualizing the environmental impact of AI: GPT-3 training (~522 tons CO2) compared to 560 transatlantic flights, 11.5 household years, and 9,200 urban trees.
           </p>
-          <a class="summary-card-link" href="#makes/week05">View the make →</a>
-          <a class="summary-card-link" href="#reflections/week05">Read the reflection →</a>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a class="summary-card-link" href="#makes/week12">View Infographic →</a>
+            <a class="summary-card-link" href="#reflections/week12">Read Reflection →</a>
+          </div>
+        </div>
+
+        <div class="summary-card summary-card-feature">
+          <div class="summary-card-header">
+            <span class="week-pill">Week 11</span>
+            <span class="mini-tag">Make #10</span>
+          </div>
+          <h2 class="summary-card-title">AI &amp; Labor: Content Moderation</h2>
+          <p class="summary-card-desc">
+            Investigating the hidden human workforce behind platform safety: outsourced 3rd-party contracts, strict NDAs, psychological trauma, and corporate revenue disparity.
+          </p>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a class="summary-card-link" href="#makes/week11">View Dossier →</a>
+            <a class="summary-card-link" href="#reflections/week11">Read Reflection →</a>
+          </div>
+        </div>
+
+        <div class="summary-card summary-card-feature">
+          <div class="summary-card-header">
+            <span class="week-pill">Week 10</span>
+            <span class="mini-tag">Make #9</span>
+          </div>
+          <h2 class="summary-card-title">Games &amp; Play: The Prompt Engineer</h2>
+          <p class="summary-card-desc">
+            "the perfect lyrics" — An interactive branching Twine game exploring the friction, misinterpretations, and co-authorship of prompting AI for 120bpm song lyrics.
+          </p>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a class="summary-card-link" href="#makes/week10">Play Twine Game →</a>
+            <a class="summary-card-link" href="#reflections/week10">Read Reflection →</a>
+          </div>
         </div>
 
         <div class="summary-card" data-navigate="how-i-use-ai">
           <div class="summary-card-header">
             <span class="week-pill">Methodology</span>
-            <span class="mini-tag">Interactive Log</span>
+            <span class="mini-tag">Auditable Log</span>
           </div>
           <h2 class="summary-card-title">How I Use AI</h2>
           <p class="summary-card-desc">
@@ -172,7 +204,7 @@
           </div>
           <h2 class="summary-card-title">Curriculum Vitae</h2>
           <p class="summary-card-desc">
-            Academic coursework, research interests in human-AI interaction, technical tools (Python, Voyant, Gephi, web technologies), and project history.
+            Academic coursework, research interests in human-AI interaction, technical tools (Python, Voyant, Gephi, web technologies), and studio project history.
           </p>
           <span class="summary-card-link">View CV →</span>
         </div>
@@ -202,6 +234,11 @@
         <div class="chip-filters" id="makes-filter-chips">
           <!-- Dynamically populated by app.js -->
         </div>
+      </div>
+
+      <!-- Quick Week Jump Bar -->
+      <div class="week-jump-bar" id="makes-week-jump-bar" aria-label="Quick jump by week">
+        <!-- Dynamically populated by app.js -->
       </div>
 
       <!-- Cards Grid -->
@@ -257,6 +294,11 @@
           </svg>
           <input type="text" id="reflections-search-input" class="search-input" placeholder="Search reflections by topic, prompt, or insight...">
         </div>
+      </div>
+
+      <!-- Quick Week Jump Bar -->
+      <div class="week-jump-bar" id="reflections-week-jump-bar" aria-label="Quick jump by week">
+        <!-- Dynamically populated by app.js -->
       </div>
 
       <!-- Grid -->
@@ -336,29 +378,62 @@
               </div>
               <div class="cv-item-org">Lead Developer & Researcher</div>
               <p class="cv-item-desc">
-                Architected an accessible, lightweight web portfolio featuring dark mode support, client-side markdown parsing, and zero external build dependencies. Documented 12 laboratory makes, 13 critical reflections, and a transparent AI usage log.
+                Architected an accessible, lightweight web portfolio featuring dark mode support, client-side markdown parsing, and zero external build dependencies. Documented 12 studio makes, 13 critical reflections, and a transparent AI usage log.
               </p>
             </div>
 
             <div class="cv-item">
               <div class="cv-item-header">
-                <span class="cv-item-title">Text & Distant Reading: 19th-Century Novel Corpus</span>
+                <span class="cv-item-title">Make #11: AI & Ecology — Carbon Footprint Visualization</span>
                 <span class="cv-item-date">Spring 2026</span>
               </div>
-              <div class="cv-item-org">Corpus Analysis & Data Cleaning</div>
+              <div class="cv-item-org">Environmental Impact Analysis & Infographic Design</div>
               <p class="cv-item-desc">
-                Developed a Python (NLTK, Pandas) parsing pipeline to clean 25 Project Gutenberg literary texts, mapping semantic density and the co-occurrence of domestic vs. industrial vocabularies across six decades.
+                Investigated the hidden ecological footprint of AI, calculating the carbon emissions of training frontier models (~522 tons CO2 for GPT-3) and designing comparative infographics against 560 transatlantic flights, 11.5 household years, and 9,200 urban trees.
               </p>
             </div>
 
             <div class="cv-item">
               <div class="cv-item-header">
-                <span class="cv-item-title">Networks of Knowledge & AI Power Mapping</span>
+                <span class="cv-item-title">Make #10: AI & Labor — Content Moderation Research Dossier</span>
                 <span class="cv-item-date">Spring 2026</span>
               </div>
-              <div class="cv-item-org">Network Analysis & Gephi Visualization</div>
+              <div class="cv-item-org">Platform Labor & Ethics Research (Canva)</div>
               <p class="cv-item-desc">
-                Synthesized citation and funding networks across 50 landmark machine learning research papers, revealing capital concentration and institutional interlocks.
+                Authored an investigative dossier and presentation on the human moderators behind platform safety, synthesizing NYU Stern and Harvard research on outsourced third-party contracting, strict NDAs, psychological trauma, and corporate revenue disparities.
+              </p>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item-header">
+                <span class="cv-item-title">Make #9: Games & Play — "the perfect lyrics"</span>
+                <span class="cv-item-date">Spring 2026</span>
+              </div>
+              <div class="cv-item-org">Interactive Fiction & Game Design (Twine)</div>
+              <p class="cv-item-desc">
+                Designed an interactive branching narrative game modeling the frictions of prompt engineering and co-authorship when collaborating with AI to produce 120bpm song lyrics.
+              </p>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item-header">
+                <span class="cv-item-title">Make #7: Networks of Knowledge & AI Power Mapping</span>
+                <span class="cv-item-date">Spring 2026</span>
+              </div>
+              <div class="cv-item-org">Interactive Network Analysis (Kumu.io)</div>
+              <p class="cv-item-desc">
+                Mapped planetary AI supply chains across mineral mining in the DRC, chip fabrication, hyperscale datacenters, and affected communities, analyzing power asymmetry through a Data Feminism lens.
+              </p>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item-header">
+                <span class="cv-item-title">Make #5: Distant vs. Close Reading: Voyant Tools & ChatGPT</span>
+                <span class="cv-item-date">Spring 2026</span>
+              </div>
+              <div class="cv-item-org">Corpus Analysis & Generative Hermeneutics</div>
+              <p class="cv-item-desc">
+                Conducted comparative text analysis on Edgar Allan Poe's "A Dream Within a Dream", contrasting statistical word frequencies against generative language model readings.
               </p>
             </div>
           </section>
@@ -530,20 +605,29 @@
     <div class="reader-modal">
       <div class="reader-header">
         <div class="reader-header-info">
-          <span class="week-pill">Reader</span>
+          <span class="week-pill" id="reader-modal-type-pill">Reader</span>
           <h2 id="reader-modal-title" style="font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600;">Document Title</h2>
         </div>
-        <div style="display: flex; gap: 0.5rem;">
+        <div class="reader-header-actions">
+          <div class="reader-nav-group">
+            <button id="reader-modal-prev" class="reader-close-btn" aria-label="Previous item">← Prev</button>
+            <span id="reader-modal-counter" class="reader-counter">1 / 12</span>
+            <button id="reader-modal-next" class="reader-close-btn" aria-label="Next item">Next →</button>
+          </div>
           <button id="reader-modal-copy" class="reader-close-btn">
             Copy Markdown
           </button>
-          <button id="reader-modal-close" class="reader-close-btn" aria-label="Close modal">
+          <button id="reader-modal-close" class="reader-close-btn reader-close-primary" aria-label="Close modal">
             ✕ Close
           </button>
         </div>
       </div>
       <div id="reader-modal-body" class="reader-body">
         <!-- Rendered markdown inserted by app.js -->
+      </div>
+      <div class="reader-footer" id="reader-modal-footer">
+        <div id="reader-modal-crosslink-container"></div>
+        <button id="reader-modal-bottom-close" class="reader-close-btn">Close Reader</button>
       </div>
     </div>
   </div>

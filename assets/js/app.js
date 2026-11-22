@@ -230,14 +230,14 @@
 
         // Sub-routes for deep links (e.g. #makes/week01, #reflections/week03, #pages/about)
         if (primary === 'makes' && sub) {
-          const make = SITE_CONTENT.makes.find(m => m.id === sub || `week${m.weekNumber}` === sub);
+          const make = SITE_CONTENT.makes.find(m => m.id === sub || `week${m.weekNumber}` === sub || `week0${m.weekNumber}` === sub);
           if (make) {
-            ReaderModal.open(`Make: Week ${make.weekNumber} – ${make.title}`, make.markdown);
+            ReaderModal.openItem('make', make, SITE_CONTENT.makes);
           }
         } else if (primary === 'reflections' && sub) {
           const ref = SITE_CONTENT.reflections.find(r => `week${r.weekNumber}` === sub || `week0${r.weekNumber}` === sub);
           if (ref) {
-            ReaderModal.open(`Reflection: Week ${ref.weekNumber}`, ref.markdown);
+            ReaderModal.openItem('reflection', ref, SITE_CONTENT.reflections);
           }
         } else if (primary === 'pages' && sub) {
           PagesManager.selectPage(sub);
@@ -284,21 +284,38 @@
     titleEl: null,
     bodyEl: null,
     copyBtn: null,
+    prevBtn: null,
+    nextBtn: null,
+    counterEl: null,
+    typePillEl: null,
+    crosslinkEl: null,
     currentRawMarkdown: '',
+    currentType: 'make', // 'make' | 'reflection'
+    currentList: [],
+    currentIndex: -1,
 
     init() {
       this.overlay = document.getElementById('reader-modal-overlay');
       this.titleEl = document.getElementById('reader-modal-title');
       this.bodyEl = document.getElementById('reader-modal-body');
       const closeBtn = document.getElementById('reader-modal-close');
+      const bottomCloseBtn = document.getElementById('reader-modal-bottom-close');
       this.copyBtn = document.getElementById('reader-modal-copy');
+      this.prevBtn = document.getElementById('reader-modal-prev');
+      this.nextBtn = document.getElementById('reader-modal-next');
+      this.counterEl = document.getElementById('reader-modal-counter');
+      this.typePillEl = document.getElementById('reader-modal-type-pill');
+      this.crosslinkEl = document.getElementById('reader-modal-crosslink-container');
 
-      if (closeBtn) {
-        closeBtn.addEventListener('click', () => this.close());
+      if (closeBtn) closeBtn.addEventListener('click', () => this.close());
+      if (bottomCloseBtn) bottomCloseBtn.addEventListener('click', () => this.close());
+      if (this.copyBtn) this.copyBtn.addEventListener('click', () => this.copyMarkdown());
+
+      if (this.prevBtn) {
+        this.prevBtn.addEventListener('click', () => this.prevItem());
       }
-
-      if (this.copyBtn) {
-        this.copyBtn.addEventListener('click', () => this.copyMarkdown());
+      if (this.nextBtn) {
+        this.nextBtn.addEventListener('click', () => this.nextItem());
       }
 
       if (this.overlay) {
@@ -310,10 +327,102 @@
       }
 
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && this.overlay && this.overlay.classList.contains('active')) {
+        if (!this.overlay || !this.overlay.classList.contains('active')) return;
+        if (e.key === 'Escape') {
           this.close();
+        } else if (e.key === 'ArrowLeft') {
+          this.prevItem();
+        } else if (e.key === 'ArrowRight') {
+          this.nextItem();
         }
       });
+    },
+
+    openItem(type, item, list) {
+      if (!this.overlay || !item) return;
+      this.currentType = type;
+      this.currentList = (list && list.length) ? list : (type === 'make' ? SITE_CONTENT.makes : SITE_CONTENT.reflections);
+      this.currentIndex = this.currentList.findIndex(x => x === item || x.id === item.id || (type === 'reflection' && x.weekNumber === item.weekNumber));
+      if (this.currentIndex === -1) this.currentIndex = 0;
+
+      const current = this.currentList[this.currentIndex];
+      this.currentRawMarkdown = current.markdown;
+
+      if (this.typePillEl) {
+        this.typePillEl.textContent = type === 'make' 
+          ? `Make · Week ${String(current.weekNumber).padStart(2, '0')}` 
+          : `Reflection · Week ${String(current.weekNumber).padStart(2, '0')}`;
+      }
+
+      const displayTitle = type === 'make'
+        ? `Week ${current.weekNumber}: ${current.title}`
+        : `Week ${current.weekNumber} Reflection: ${current.title}`;
+
+      if (this.titleEl) this.titleEl.textContent = displayTitle;
+
+      if (this.bodyEl) {
+        this.bodyEl.innerHTML = `<div class="markdown-content">${parseMarkdown(current.markdown)}</div>`;
+        this.bodyEl.scrollTop = 0;
+      }
+
+      // Update Prev / Next buttons and counter
+      if (this.counterEl) {
+        this.counterEl.textContent = `${this.currentIndex + 1} / ${this.currentList.length}`;
+      }
+      if (this.prevBtn) {
+        this.prevBtn.disabled = this.currentIndex <= 0;
+      }
+      if (this.nextBtn) {
+        this.nextBtn.disabled = this.currentIndex >= this.currentList.length - 1;
+      }
+
+      // Render Cross-link container
+      if (this.crosslinkEl) {
+        if (type === 'make') {
+          const matchRef = SITE_CONTENT.reflections.find(r => r.weekNumber === current.weekNumber);
+          if (matchRef) {
+            this.crosslinkEl.innerHTML = `
+              <button class="reader-crosslink-btn" id="crosslink-to-reflection">
+                <span>📖 Read Week ${current.weekNumber} Reflection</span>
+                <span style="opacity: 0.8; font-size: 0.78rem;">(${matchRef.title}) →</span>
+              </button>
+            `;
+            const crossBtn = document.getElementById('crosslink-to-reflection');
+            if (crossBtn) {
+              crossBtn.addEventListener('click', () => {
+                NavigationController.switchTab('reflections', false);
+                ReaderModal.openItem('reflection', matchRef, SITE_CONTENT.reflections);
+                window.location.hash = `reflections/week${matchRef.weekNumber}`;
+              });
+            }
+          } else {
+            this.crosslinkEl.innerHTML = '';
+          }
+        } else {
+          const matchMake = SITE_CONTENT.makes.find(m => m.weekNumber === current.weekNumber);
+          if (matchMake) {
+            this.crosslinkEl.innerHTML = `
+              <button class="reader-crosslink-btn" id="crosslink-to-make">
+                <span>🎨 View Week ${current.weekNumber} Studio Make</span>
+                <span style="opacity: 0.8; font-size: 0.78rem;">(${matchMake.title}) →</span>
+              </button>
+            `;
+            const crossBtn = document.getElementById('crosslink-to-make');
+            if (crossBtn) {
+              crossBtn.addEventListener('click', () => {
+                NavigationController.switchTab('makes', false);
+                ReaderModal.openItem('make', matchMake, SITE_CONTENT.makes);
+                window.location.hash = `makes/${matchMake.id}`;
+              });
+            }
+          } else {
+            this.crosslinkEl.innerHTML = '';
+          }
+        }
+      }
+
+      this.overlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
     },
 
     open(title, markdown) {
@@ -322,9 +431,38 @@
       if (this.titleEl) this.titleEl.textContent = title;
       if (this.bodyEl) {
         this.bodyEl.innerHTML = `<div class="markdown-content">${parseMarkdown(markdown)}</div>`;
+        this.bodyEl.scrollTop = 0;
       }
+      if (this.crosslinkEl) this.crosslinkEl.innerHTML = '';
+      if (this.counterEl) this.counterEl.textContent = '';
+      if (this.prevBtn) this.prevBtn.disabled = true;
+      if (this.nextBtn) this.nextBtn.disabled = true;
       this.overlay.classList.add('active');
       document.body.style.overflow = 'hidden';
+    },
+
+    prevItem() {
+      if (this.currentIndex > 0) {
+        const prev = this.currentList[this.currentIndex - 1];
+        this.openItem(this.currentType, prev, this.currentList);
+        if (this.currentType === 'make') {
+          window.location.hash = `makes/${prev.id}`;
+        } else {
+          window.location.hash = `reflections/week${prev.weekNumber}`;
+        }
+      }
+    },
+
+    nextItem() {
+      if (this.currentIndex < this.currentList.length - 1) {
+        const next = this.currentList[this.currentIndex + 1];
+        this.openItem(this.currentType, next, this.currentList);
+        if (this.currentType === 'make') {
+          window.location.hash = `makes/${next.id}`;
+        } else {
+          window.location.hash = `reflections/week${next.weekNumber}`;
+        }
+      }
     },
 
     close() {
@@ -353,9 +491,11 @@
   // --------------------------------------------------------------------------
   const MakesManager = {
     currentCategory: 'All',
+    selectedWeek: 'All',
     searchQuery: '',
 
     init() {
+      this.renderWeekJumpBar();
       this.renderFilterChips();
       this.renderMakes();
 
@@ -366,6 +506,31 @@
           this.renderMakes();
         });
       }
+    },
+
+    renderWeekJumpBar() {
+      const container = document.getElementById('makes-week-jump-bar');
+      if (!container) return;
+
+      const weeks = ['All', ...SITE_CONTENT.makes.map(m => m.weekNumber)];
+      container.innerHTML = `
+        <span class="week-jump-label">Filter Week:</span>
+        ${weeks.map(w => `
+          <button class="week-jump-btn ${String(this.selectedWeek) === String(w) ? 'active' : ''}" data-week="${w}">
+            ${w === 'All' ? 'All Makes' : `W${String(w).padStart(2, '0')}`}
+          </button>
+        `).join('')}
+      `;
+
+      container.querySelectorAll('.week-jump-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const w = btn.getAttribute('data-week');
+          this.selectedWeek = w === 'All' ? 'All' : parseInt(w, 10);
+          container.querySelectorAll('.week-jump-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          this.renderMakes();
+        });
+      });
     },
 
     renderFilterChips() {
@@ -395,6 +560,7 @@
 
       const filtered = SITE_CONTENT.makes.filter(item => {
         const matchesCategory = this.currentCategory === 'All' || item.category === this.currentCategory;
+        const matchesWeek = this.selectedWeek === 'All' || item.weekNumber === this.selectedWeek;
         const query = this.searchQuery;
         const matchesQuery = !query || 
           item.title.toLowerCase().includes(query) ||
@@ -402,47 +568,79 @@
           item.tags.some(t => t.toLowerCase().includes(query)) ||
           item.markdown.toLowerCase().includes(query);
 
-        return matchesCategory && matchesQuery;
+        return matchesCategory && matchesWeek && matchesQuery;
       });
 
       if (filtered.length === 0) {
         container.innerHTML = `
           <div style="grid-column: 1 / -1; text-align: center; padding: 3rem 1rem; color: var(--text-tertiary);">
-            No makes found matching "${this.searchQuery}". Try a different keyword or filter.
+            No makes found matching the selected filters. 
+            <button class="btn btn-secondary" style="margin-left: 0.5rem; display: inline-flex;" id="reset-makes-btn">Reset Filters</button>
           </div>
         `;
+        const resetBtn = document.getElementById('reset-makes-btn');
+        if (resetBtn) {
+          resetBtn.addEventListener('click', () => {
+            this.currentCategory = 'All';
+            this.selectedWeek = 'All';
+            this.searchQuery = '';
+            const searchInput = document.getElementById('makes-search-input');
+            if (searchInput) searchInput.value = '';
+            this.renderWeekJumpBar();
+            this.renderFilterChips();
+            this.renderMakes();
+          });
+        }
         return;
       }
 
-      container.innerHTML = filtered.map(make => `
-        <article class="item-card" data-make-id="${make.id}">
-          <div class="item-card-top">
-            <div class="item-card-meta">
-              <span class="week-pill">Week ${String(make.weekNumber).padStart(2, '0')}</span>
-              <span class="status-badge">${make.category}</span>
+      container.innerHTML = filtered.map(make => {
+        const matchRef = SITE_CONTENT.reflections.find(r => r.weekNumber === make.weekNumber);
+        return `
+          <article class="item-card" data-make-id="${make.id}">
+            <div class="item-card-top">
+              <div class="item-card-meta">
+                <span class="week-pill">Week ${String(make.weekNumber).padStart(2, '0')}</span>
+                <span class="status-badge">${make.category}</span>
+                ${matchRef ? `<button class="item-card-crosslink" data-crosslink-ref="week${make.weekNumber}" title="Read Week ${make.weekNumber} Reflection">Reflection ↗</button>` : ''}
+              </div>
+              <h3 class="item-card-title">${make.title}</h3>
+              <p class="item-card-snippet">${make.summary}</p>
             </div>
-            <h3 class="item-card-title">${make.title}</h3>
-            <p class="item-card-snippet">${make.summary}</p>
-          </div>
-          <div class="item-card-footer">
-            <div class="item-card-tags">
-              ${make.tags.map(tag => `<span class="mini-tag">#${tag}</span>`).join('')}
+            <div class="item-card-footer">
+              <div class="item-card-tags">
+                ${make.tags.map(tag => `<span class="mini-tag">#${tag}</span>`).join('')}
+              </div>
+              <span class="read-more-btn">
+                Read Artifact →
+              </span>
             </div>
-            <span class="read-more-btn">
-              Read Artifact →
-            </span>
-          </div>
-        </article>
-      `).join('');
+          </article>
+        `;
+      }).join('');
 
       // Click to open make in modal
       container.querySelectorAll('.item-card').forEach(card => {
-        card.addEventListener('click', () => {
+        card.addEventListener('click', (e) => {
+          const crossBtn = e.target.closest('[data-crosslink-ref]');
+          if (crossBtn) {
+            e.stopPropagation();
+            const refWeek = crossBtn.getAttribute('data-crosslink-ref');
+            const weekNum = parseInt(refWeek.replace('week', ''), 10);
+            const ref = SITE_CONTENT.reflections.find(r => r.weekNumber === weekNum);
+            if (ref) {
+              NavigationController.switchTab('reflections', false);
+              ReaderModal.openItem('reflection', ref, SITE_CONTENT.reflections);
+              window.location.hash = `reflections/week${ref.weekNumber}`;
+            }
+            return;
+          }
+
           const makeId = card.getAttribute('data-make-id');
           const make = SITE_CONTENT.makes.find(m => m.id === makeId);
           if (make) {
             window.location.hash = `makes/${make.id}`;
-            ReaderModal.open(`Week ${make.weekNumber}: ${make.title}`, make.markdown);
+            ReaderModal.openItem('make', make, SITE_CONTENT.makes);
           }
         });
       });
@@ -477,7 +675,7 @@
         sustainability: {
           title: "Sustainability & Ethics",
           category: "Environmental Framework",
-          markdown: `# Sustainability & Ethics\n\nAs digital humanists engaging with artificial intelligence, we cannot view computation as an abstract, ethereal cloud. Every generative query, neural model training cycle, and algorithmic prediction relies on physical infrastructure: massive data centers, cooling systems, mineral extraction, and thousands of gallons of freshwater.\n\n## The Environmental Cost of Generative AI\n- **Energy & Carbon Intensity**: Large language models consume gigawatt-hours of electrical power during training and inference.\n- **Water Consumption**: Hyperscale server farms require evaporative cooling, often drawing from drought-stressed municipal watersheds.\n- **Hardware Lifecycle & E-Waste**: Specialized AI accelerators fuel mineral extraction (lithium, cobalt) and generate hazardous e-waste.\n\n## Human Labor in the AI Supply Chain\nThe illusion of machine intelligence rests on low-wage workers across the Global South who label training data, verify synthetic outputs, and moderate traumatic content.`
+          markdown: `# Sustainability & Ethics in Digital Humanities\n\nAs digital humanists engaging with artificial intelligence, we cannot view computation as an abstract, ethereal cloud. Every generative query, neural model training cycle, and algorithmic prediction relies on physical infrastructure: massive data centers, cooling systems, mineral extraction, and thousands of gallons of freshwater.\n\n---\n\n## 1. The Environmental Cost of Generative AI\n\nThrough my research in **Make #11 (AI & Ecology: Carbon Footprint Visualization)**, I examined the measurable ecological realities of artificial intelligence:\n\n- **AI Energy Share:** AI systems account for approximately **0.5% of total global electricity consumption in 2025**, with demand escalating rapidly as models grow in parameter scale.\n- **Frontier Training Footprint:** A single training run of a foundation model like GPT-3 produces an estimated **~522 metric tons of CO2**.\n  - ✈️ **560 Flights:** Equivalent to 560 round-trip passenger flights between New York City and London.\n  - 🏡 **11.5 Household Years:** Equivalent to 11.5 continuous years of carbon emissions from an average U.S. household (~48 metric tons/year).\n  - 🌳 **9,200 Ten-Year Urban Trees:** Requiring 9,200 urban trees planted and grown for an entire decade to absorb and sequester that carbon.\n  - 🌍 **National Scale Impact:** Globally, projected AI infrastructure emissions could reach up to **102.6 Mt of CO2 annually**, rivaling the emissions of entire nations like Colombia or Nigeria.\n- **Freshwater & Cooling:** Hyperscale server facilities consume millions of gallons of potable water daily for evaporative cooling, placing severe strain on local municipal watersheds.\n- **Hardware Lifecycle & E-Waste:** Rapid replacement cycles for specialized GPU/TPU accelerators generate hazardous e-waste while driving intense cobalt and lithium mining in vulnerable regions such as the Democratic Republic of the Congo.\n\n---\n\n## 2. Human Labor in the AI Supply Chain\n\nAs investigated in **Make #10 (AI & Labor: Content Moderation)** and **Make #7 (Networks of Knowledge & Power)**, the illusion of automated machine intelligence rests upon an invisible global human workforce:\n\n- **The Reality of Content Moderation:** AI platforms cannot moderate content autonomously; human moderators make thousands of nuanced, high-stakes decisions every day to filter toxicity, violence, and hate speech.\n- **Third-Party Outsourcing & NDAs:** Major tech corporations contract moderation out to third-party firms across the Global South (Kenya, the Philippines, India), isolating workers legally through strict Non-Disclosure Agreements while avoiding direct employment liabilities.\n- **Psychological & Economic Asymmetry:** Front-line moderators endure severe psychological trauma with negligible mental healthcare, earning meager wages while major technology corporations earn tens of billions in profit from safe, advertiser-friendly platforms.\n\n---\n\n## 3. Personal Practices & Systemic Accountability\n\n### My Personal Practice\n- **Evaluating Query Utility:** In my own workflow (averaging 5–6 queries/week), I consciously distinguish between simple factual lookups (which I route to traditional search engines, saving ~50% energy) and complex conceptual explanations or coding assistance, where AI provides unique pedagogical value.\n- **Computational Proportionality:** Prioritizing efficient, targeted tools rather than brute-force generative pipelines.\n\n### The Imperative for Systemic Change\nIndividual restraint alone cannot resolve planetary ecological crises or structural labor exploitation. True digital sustainability requires:\n1. **Interface Transparency:** Mandatory in-app educational disclosures and carbon footprint notifications on AI query interfaces.\n2. **Corporate Disclosure Standards:** Enforceable audits on datacenter water usage, electrical grid draw, and contractor working conditions.\n3. **Transition to Renewable Grids:** Binding regulatory mandates requiring datacenters to run on 100% clean, renewable power.`
         },
         'markdown-guide': {
           title: "Markdown Reference Guide",
@@ -545,9 +743,11 @@
   // Reflections Section Controller
   // --------------------------------------------------------------------------
   const ReflectionsManager = {
+    selectedWeek: 'All',
     searchQuery: '',
 
     init() {
+      this.renderWeekJumpBar();
       this.renderReflections();
 
       const searchInput = document.getElementById('reflections-search-input');
@@ -559,56 +759,111 @@
       }
     },
 
+    renderWeekJumpBar() {
+      const container = document.getElementById('reflections-week-jump-bar');
+      if (!container) return;
+
+      const weeks = ['All', ...SITE_CONTENT.reflections.map(r => r.weekNumber)];
+      container.innerHTML = `
+        <span class="week-jump-label">Filter Week:</span>
+        ${weeks.map(w => `
+          <button class="week-jump-btn ${String(this.selectedWeek) === String(w) ? 'active' : ''}" data-week="${w}">
+            ${w === 'All' ? 'All Weeks' : `W${String(w).padStart(2, '0')}`}
+          </button>
+        `).join('')}
+      `;
+
+      container.querySelectorAll('.week-jump-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const w = btn.getAttribute('data-week');
+          this.selectedWeek = w === 'All' ? 'All' : parseInt(w, 10);
+          container.querySelectorAll('.week-jump-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          this.renderReflections();
+        });
+      });
+    },
+
     renderReflections() {
       const container = document.getElementById('reflections-grid');
       if (!container) return;
 
       const filtered = SITE_CONTENT.reflections.filter(item => {
+        const matchesWeek = this.selectedWeek === 'All' || item.weekNumber === this.selectedWeek;
         const query = this.searchQuery;
-        if (!query) return true;
-        return (
+        const matchesQuery = !query || 
           item.title.toLowerCase().includes(query) ||
           item.prompt.toLowerCase().includes(query) ||
-          item.markdown.toLowerCase().includes(query)
-        );
+          item.markdown.toLowerCase().includes(query);
+
+        return matchesWeek && matchesQuery;
       });
 
       if (filtered.length === 0) {
         container.innerHTML = `
           <div style="grid-column: 1 / -1; text-align: center; padding: 3rem 1rem; color: var(--text-tertiary);">
-            No reflections found matching "${this.searchQuery}".
+            No reflections found matching the selected filters.
+            <button class="btn btn-secondary" style="margin-left: 0.5rem; display: inline-flex;" id="reset-reflections-btn">Reset Filters</button>
           </div>
         `;
+        const resetBtn = document.getElementById('reset-reflections-btn');
+        if (resetBtn) {
+          resetBtn.addEventListener('click', () => {
+            this.selectedWeek = 'All';
+            this.searchQuery = '';
+            const searchInput = document.getElementById('reflections-search-input');
+            if (searchInput) searchInput.value = '';
+            this.renderWeekJumpBar();
+            this.renderReflections();
+          });
+        }
         return;
       }
 
-      container.innerHTML = filtered.map(ref => `
-        <article class="item-card" data-ref-id="week${ref.weekNumber}">
-          <div class="item-card-top">
-            <div class="item-card-meta">
-              <span class="week-pill">Week ${String(ref.weekNumber).padStart(2, '0')}</span>
-              <span class="status-badge">${ref.status}</span>
+      container.innerHTML = filtered.map(ref => {
+        const matchMake = SITE_CONTENT.makes.find(m => m.weekNumber === ref.weekNumber);
+        return `
+          <article class="item-card" data-ref-id="week${ref.weekNumber}">
+            <div class="item-card-top">
+              <div class="item-card-meta">
+                <span class="week-pill">Week ${String(ref.weekNumber).padStart(2, '0')}</span>
+                <span class="status-badge">${ref.status}</span>
+                ${matchMake ? `<button class="item-card-crosslink" data-crosslink-make="${matchMake.id}" title="View Week ${ref.weekNumber} Studio Make">Make ↗</button>` : ''}
+              </div>
+              <h3 class="item-card-title">${ref.title}</h3>
+              <p class="item-card-snippet">${ref.prompt}</p>
             </div>
-            <h3 class="item-card-title">${ref.title}</h3>
-            <p class="item-card-snippet">${ref.prompt}</p>
-          </div>
-          <div class="item-card-footer">
-            <span class="mini-tag">Prompt Response</span>
-            <span class="read-more-btn">
-              Read Essay →
-            </span>
-          </div>
-        </article>
-      `).join('');
+            <div class="item-card-footer">
+              <span class="mini-tag">Prompt Response</span>
+              <span class="read-more-btn">
+                Read Essay →
+              </span>
+            </div>
+          </article>
+        `;
+      }).join('');
 
       container.querySelectorAll('.item-card').forEach(card => {
-        card.addEventListener('click', () => {
+        card.addEventListener('click', (e) => {
+          const crossBtn = e.target.closest('[data-crosslink-make]');
+          if (crossBtn) {
+            e.stopPropagation();
+            const makeId = crossBtn.getAttribute('data-crosslink-make');
+            const make = SITE_CONTENT.makes.find(m => m.id === makeId);
+            if (make) {
+              NavigationController.switchTab('makes', false);
+              ReaderModal.openItem('make', make, SITE_CONTENT.makes);
+              window.location.hash = `makes/${make.id}`;
+            }
+            return;
+          }
+
           const refId = card.getAttribute('data-ref-id');
           const weekNum = parseInt(refId.replace('week', ''), 10);
           const ref = SITE_CONTENT.reflections.find(r => r.weekNumber === weekNum);
           if (ref) {
             window.location.hash = `reflections/week${ref.weekNumber}`;
-            ReaderModal.open(`Week ${ref.weekNumber} Reflection: ${ref.title}`, ref.markdown);
+            ReaderModal.openItem('reflection', ref, SITE_CONTENT.reflections);
           }
         });
       });

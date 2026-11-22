@@ -457,54 +457,148 @@ One more thing I would do differently is experiment with more possible outcomes 
     {
       id: "week11",
       weekNumber: 11,
-      title: "AI & Labor",
+      title: "Make #10: AI & Labor",
       category: "Ethics & Labor",
-      tags: ["Digital Labor", "RLHF", "Ghost Work"],
-      summary: "Interactive data dossier highlighting the global workers who perform data annotation, RLHF filtering, and content moderation.",
-      markdown: `# Week 11 – AI & Labor
+      tags: ["Digital Labor", "Content Moderation", "Canva", "Ghost Work", "NDAs"],
+      summary: "Category A: Content Moderation — A visual Canva slideshow investigating third-party contracting, psychological trauma, NDAs, and corporate profit vs. worker wages.",
+      markdown: `# Week 11, Make #10: AI & Labor
+
+**Category:** *Category A: Content Moderation*  
+**Format:** Canva Visual Presentation / Research Dossier  
+**Author:** Isabel Tse (DH 101)  
+**Theme:** Invisible Human Labor, Third-Party Outsourcing, Psychological Toll, and Algorithmic Safety
+
+---
 
 ## The Artifact
-A curated digital dossier and interactive timeline tracing the history of human micro-tasking, from Mechanical Turk to contemporary RLHF (Reinforcement Learning from Human Feedback) contractor hubs.
 
-## Process Notes
-- Synthesized ethnographic field reports, investigative journalism, and academic papers on platform labor.
-- Created comparative wage and working condition tables.
-- Structured clean typographic layouts honoring worker narratives.
+*A structured visual presentation created in Canva examining the hidden human workforce behind AI content moderation, challenging the assumption that algorithmic platforms operate independently of human labor.*
 
-## Reflection
-Behind the marketing narrative of 'autonomous machine intelligence' lies an immense workforce of human annotators whose labor is intentionally rendered invisible to sustain the myth of pure machine automation.
+### Slide & Structural Breakdown
+1. **The Myth of Full Automation:** Demonstrating why artificial intelligence cannot identify and remove harmful content on its own, and why human judgment and contextual analysis remain indispensable.
+2. **The Outsourced Workforce:** How major technology companies distance themselves from labor liabilities by outsourcing moderation through third-party contracting firms (highlighted by NYU Stern and Harvard JOLT research).
+3. **Working Conditions & Psychological Cost:** Documenting the demanding performance expectations, rapid quota enforcement, and severe psychological distress experienced by front-line workers with inadequate mental health support.
+4. **Economic Asymmetry & NDAs:** Analyzing the sharp disparity between multi-billion-dollar corporate tech revenues and the low wages paid to content moderators protected behind strict non-disclosure agreements.
+5. **Corporate Responsibility & Future Safeguards:** Calling for fair wages, dignified working conditions, transparency, and systemic platform accountability.
 
-## Attribution & AI Use
-- **Tools used**: Markdown, HTML/CSS
-- **AI prompts**: "Summarize key findings from Gray and Suri's Ghost Work regarding algorithmic task routing."
-- **What AI generated**: Chapter summaries.
-- **What you changed or decided**: Verified citations with the printed book and synthesized direct quotations.`
+---
+
+## Research Notes
+
+My research focuses on the people behind content moderation and the labor required to keep AI systems and social media platforms safe. I used articles and research from NYU Stern, Yale, Time, and other online sources. I also used publications from the Harvard Journal of Law and Technology. 
+
+One of the most important things I learned is that content moderation is not completely automated. Although AI can identify certain types of harmful content, human moderators are still needed to make decisions that require context and judgement. Moderators help train AI systems, which make their work an important part of how these technologies develop. Many moderators are outsourced through third-party companies rather than directly employed by the major platforms as well. Research from NYU Stern and Harvard highlight how this arrangement can separate workers from the companies benefiting from their labor. 
+
+The hardest thing to find would be first-hand accounts of working conditions because workers don’t really discuss it. I also had trouble finding exact comparisons between wages and profits companies receive, I mostly got estimates and trends. They are under strict NDAs. 
+
+The most surprising part of my research was coming across the psychological and economic cost of the labor. I learn that workers experience difficult working conditions, demanding performance expectations, and insufficient psychological support. Meanwhile, companies benefit from moderation because it helps maintain safer platforms, protect reputations, and creates environments that attract users and advertisers. Content moderation is also connected to financial incentives. Workers are severely underpaid while companies make billions of dollars in revenue. 
+
+Overall, my research showed me that AI depends on human work that is often overlooked. This raises questions about corporate responsibility, worker protection, and who actually benefits from content moderation.
+
+---
+
+## Design Statement
+
+I chose to create a Canva slideshow because it allowed me to present information in a visual, organized way. I wanted to combine images, statistics, and short explanations to make a complicated topic with many parts to it, easier to understand. Rather than overwhelming viewers with squished up infographic pictures, I focused on a different aspect of content moderation on each slide. This includes what the work involves, the conditions, experience, rules, etc. 
+
+My intended audience are students and everyday users of social media and AI who may not realize how much human labor exists behind the screen. Many people assume that AI automatically identifies and removes harmful content. However, human moderators still play an essential role in making divisions, reviewing material, and helping train AI. I wanted to challenge the assumption that AI operates independently of people. 
+
+Visually, I wanted to show the complicated, yet organized nature of AI in the slides through formatting. Ultimately, I want viewers to feel more sympathy and be more aware of the human cost of AI and question who is responsible for maintaining these systems. I hope the slideshow encourages people to think more critically about the technology they use and recognize the importance of fair wages, better working conditions, transparency, etc.
+
+---
+
+## Attribution & Sources
+* **Scholarly & Legal Research:**
+  - NYU Stern Center for Business and Human Rights: Research on third-party contracting and content moderation.
+  - Harvard Journal of Law & Technology: Publications on digital platform liability and labor isolation.
+  - Yale University & Time Magazine investigative reports on platform safety and ghost labor.
+* **Design Tools:**
+  - Canva (presentation design, typography, layout)`
     },
     {
       id: "week12",
       weekNumber: 12,
-      title: "AI & Ecology",
+      title: "Make #11: AI & Ecology",
       category: "Sustainability",
-      tags: ["Ecology", "Carbon Accounting", "Freshwater"],
-      summary: "Calculations and visualizations contextualizing the energetic and hydrological requirements of training frontier foundation models.",
-      markdown: `# Week 12 – AI & Ecology
+      tags: ["Ecology", "Carbon Footprint", "Infographic", "GPT-3", "Data Feminism"],
+      summary: "Track A: Carbon Footprint Visualization — An infographic and research dossier analyzing the physical carbon emissions of training GPT-3 (~522 tons CO2) vs. everyday equivalents.",
+      markdown: `# Week 12, Make #11: AI & Ecology
+
+**Track:** *Track A: Carbon Footprint Visualization*  
+**Format:** Research Infographic & Comparative Environmental Dossier  
+**Author:** Isabel Tse (DH 101)  
+**Theme:** Carbon Footprint, Datacenter Power, GPT-3 Training Emissions, and Systemic Climate Accountability
+
+---
 
 ## The Artifact
-An interactive computational calculator that allows users to translate AI token generation into equivalent physical quantities: watt-hours consumed, water evaporated, and smartphone battery charges.
 
-## Process Notes
-- Based calculations on peer-reviewed methodology from Luccioni et al. on the energy intensity of generative models.
-- Built a zero-dependency vanilla JS interactive widget.
-- Included detailed footnote citations explaining uncertainty ranges in datacenter efficiency (PUE).
+![Make 11: AI & Ecology - Carbon Footprint Infographic comparing GPT-3 training emissions (~522 tons CO2) to flights, household energy, urban trees, and national footprints](assets/images/week12-carbon-footprint.png)
 
-## Reflection
-Understanding computation through ecological limits is essential for the future of digital humanities. We cannot celebrate computational power without holding it accountable to planetary boundaries.
+### Key Infographic Comparisons: GPT-3 Training = ~522 Tons of CO2
+How does the carbon emissions produced by a single GPT-3 training run compare to everyday metrics?
 
-## Attribution & AI Use
-- **Tools used**: JavaScript, KaTeX math notation
-- **AI prompts**: "Check math formula for converting GPU TDP watt-hours into estimated water cooling liters at PUE 1.2."
-- **What AI generated**: Conversion equation review.
-- **What you changed or decided**: Calibrated constants against official municipal datacenter utility reports.`
+1. ✈️ **Flights:** For one single training run of GPT-3 (~522 tons CO2), the emissions equal approximately **560 passenger flights from New York City to London**.
+2. 🏡 **Households:** The average U.S. household emits ~48 metric tons of CO2 per year. One GPT-3 training run produces the equivalent of **11.5 years of an average American household's total emissions**.
+3. 🌳 **Trees:** The EPA estimates that an urban tree grown for 10 years absorbs ~0.060 metric tons of CO2. It would require **9,200 urban trees grown for a decade** to sequester the 522 tons of CO2 emitted from that single training run.
+4. 🌍 **Countries:** Annually, AI systems have a projected carbon footprint of up to **102.6 million metric tons (Mt) of CO2**—roughly equivalent to the entire annual emissions of mid-sized nations such as **Colombia** or **Nigeria**.
+
+---
+
+## My Research
+
+AI has environmental consequences that are often overlooked because people mainly experience it through screens and online applications. My research focuses on the carbon emissions and electricity required to train and operate AI models. My research also showed that estimating AI’s environmental impact is difficult because companies do not always disclose complete information about their energy consumption. Therefore, many of the numbers used to measure AI’s environmental footprint are estimates rather than exact measures.
+
+---
+
+## Research Documentation
+
+For this project, I researched the environmental impact of artificial intelligence, focusing on the carbon emissions and electricity required to train AI models. I used several sources, including an article published this year, “How Much Electricity Does AI Consume?”, which explains that AI accounts for approximately 0.5% of global electricity consumption in 2025. I also used an article called “How Much Energy Does AI Use?” to understand the difference between energy needed to train AI models and energy required for individual requests. 
+
+Another important source was the ML CO2 Calculator from GitHub, which demonstrates how carbon emissions depend on computer hardware, and the electricity source. To make the information easier to understand, I used the University of Michigan’s 2025 carbon footprint factsheet to see the estimates on what average households produce in terms of energy and I compared it to how much energy is used to train GPT-3 models. 
+
+The hardest information to find was the exact carbon footprint per AI request. This is because estimates vary depending on the models and companies don’t always disclose their energy consumption. There are also several uncertainties because the exact environmental impact of AI is difficult to measure. Carbon emissions also vary depending on locations and energy sources, and technology companies make it difficult to calculate emissions accurately. Additionally, carbon emissions do not represent the entire environmental impact of AI. Lastly, AI technology is constantly changing and improving (meaning more energy usage). 
+
+Overall, my research showed me that AI has environmental costs beyond what users see on their screens.
+
+---
+
+## Artist Statement
+
+For my project, I focused on the carbon emissions produced by artificial intelligence. The environmental cost that concerns me the most is the amount of electricity required to operate AI systems and the increasing demand placed on data centers. I think this is important because AI is becoming a normal part of everyday life, but most people don’t consider the physical resources required to make it work. 
+
+One of my main creative decisions was using comparisons to make large amounts of carbon emissions easier to understand. I compared the amount of carbon dioxide emissions it takes to train one GPT-3 model to household emissions, airplane flights, and even trees. I wanted viewers to understand the scale of the environmental impact rather than just look at the numbers and think “oh, that’s a lot”. 
+
+I believe AI can become more sustainable, but that means companies need to develop more energy-efficient models, use renewable energy, and become more transparent about their environmental impact. Governments should also establish environmental standards that encourage companies to reduce emissions. This ties to personal responsibility as well. As an AI user myself, I need to be more conscious of when and why I use the technology. And I don’t think completely avoiding AI is necessary because it can be useful for education and creativity. However, people should understand that digital technology still has environmental consequences.
+
+---
+
+## Personal Reflection: Everyday AI Use
+
+I find that I use AI to help simplify and explain assignments or terms to me. On average, I probably go into an AI search engine 5-6 times a week. The amount of energy I use is equivalent to the amount of electricity used if I run a microwave for ~20 seconds or keep a 10watt LED light bulb on for about 10 minutes. 
+
+I am willing to start resorting to Google instead of an AI chatbot for things as simple as asking for definitions of words and phrases. This could save about half the energy I currently use. 
+
+Something I cannot change is probably asking the chatbot to simplify assignments for me to understand. At this point, the chatbot knows how to explain things to me for my own personal understanding, and because it is a useful and helpful tool for me and this is something that the Google search engine cannot do, I won’t change this part of my AI usage.
+
+---
+
+## Systemic vs. Individual Action
+
+Individuals can change the way they use AI and learn to use it in a way where it acts as a tool. Currently, people use it to do simple things and even input unnecessary prompts. Individuals should start using it for things that regular search engines/technology can’t do. 
+
+Except, individuals cannot do it all themselves. I think that the main reason AI is overused is because people don’t know the impact it has. There needs to be a systemic change. This can include putting educating pop-ups on the AI pages themselves. This way, users can understand the effect that their usage has on the planet and technology. This change would make people more mindful about AI use since it forces people to have knowledge on the topic. AI companies are responsible for their product.
+
+---
+
+## Data Sources & Attributions
+* Hannah Ritchie, *“AI & Electricity 2025”* ([Substack](https://hannahritchie.substack.com/p/ai-electricity-2025))
+* Layer3Labs, *“How Much Energy Does AI Use?”* ([Guide](https://www.layer3labs.io/guides/how-much-energy-does-ai-use))
+* ML CO2 Impact Calculator: Sasha Luccioni et al. ([GitHub](https://mlco2.github.io/impact/))
+* Advanced Science News, *“Calculating the True Environmental Costs of AI”* ([Article](https://www.advancedsciencenews.com/calculating-the-true-environmental-costs-of-ai/))
+* Nature, *“The Carbon Footprint of AI Computation”* ([Nature s41598-024-54271-x](https://www.nature.com/articles/s41598-024-54271-x))
+* University of Michigan Center for Sustainable Systems, *“2025 Carbon Footprint Factsheet”* ([Factsheet CSS09-05](https://css.umich.edu/sites/default/files/2025-09/CSS09-05_0.pdf))
+* U.S. Environmental Protection Agency (EPA), *“Greenhouse Gas Equivalencies Calculator Revision History”* ([EPA Calculator](https://www.epa.gov/energy/greenhouse-gas-equivalencies-calculator-revision-history))`
     },
     {
       id: "week13",
@@ -728,29 +822,53 @@ Furthermore, implementing AI in creative production alters our concept of author
     },
     {
       weekNumber: 11,
-      title: "The Invisible Labor of AI",
+      title: "The Invisible Labor of AI & Content Moderation",
       prompt: "Reflect 11: Who does the invisible work of AI, and who profits from it?",
-      status: "In Progress",
+      status: "Complete",
       date: "Week 11",
-      markdown: `# Week 11 Reflection: The Invisible Labor of AI
+      markdown: `> **Course Prompt:** Reflect 11: Who does the invisible work of AI, and who profits from it?
 
-> **Course Prompt:** Who does the invisible work of AI, and who profits from it?
+# Week 11 Reflection: The Invisible Labor of AI & Content Moderation
 
-## 1. Key Insight: Ghost Work and Asymmetrical Profits
-As Mary L. Gray and Siddharth Suri demonstrate in *Ghost Work*, automation is an aspiration rather than a complete reality. Every time a consumer experiences a smooth, safe AI interaction, hundreds of anonymous contractors in developing economies have filtered violent content, corrected hallucinations, and categorized ambiguous queries. Digital humanities must actively center labor rights in the discussion of algorithmic systems.`
+My research for Make #10 focused on the people behind content moderation and the human labor required to keep AI systems and social media platforms safe. One of the most critical lessons from this research is that content moderation is **not completely automated**. Although AI can identify certain automated patterns and flag obvious violations, human moderators are constantly required to make high-stakes decisions that demand cultural context, nuance, and human judgment. Furthermore, human moderators actively label data and evaluate outputs to train AI systems, making their labor the foundational bedrock upon which modern AI models are built.
+
+Despite their essential role, these workers are systematically rendered invisible. Many moderators are outsourced through third-party contracting companies rather than being directly employed by major technology corporations. Research from NYU Stern and the Harvard Journal of Law and Technology demonstrates how this contracting structure deliberately separates workers from the companies directly profiting from their labor. It isolates workers legally and socially, preventing them from accessing corporate benefits, equity, or formal recognition.
+
+Investigating this topic also revealed how difficult it is to find first-hand accounts of working conditions. Workers are bound by strict Non-Disclosure Agreements (NDAs), and technology companies enforce intense secrecy around their facilities and compensation scales. 
+
+The most disturbing aspect of this research was learning about the psychological and economic toll borne by moderators:
+- **Psychological Trauma:** Workers review thousands of graphic, violent, and emotionally distressing posts every shift, often under punishing algorithmic quotas, with negligible mental health counseling or psychological support.
+- **Economic Injustice:** Content moderators—frequently located in low-wage countries or economically vulnerable regions—are severely underpaid, while tech platforms generate billions of dollars in revenue and advertiser confidence made possible solely by this sanitized environment.
+
+Ultimately, artificial intelligence does not operate independently of people: it depends entirely on human work that is deliberately hidden from view. This raises urgent questions about corporate accountability, worker protections, and fair compensation. When we ask who benefits from AI, the answer is major tech corporations and their shareholders; when we ask who bears the human cost, the answer is the invisible global workforce of content moderators.`
     },
     {
       weekNumber: 12,
-      title: "Ecological Sustainability of AI",
+      title: "AI & Ecological Sustainability",
       prompt: "Reflect 12: Is AI sustainable? What ecological trade-offs are we willing to accept?",
-      status: "In Progress",
+      status: "Complete",
       date: "Week 12",
-      markdown: `# Week 12 Reflection: Ecological Sustainability of AI
+      markdown: `> **Course Prompt:** Reflect 12: Is AI sustainable? What ecological trade-offs are we willing to accept?
 
-> **Course Prompt:** Is AI sustainable? What ecological trade-offs are we willing to accept?
+# Week 12 Reflection: AI & Ecological Sustainability
 
-## 1. Key Insight: Proportionality in Computation
-Current trajectories of hyperscale generative model training are ecologically unsustainable. The digital humanities must champion principles of **computational proportionality**: using computationally lightweight, local, and targeted analytical models rather than brute-force trillion-parameter models for routine academic inquiry.`
+In my research for Make #11 on AI's carbon footprint, I investigated the overlooked environmental consequences of artificial intelligence. Because people interact with AI primarily through sleek glass screens and instant web interfaces, it is easy to forget that every algorithmic query and model training cycle consumes physical electricity, heats physical server racks, and produces real carbon emissions.
+
+### Personal AI Usage & Energy Equivalencies
+Looking at my own habits as an AI user, I find that I use AI primarily to help simplify and explain complex assignments or terminology. On average, I query an AI search engine 5 to 6 times a week. The electricity consumed by that weekly usage is roughly equivalent to running a household microwave for approximately 20 seconds, or leaving a 10-watt LED light bulb illuminated for about 10 minutes. 
+
+Examining this footprint forced me to evaluate which trade-offs I am personally willing to accept:
+- **What I am willing to change:** I am willing to resort to standard Google search instead of querying an AI chatbot for simple definitions and word meanings. This simple shift could cut about half of my current generative energy consumption.
+- **What I cannot change:** I rely on the chatbot to break down and simplify complex assignments for my personal understanding. The chatbot explains concepts tailored to my learning style in a manner that traditional search engines simply cannot replicate. Because it serves as an indispensable educational aid, I will not give up this aspect of my AI use.
+
+### The Limits of Individual Action & The Need for Systemic Reform
+While individual awareness matters, individuals cannot solve AI's ecological footprint on their own. The primary reason AI is overused today is that the public is kept unaware of its physical consequences. Digital technology companies actively obscure the energy consumption of their datacenters and make precise per-request calculations difficult to obtain.
+
+We need urgent **systemic change**:
+1. **Mandatory Educational Disclosures:** AI interfaces should include visible educational pop-ups informing users of the environmental impact of their queries. Forcing transparency onto the interface itself would make users much more mindful and reduce frivolous prompting.
+2. **Corporate & Algorithmic Accountability:** Tech companies must be held responsible for developing energy-efficient architectures, transitioning server farms to 100% renewable energy, and adhering to strict governmental environmental standards. 
+
+AI can be a powerful tool for education and creativity, and completely avoiding it is neither necessary nor realistic. However, we cannot treat computation as free or weightless. Every digital output has planetary consequences, and genuine sustainability requires holding the companies that profit from AI accountable for its ecological footprint.`
     },
     {
       weekNumber: 13,
@@ -793,7 +911,7 @@ Popular culture oscillates between apocalyptic narratives of robotic obsolescenc
       slug: "sustainability",
       title: "Sustainability & Ethics",
       category: "Ethics",
-      desc: "Reflect on environmental and ethical implications of AI.",
+      desc: "Reflect on environmental and ecological implications of AI.",
       file: "pages/sustainability.md"
     },
     {
@@ -826,12 +944,66 @@ Popular culture oscillates between apocalyptic narratives of robotic obsolescenc
     },
     {
       id: "log-03",
-      date: "2026-10-14",
-      tool: "GPT-4o",
-      task: "Python regex script for distant reading text corpus cleaning",
-      suggested: "A regex pattern to remove Project Gutenberg boilerplate headers and split chapters.",
-      decision: "Adopted base boilerplate regex; rewrote chapter tokenizer to handle roman numeral edge cases and frontmatter exceptions.",
-      why: "Historical typesetting variations frequently trip naive automated regex; human domain review is indispensable."
+      date: "2026-10-02",
+      tool: "ChatGPT & DALL•E",
+      task: "Make 3: Comic narrative pacing and character illustration prompts ('Counting the Words')",
+      suggested: "Dialogue options for a student caught in 'creative mode' streaming 4,872 words in one hour.",
+      decision: "Accepted comedic arc; manually cleaned DALL•E visual artifacts and duplicate text using Canva layout tools.",
+      why: "Generative tools lack human visual intentionality and require human curation for comic panel coherence."
+    },
+    {
+      id: "log-04",
+      date: "2026-10-06",
+      tool: "GIPHY Creator",
+      task: "Make 4: Swirl timing, caption placement, and continuous loop mechanics ('Outta there!')",
+      suggested: "Automated swirl effect speed and 1-second continuous looping presets.",
+      decision: "Adjusted rotational speed, customized border stylings, and calibrated timing to reflect frantic late-night study.",
+      why: "Remix culture relies on human recontextualization to transform existing images into new cultural commentary."
+    },
+    {
+      id: "log-05",
+      date: "2026-10-12",
+      tool: "ChatGPT & Voyant Tools",
+      task: "Make 5: Distant vs. Close reading of Edgar Allan Poe's 'A Dream Within a Dream'",
+      suggested: "Multi-page literary analysis of metaphors of sand and impermanence; follow-up condensed version.",
+      decision: "Contrasted Voyant's statistical word counts (dream, weep, god) with ChatGPT's synthetic prose.",
+      why: "Voyant revealed data without interpretive meaning; ChatGPT generated interpretation without source verification. Human analysis bridged the gap."
+    },
+    {
+      id: "log-06",
+      date: "2026-10-21",
+      tool: "Perplexity & ChatGPT",
+      task: "Make 6: Identifying coordinates of Virginia datacenters and Katanga DRC cobalt mines",
+      suggested: "Citations to Virginia LIS legislative reports, Amnesty International cobalt investigations, and Azure data residency docs.",
+      decision: "Cross-checked AI citations against official institutional databases before plotting layers on Google My Maps.",
+      why: "Datacenter locations are intentionally obfuscated; AI search aided research, but human auditing was required for geospatial accuracy."
+    },
+    {
+      id: "log-07",
+      date: "2026-10-29",
+      tool: "ChatGPT",
+      task: "Make 9: Brainstorming branching narrative scenarios for Twine game 'the perfect lyrics'",
+      suggested: "Branching options and dialogue trees for prompt engineering lyrics at 120bpm.",
+      decision: "Authored all narrative decision points, variable logic, and aesthetic themes in Twine Harlowe.",
+      why: "Interactive game agency requires human storytelling and player empathy that AI cannot construct autonomously."
+    },
+    {
+      id: "log-08",
+      date: "2026-11-05",
+      tool: "Perplexity AI & Canva",
+      task: "Make 10: Researching third-party contractor models and content moderation legal precedents",
+      suggested: "Summaries of NYU Stern Center and Harvard JOLT findings on contractor isolation and NDAs.",
+      decision: "Organized findings into a 5-part slide deck in Canva focusing on the human cost and corporate responsibility.",
+      why: "Highlights the invisible labor that sustains artificial intelligence platforms."
+    },
+    {
+      id: "log-09",
+      date: "2026-11-14",
+      tool: "ChatGPT, Perplexity & EPA Calculator",
+      task: "Make 11: Converting 522 tons of CO2 (GPT-3 training) into tangible consumer equivalents",
+      suggested: "Comparisons: ~560 NYC-London flights, 11.5 household years, 9,200 urban trees, 102.6Mt national AI footprint.",
+      decision: "Audited calculations using University of Michigan Factsheet and EPA calculator; connected data to personal 5-6 queries/week usage.",
+      why: "Grounds abstract computational numbers in concrete everyday realities to foster climate accountability."
     }
   ]
 };
