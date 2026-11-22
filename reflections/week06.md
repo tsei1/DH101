@@ -1,8 +1,8 @@
 > **Course Prompt:** Reflect 6: What do we gain/lose when machines “read” literature for us?
 
-# Week 6 Reflection: Reading Literature with Machines
+# Week 6 Reflection: Compare Voyant vs. GPT Text Analysis
 
-When we ask machines or different AI tools to “read” literature for us, we lose the aspect of human thinking and connection to the real world and real experiences. This assignment made me realize that we also lose emotion and imagination in analysis. Machines may reduce literature to numbers and patterns instead of meaning (as shown by Voyant). Other people created original works of literature, and using a machine may take away from the purpose of having humanly-created works of writing: to interpret and find the deeper meaning of the work based on one’s personal thoughts and experiences. 
+When we ask machines/different AI tools to “read” literature for us, we lose the aspect of human thinking and connection to the real world and real experiences. This assignment made me realize that we also lose emotion and imagination in analysis. Machines may reduce literature to numbers and patterns instead of meaning (as shown by Voyant). Other people created original works of literature, and using a machine may take away from the purpose of having humanly-created works of writing: to interpret and find the deeper meaning of the work based on one’s personal thoughts and experiences. 
 
 On the other hand, we gain deeper insight on certain aspects we might’ve missed. Machines can analyze literature quickly and efficiently, compare and contrast, provide different perspectives, and can assist us in understanding and finding patterns that humans may overlook. 
 

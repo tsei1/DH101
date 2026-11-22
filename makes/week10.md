@@ -30,7 +30,7 @@ Overall, my game explores the idea that AI can be a useful creative tool, but it
 
 ---
 
-## Artist Statement
+## Reflection: Artist Statement
 
 I learned that games communicate ideas in different ways than traditional writing. Instead of simply explaining a situation, interactive games allow players to actively participate and make decisions that influence the experience. I learned that choices are important because they give the player a sense of involvement and allow them to explore different outcomes. 
 

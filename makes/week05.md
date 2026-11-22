@@ -1,5 +1,6 @@
 # Week 5, Make #4: GIF and Remix Culture
 
+**Title:** *Outta there!*  
 **Tools Used:** GIPHY  
 **Theme:** Looping Motion, Remix Culture, and True GIFs vs. Memes
 
@@ -13,7 +14,7 @@
 
 The GIF shows a picture that moves in a continuous swirling motion. The subject remains the same, but the way the photo moves and the effects add dimension and movement. The loop lasts about 1 second and is continuous.
 
-### Attempt 2 (New Revision): True GIF (Fire & Shaking Loop)
+### Attempt 2 (Revision): True GIF (Fire & Shaking Loop)
 
 ![Second Attempt: True GIF featuring a shaking loop with dynamic fire effects](../assets/images/week05-attempt2.gif)
 
@@ -21,27 +22,18 @@ The GIF shows a picture that moves in a continuous swirling motion. The subject 
 
 ---
 
-## Artist Statement
+## Reflection
 
-In this project, I explored how looping motion transforms still imagery into continuous, multi-dimensional media. While a still image is only glanced at briefly, a loop commands attention through continuous repetition, leaving room for individual interpretation and cultural reuse.
+When an image repeats instead of standing still, it creates something continuous and gives dimension to something that was originally still. Unlike a still image that people just glance at, looping can draw attention to the subject longer because of how there is constant movement. Depending on what is being looped and the movement, there can be meaning in the loop, as its repetitiveness can change the way things are thought out and at the same time, it leaves room for individual interpretation. 
 
-My first attempt functioned primarily as a meme because of how specific it was and its situational relatability (*me at 2am after running on 5 energy drinks*). After reflecting on remix culture, I went back to create a second attempt that functions as a true GIF. A true GIF possesses greater contextual variety and can be deployed across a wide range of conversations without being locked to a single caption. 
+The caption and the swirly moving effect shows the human choice in my GIF since it was changed from the original photo. In terms of automation and pattern, the original photo is in a repeated swirl motion. 
 
-I deliberately chose not to use AI for either iteration. Instead, I manually inputted all effects—choosing where to position the fire, calibrating how fast the effect moved, and setting the precise duration of the shaking loop. While both pieces rely on repetitive motion, the second creation succeeds as a versatile piece of remix media that preserves personal craftsmanship and human intentionality.
+Although I didn’t use AI, I realized how it can complicate ideas of authorship and originality because using a photo that isn’t original is recontextualizing everything. GIF creators are actively reshaping existing media rather than simply consuming and AI is so powerful and automated that we have to reconsider where we draw the boundary between using a tool creatively and having the tool create for us. 
 
----
-
-## Process & Revision Notes
-- **Why a second attempt?** My first attempt was a meme because of how specific it was and its relatability. The second image is a true GIF, because it can be used in more contexts and variety.
-- **Manual input & creative control:** I did not use AI for either creation and instead manually input the effects.
-- **Effects & timing:** I chose where to place the fire, how fast the effect would be, and how long the loop was.
-- **Repetition & audience effect:** There is a repetitive aspect of the image shaking and the fire moving around. The loop still has the same effect on audience, it can just be more widely used.
+The creation of GIFs has the human connection in the meme and idea part, but because AI can help create it, the process of context and authorship may be blurred because it might not be clear where humans make contributions. There’s a difference between using AI as a tool and delegating creation to it.
 
 ---
 
 ## Attribution & AI Use
 - **Tool used:** GIPHY
-- **AI Use:** 0% (No generative AI used for either attempt; all effects and loops were manually placed and timed)
-- **What I changed/remixed:**
-  - *Attempt 1:* Added meme caption typography, comic impact border accents, and configured rotational swirl timing.
-  - *Attempt 2:* Manually placed fire visual effects, set animation frame rates, configured camera shake vibration, and calibrated loop cycles.
+- **What I changed/remixed:** I added in a meme description, the borders to better fit the vibe of the statement, and changed the timing of the effect.

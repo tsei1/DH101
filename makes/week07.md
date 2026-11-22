@@ -30,7 +30,7 @@ The most surprising discovery was how much human labor and physical infrastructu
 
 ---
 
-## Artist Statement
+## Reflection: Artist Statement
 
 Firstly, at a glance, a pattern is that the different categories of infrastructure are placed in similar regions and conditions to each other. Corporate Headquarters are heavily concentrated in primary tech hubs like Silicon Valley, where it is also very population dense. I noticed that the AI data centers are in more rural places. Due to space and limited information, my map is missing specific components of locations and details for each category and only looks at a select few. Despite this, after looking deeper, it is shown that my map argues that AI is not simply something digital. Although people use it often through websites, apps, and chatbots, these services depend on a global network of physical infrastructure and human labor.
 

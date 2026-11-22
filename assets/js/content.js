@@ -112,7 +112,7 @@ Identity in the digital era is no longer strictly internal or interpersonal; it 
 
 ---
 
-## Artist Statement
+## Reflection
 
 In this comic, I wanted to show how prevalent AI is in writing. I wanted to show that when you first discover it as a tool, you can be amazed as to how efficient and effective it may be. In the comic, not only does the girl write an absurd amount of words within an hour, but all her ideas are gathered, stored, and used in one place at one time. Similarly to how I created the comic, the AI easily generated the story and helped me come up with a baseline for the comic after I presented my ideas to it. 
 
@@ -159,30 +159,21 @@ The GIF shows a picture that moves in a continuous swirling motion. The subject 
 
 ---
 
-## Artist Statement
+## Reflection
 
-In this project, I explored how looping motion transforms still imagery into continuous, multi-dimensional media. While a still image is only glanced at briefly, a loop commands attention through continuous repetition, leaving room for individual interpretation and cultural reuse.
+When an image repeats instead of standing still, it creates something continuous and gives dimension to something that was originally still. Unlike a still image that people just glance at, looping can draw attention to the subject longer because of how there is constant movement. Depending on what is being looped and the movement, there can be meaning in the loop, as its repetitiveness can change the way things are thought out and at the same time, it leaves room for individual interpretation. 
 
-My first attempt functioned primarily as a meme because of how specific it was and its situational relatability (*me at 2am after running on 5 energy drinks*). After reflecting on remix culture, I went back to create a second attempt that functions as a true GIF. A true GIF possesses greater contextual variety and can be deployed across a wide range of conversations without being locked to a single caption. 
+The caption and the swirly moving effect shows the human choice in my GIF since it was changed from the original photo. In terms of automation and pattern, the original photo is in a repeated swirl motion. 
 
-I deliberately chose not to use AI for either iteration. Instead, I manually inputted all effects—choosing where to position the fire, calibrating how fast the effect moved, and setting the precise duration of the shaking loop. While both pieces rely on repetitive motion, the second creation succeeds as a versatile piece of remix media that preserves personal craftsmanship and human intentionality.
+Although I didn’t use AI, I realized how it can complicate ideas of authorship and originality because using a photo that isn’t original is recontextualizing everything. GIF creators are actively reshaping existing media rather than simply consuming and AI is so powerful and automated that we have to reconsider where we draw the boundary between using a tool creatively and having the tool create for us. 
 
----
-
-## Process & Revision Notes
-- **Why a second attempt?** My first attempt was a meme because of how specific it was and its relatability. The second image is a true GIF, because it can be used in more contexts and variety.
-- **Manual input & creative control:** I did not use AI for either creation and instead manually input the effects.
-- **Effects & timing:** I chose where to place the fire, how fast the effect would be, and how long the loop was.
-- **Repetition & audience effect:** There is a repetitive aspect of the image shaking and the fire moving around. The loop still has the same effect on audience, it can just be more widely used.
+The creation of GIFs has the human connection in the meme and idea part, but because AI can help create it, the process of context and authorship may be blurred because it might not be clear where humans make contributions. There’s a difference between using AI as a tool and delegating creation to it.
 
 ---
 
 ## Attribution & AI Use
 - **Tool used:** GIPHY
-- **AI Use:** 0% (No generative AI used for either attempt; all effects and loops were manually placed and timed)
-- **What I changed/remixed:**
-  - *Attempt 1:* Added meme caption typography, comic impact border accents, and configured rotational swirl timing.
-  - *Attempt 2:* Manually placed fire visual effects, set animation frame rates, configured camera shake vibration, and calibrated loop cycles.
+- **What I changed/remixed:** I added in a meme description, the borders to better fit the vibe of the statement, and changed the timing of the effect.
 `
     },
     {
@@ -219,21 +210,29 @@ GPT immediately gave me pages of paragraphs of analysis about imagery, trends, d
 
 ---
 
-## Artist Statement
+## Comparison
 
-Voyant treats the poem as a collection of words. Even though I asked for a literary analysis, there was no analysis of the poem’s meaning or explanation of word choices. Voyant did not help me understand the poem, whereas GPT takes the whole poem and analyzes everything about it at the same time as zooming into the specifics. 
+Voyant treats the poem as a collection of words and even though I asked for a literary analysis, there was no analysis of the poem’s meaning or explanation of word choices. Voyant did not help me understand the poem whereas GPT takes the whole poem and analyzes everything about it at the same time as zooming into the specifics. GPT’s analysis seems a lot of generic and somewhat repetitive, and the line of authenticity and sources are blurred unlike Voyant.
 
-However, GPT’s analysis seems generic and somewhat repetitive, and the line of authenticity and sources are blurred unlike Voyant. Comparing these two computational lenses reveals how machines transform literature: one atomizes language into counts and charts, while the other generates fluent prose that can mimic insight without having any lived experience of loss or grief.
+---
+
+## Reflection
+
+When we ask machines/different AI tools to “read” literature for us, we lose the aspect of human thinking and connection to the real world and real experiences. This assignment made me realize that we also lose emotion and imagination in analysis. Machines may reduce literature to numbers and patterns instead of meaning (as shown by Voyant). Other people created original works of literature, and using a machine may take away from the purpose of having humanly-created works of writing: to interpret and find the deeper meaning of the work based on one’s personal thoughts and experiences. 
+
+On the other hand, we gain deeper insight on certain aspects we might’ve missed. Machines can analyze literature quickly and efficiently, compare and contrast, provide different perspectives, and can assist us in understanding and finding patterns that humans may overlook. 
+
+Something that I noticed was that both machines interpreted the same prompt differently. Voyant focused on specific words and phrases while GPT did a broader analysis and dove deeper in the whole meaning rather than showing graphs and visuals of the word analysis. Overall, machines are useful for telling us what patterns exist and can give reasons as to why, but humans are better at considering why those patterns matter.
 
 ---
 
 ## Attribution & AI-Use Statement
-- **Text used:** [“A Dream Within a Dream” by Edgar Allan Poe](https://www.poetryfoundation.org/poems/52829/a-dream-within-a-dream) (Poetry Foundation)
-- **Tools used:** Voyant Tools, ChatGPT
-- **GPT prompt(s):**
-  1. *“provide a literary analysis of this poem, focusing on the word choice and frequency, imagery/visualization, trends, and themes”*
-  2. *“shorten analysis”*
-- **Tool limitations observed:** Voyant couldn’t give analysis of specific texts or explain thematic meanings; GPT couldn’t provide data graphs or visual evidence to support its claims.
+* **Text used:** [“A Dream Within a Dream” by Edgar Allan Poe](https://www.poetryfoundation.org/poems/52829/a-dream-within-a-dream) (Poetry Foundation)
+* **Tools used:** Voyant Tools, ChatGPT
+* **GPT prompt(s):** 
+  - *“provide a literary analysis of this poem, focusing on the word choice and frequency, imagery/visualization, trends, and themes”*
+  - *“shorten analysis”*
+* **What each tool could not do:** Voyant couldn’t give analysis of specific texts and give meanings; GPT couldn’t provide visuals to support the analysis.
 `
     },
     {
@@ -275,7 +274,7 @@ The most surprising discovery was how much human labor and physical infrastructu
 
 ---
 
-## Artist Statement
+## Reflection: Artist Statement
 
 Firstly, at a glance, a pattern is that the different categories of infrastructure are placed in similar regions and conditions to each other. Corporate Headquarters are heavily concentrated in primary tech hubs like Silicon Valley, where it is also very population dense. I noticed that the AI data centers are in more rural places. Due to space and limited information, my map is missing specific components of locations and details for each category and only looks at a select few. Despite this, after looking deeper, it is shown that my map argues that AI is not simply something digital. Although people use it often through websites, apps, and chatbots, these services depend on a global network of physical infrastructure and human labor.
 
@@ -352,7 +351,7 @@ Something that was surprising to me when creating this map was that AI’s digit
 
 ---
 
-## Artist Statement
+## Reflection: Artist Statement
 
 My network, *Mine to AI: The Hidden Supply Chain*, reveals the physical and human systems behind artificial intelligence. I wanted to challenge the idea that AI is simply digital, and disconnected from the natural environment so I connected mining regions, raw materials, manufacturing, technology companies, data centers, and affected communities to my network to reveal how AI depends on a global system of resources, labor, infrastructure, and investment.
 
@@ -436,7 +435,7 @@ Overall, my game explores the idea that AI can be a useful creative tool, but it
 
 ---
 
-## Artist Statement
+## Reflection: Artist Statement
 
 I learned that games communicate ideas in different ways than traditional writing. Instead of simply explaining a situation, interactive games allow players to actively participate and make decisions that influence the experience. I learned that choices are important because they give the player a sense of involvement and allow them to explore different outcomes. 
 

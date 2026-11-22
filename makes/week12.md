@@ -49,7 +49,9 @@ I believe AI can become more sustainable, but that means companies need to devel
 
 ---
 
-## Personal Reflection: Everyday AI Use
+## Reflection: Personal Use & Systemic Action
+
+### Personal Reflection: Everyday AI Use
 
 I find that I use AI to help simplify and explain assignments or terms to me. On average, I probably go into an AI search engine 5-6 times a week. The amount of energy I use is equivalent to the amount of electricity used if I run a microwave for ~20 seconds or keep a 10watt LED light bulb on for about 10 minutes. 
 

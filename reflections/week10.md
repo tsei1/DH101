@@ -1,15 +1,13 @@
 > **Course Prompt:** Reflect 10: How does AI change our relationship to play, rules, and narrative?
 
-# Week 10 Reflection: Games, Rules, and Interactive Play
+# Week 10 Reflection: Games and Play
 
-Games communicate ideas in fundamentally different ways than traditional writing. Instead of simply explaining a situation from a passive distance, interactive games allow players to actively participate, experiment with choices, and experience how specific decisions influence outcomes.
+I learned that games communicate ideas in different ways than traditional writing. Instead of simply explaining a situation, interactive games allow players to actively participate and make decisions that influence the experience. I learned that choices are important because they give the player a sense of involvement and allow them to explore different outcomes. 
 
-In developing my game *the perfect lyrics*, play became a tool to model the reality of human-AI interaction. Through the framing of a music assignment where a student attempts to generate lyrics for a 120bpm track, the game forces players to confront the real frictions of prompt engineering:
-- How much contextual information to give the AI,
-- When to push back and correct its hallucinations or stylistic errors,
-- When to accept unexpected creative suggestions, and
-- When to revise a prompt versus accepting an imperfect result.
+In my game, the player experiences the challenges of communicating with AI by deciding how to write prompts, correct mistakes, and respond to unexpected results to get to what they need. AI collaborations helped me through the process, especially when brainstorming ideas and learning how to use Twine. However, I still had to make creative decisions myself, similar to in the game, I had to decide what the player would experience, what problems AI would create, and what message the ending would communicate. I learned that using AI does not mean giving up human creativity though, since someone still needs to guide the process and evaluate the results. 
 
-Instead of reading abstract theories about algorithmic creativity, the interactive game reveals the necessity of human guidance. AI can be a useful creative tool, but it does not intrinsically understand human emotional intentions, musical rhythm, or poetic subtext. It demands continuous human direction, active evaluation, and personal judgment.
+One thing I would do differently is that I would plan the branching structure first, before building it on Twine. I found it challenging to connect choices properly when going straight into it with half a plan. I also found it hard to choose what decisions the player makes, since I had to consider what was meaningful. It also took a while to figure everything out from working Twine to linking each choice. I would’ve had a better plan so I had more time to add more choices. 
 
-Furthermore, implementing AI in creative production alters our concept of authorship and play. Even when a game or song originates from a human idea, delegating generation to AI introduces machine interpretations that make players question traditional originality. Ultimately, game design reveals that creativity does not belong exclusively to humans or machines—it develops through the dynamic, interactive choices made between them.
+One more thing I would do differently is experiment with more possible outcomes since it seems like a pretty short game. It would be nice to have a little bit more purpose and challenge. 
+
+Overall, this project helped me understand how games can explore human-AI relationships through interaction, rather than explanation.

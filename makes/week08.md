@@ -33,7 +33,7 @@ Something that was surprising to me when creating this map was that AI’s digit
 
 ---
 
-## Artist Statement
+## Reflection: Artist Statement
 
 My network, *Mine to AI: The Hidden Supply Chain*, reveals the physical and human systems behind artificial intelligence. I wanted to challenge the idea that AI is simply digital, and disconnected from the natural environment so I connected mining regions, raw materials, manufacturing, technology companies, data centers, and affected communities to my network to reveal how AI depends on a global system of resources, labor, infrastructure, and investment.
 
