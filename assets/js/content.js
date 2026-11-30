@@ -21,32 +21,39 @@ const SITE_CONTENT = {
       category: "Critical Making",
       tags: ["Deconstruction", "Algorithms", "Affordances"],
       summary: "Deconstructing computational platforms and algorithmic curation to examine how interfaces nudge human attention and structure knowledge.",
-      markdown: `# Week 1 – Reverse Engineering
+      markdown: `# Week 1, Make #1: Reverse Engineering & Algorithmic Patterns
+
+**Theme:** Algorithmic Reduction, Pattern Recognition, and Human Complexity  
+**Tools Used:** Browser DevTools, network payload inspection, ChatGPT
+
+---
 
 ## The Artifact
-For this introductory make, I reverse-engineered the algorithmic feed of an image-discovery platform. Rather than examining the recommendation algorithm as an opaque black box, I mapped how UI micro-interactions (infinite scroll triggers, hover pauses, and bookmarking mechanics) translate human gaze into high-dimensional preference vectors.
 
-\`\`\`
-[User Gaze / Dwell Time] 
-       ↓ (Event Listener)
-[Interaction Vector: (image_id, dwell_ms, zoom_ratio)]
-       ↓ (Real-time Similarity Query)
-[Feed Re-ranking Engine: High-similarity clustering]
-\`\`\`
+*An analytical teardown and reverse engineering of recommendation and conversational interfaces to uncover how digital systems track and interpret human user patterns.*
+
+---
 
 ## Process Notes
-1. **Tooling**: Used browser developer tools (Network & Performance inspection) to capture payload beacons emitted during standard browsing sessions.
-2. **Analysis**: Correlated visual asset tags with the JSON response streams to track how quickly the platform categorized my exploratory browsing into discrete aesthetic clusters.
-3. **Decisions**: Focused on the feedback loop between interface affordances and machine prediction, asking how quickly users begin conforming to the algorithm's predictions of their taste.
+- Inspected network payloads and user interaction telemetry on social platforms.
+- Analyzed conversational alignment in chat interfaces (e.g. how ChatGPT mirrors linguistic register, slang vs. professional tone).
+- Investigated the difference between human complexity and algorithmic pattern recognition.
+
+---
 
 ## Reflection
-Reverse-engineering reveals that platforms are not neutral conduits for information; they are epistemic engines that actively scaffold how we perceive, remember, and discover cultural artifacts. When we analyze modern interfaces through a digital humanities lens, the primary object of study is not just the code, but the reciprocal relationship between user intent and algorithmic coercion.
+
+AI reduces us to patterns by showing and mirroring many aspects of human behavior and communication. Even though humans are more complicated than the data produced, AI is constantly analyzing and collecting data. It learns how certain demographics interact with it and would curate responses and products based on the recognized patterns humans unconsciously emit. AI takes the similarities between people and understands common human tendencies as well. 
+
+We end up being reduced because patterns leave out the individuality and personal meaning humans have. Human identity is shaped by experiences, memories, emotions, and choices that cannot be represented as data. People also change, contradict themselves, and are unpredictable. AI focuses on what we repeatedly do, which turns us into a pattern to continue analyzing. Therefore, AI reduces us to patterns since it treats the data we produce as an adequate representation of who we are rather than the complexities of what it actually means to be human (the things we don't input to its systems). 
+
+Tools such as GitHub or an AI assistance, for example, ChatGPT would respond back to you the same way you talk to it. If you talk professionally or in slang, it would respond to fit that vibe and curate personal needs off those specific words, phrases, etc that humans use. I've accepted the fact that AI has such a wide range of data on us.
+
+---
 
 ## Attribution & AI Use
-- **Tools used**: Claude 3.5 Sonnet (brainstorming conceptual taxonomy)
-- **AI prompts**: "Suggest 3 ways to deconstruct an algorithmic feed into its computational and ideological components."
-- **What AI generated**: General categories for interaction metrics and recommendation cascades.
-- **What you changed or decided**: Shifted the inquiry away from commercial marketing metrics toward cultural epistemology and memory preservation.`
+- **Tools used:** Browser DevTools, ChatGPT.
+- **Human Authoring:** Conceptual framing, critical questions, empirical observation of algorithmic mirroring.`
     },
     {
       id: "week03",
@@ -55,24 +62,39 @@ Reverse-engineering reveals that platforms are not neutral conduits for informat
       category: "Identity & Visuals",
       tags: ["Facial Recognition", "Latent Space", "Identity"],
       summary: "Exploring algorithmic portraiture, latent representations of the self, and what it means to co-construct identity with machine vision.",
-      markdown: `# Week 3 – Selfie & Identity
+      markdown: `# Week 3, Make #2: Data Self-Portrait & Identity
+
+**Theme:** Algorithmic Representation, Selfhood, and Co-Constructed Identity  
+**Tools Used:** Personal data tracking, AI synthesis tools
+
+---
 
 ## The Artifact
-An algorithmic self-portrait series comparing human-curated photographic self-presentation with machine-generated latent interpolations. By feeding photographic portraits through multiple computer vision classifiers and diffusion models, the artifact reveals the biases and aesthetic flattening inherent in algorithmic gaze.
+
+*A digital exploration into how identity is represented, categorized, and co-constructed through interaction with algorithmic systems and generative tools.*
+
+---
 
 ## Process Notes
-- Used Stable Diffusion (local checkpoint) and image-to-image prompting with neutral variance sliders.
-- Audited automated descriptive alt-text and classification tags generated by vision models.
-- Documented moments where the model altered facial features, lighting, and cultural markers toward eurocentric beauty standards.
+- Mapped personal daily digital traces, interaction habits, and communicative patterns.
+- Examined how algorithmic platforms categorize behavioral signals into demographic and consumer buckets.
+- Tested how generative tools interpret personal descriptions and stylistic voice.
+
+---
 
 ## Reflection
-Identity in the digital era is no longer strictly internal or interpersonal; it is mediated by the statistical averages of massive training corpora. Co-constructing an identity with AI highlights the tension between idiosyncratic selfhood and algorithmic stereotypes.
+
+“Authenticity” when identity is co-constructed with AI means that there is an active choice in being and expressing who you are. That there is originality. Especially in whatever is being input into the AI. Authenticity means that there is still recognition in whatever is original and expressed by a person. 
+
+Identity is not always created by ourselves alone. Outside sources contribute to the making of each and every individual’s identity: family, culture, education, and technology influence how we think about ourselves. Co-constructing identity with AI is just an influence on ones-self and a change in relationships that help build an identity. 
+
+We can still be authentic when being co-constructed with AI because there is still an aspect of using our own thinking and biases when interacting with AI. If an output still represents what a person believes and follows their choices, there is still an aspect of authenticity. Therefore, authenticity is less about creating with AI and more about maintaining autonomy (of thoughts and decisions). AI only acts as a tool for discovery.
+
+---
 
 ## Attribution & AI Use
-- **Tools used**: Stable Diffusion (ComfyUI local instance), Gemini
-- **AI prompts**: Prompted for neutral photographic variations and analytical terms regarding latent space clustering.
-- **What AI generated**: Synthesized portrait iterations and vocabulary suggestions.
-- **What you changed or decided**: Curated the failure states and stereotypical shifts as the primary critical exhibits.`
+- **Tools used:** AI text assistance, personal data inventory.
+- **Human Authoring:** Selected personal data attributes, guided the reflective inquiry, evaluated the authenticity of outputs.`
     },
     {
       id: "week04",
@@ -373,28 +395,49 @@ Ultimately, this network shows that visualizations aren’t neutral whatsoever. 
     {
       id: "week09",
       weekNumber: 9,
-      title: "Bots & Generators",
+      title: "Make #8: Synthetic Media & Generation",
       category: "Bots & Code",
       tags: ["Chatbots", "Procedural Generation", "Satire"],
       summary: "An interactive pedagogical bot that interrogates users on copyright, labor attribution, and the philosophical status of synthetic text.",
-      markdown: `# Week 9 – Bots & Generators
+      markdown: `# Week 9, Make #8: Synthetic Media & Generation
+
+**Project Title:** *Medieval Kingdom in the Clouds*  
+**Theme:** Iterative Prompt Engineering, Visual Framing, Perspective, and Human-AI Co-Creation  
+**Tools Used:** Generative AI Image Tools (Prompt-to-Image)
+
+---
 
 ## The Artifact
-An interactive conversational chatbot programmed with a critical persona. Instead of providing answers, the bot interrogates users about the provenance of their questions, the compute required to respond, and the invisible annotators who trained its weights.
 
-## Process Notes
-- Designed a finite-state conversational tree with probabilistic fallbacks.
-- Structured system prompts with strict ontological constraints.
-- Integrated response latency simulation to emphasize computational weight.
+*A synthetic media generation experiment exploring the limits of AI image generation when translating a personal artistic vision into reality—specifically, creating a fantasy medieval kingdom floating in the clouds.*
+
+---
+
+## Process & Iterative Prompting
+
+In this make, I explored how iterative prompting and specific directional adjustments shape generative visual outputs. Rather than accepting the initial raw image generated by the AI, I guided the process through several design iterations:
+
+1. **Initial Concept:** Started with a baseline concept of a medieval kingdom floating high in the clouds, establishing the architectural style and fantasy setting.
+2. **Camera & Perspective Shift (The Balcony Angle):** To change how the viewer experiences the space, I introduced a balcony perspective. Rather than an impersonal aerial wide shot, framing the scene from a balcony makes the world feel smaller and places the viewer directly inside the environment as an inhabitant or visitor.
+3. **Atmospheric Lighting & Vibe:** Adjusted the lighting, cloud density, and overall atmospheric mood to match the specific emotional tone of my imagination.
+4. **Wrestling with AI Over-Interpretation:** Handled the tendency of generative models to add extraneous decorative details or deviate from subtle instructions when simple changes were prompted.
+
+---
 
 ## Reflection
-Generative bots often disguise their mechanical nature behind an illusion of effortless empathy. By deliberately breaking the conversational illusion, bots can become powerful tools for algorithmic critique.
+
+Because AI can generate endlessly, creativity is more than just producing something new or visually appealing. It means having an original idea, experimenting with different possibilities, and making decisions about what you want to create. Even though AI can generate endless images, not every result represents what someone actually imagines. This shows how important human creativity and input is in terms of art. 
+
+In generative work, humans come up with original ideas and pave the direction it should go. In my project, for example, I imagined a medieval kingdom in the clouds and decided what elements to include, what vibe there should be, etc. I also made decisions on changing the perspective, lighting, and overall atmosphere to get it as close to my imagination as possible. Like I introduced a balcony perspective because I wanted the world to feel smaller and the viewer feel more like they are in it. These decisions came from my own imagination, rather than AI dividing everything independently. 
+
+My experience building this was interesting because I could see how the simplest instruction on a change could produce a completely different image. I started with a very basic idea and told it to change simple things, but the AI still went ahead and changed more. I had control over the direction of where the images would go, but not complete control over the final results. I could decide what I wanted to change, what I wanted to include, but AI sometimes interpreted my prompts differently than I intended and it would add details I didn’t ask for. And even if I were to be specific, the way that I interpret my description of my vision is very different from how the AI or someone else may view it. This made me struggle because I didn’t know how to make the AI produce what I wanted it to.
+
+---
 
 ## Attribution & AI Use
-- **Tools used**: JavaScript, Claude 3.5 Sonnet
-- **AI prompts**: "Help design system prompt instructions that force a model to respond with Socratic inquiries regarding its own training data origins."
-- **What AI generated**: Prompt rule templates.
-- **What you changed or decided**: Authored all dialogue branches and crafted the specific critical personality.`
+- **Tools used:** Generative Image Model (Text-to-Image)
+- **Human Authoring:** Originated the conceptual world-building, selected the visual motifs, directed the camera perspective (balcony view), refined lighting conditions, evaluated iterations, and established creative constraints.
+- **AI Contribution:** Produced raw candidate renderings based on textual descriptions and synthesized cloud and architectural textures.`
     },
     {
       id: "week10",
@@ -506,6 +549,14 @@ Visually, I wanted to show the complicated, yet organized nature of AI in the sl
 
 ---
 
+## Reflection
+
+My research reveals that the high-tech, “frictionless” perception of AI often hides the human labor that makes it possible. Content moderation is not automated—it is powered by low-wage workers who are exposed to disturbing and harmful content daily so that users and AI models are protected from it. These workers often face low wages, long shifts, strict performance targets, and a lack of adequate mental health support. Strict Non-Disclosure Agreements (NDAs) further silence them, preventing them from speaking out about their working conditions. By understanding this, it shows that AI is not a completely self-sufficient system, but one that is built on the exploitation of invisible labor.
+
+This visual project highlights the systemic nature of this labor by breaking down where it happens, who performs it, and why it remains hidden. By bringing attention to the human cost of AI, it challenges the idea of AI being purely autonomous and encourages us to consider the ethical responsibilities of tech companies toward the workers who sustain their platforms.
+
+---
+
 ## Attribution & Sources
 * **Scholarly & Legal Research:**
   - NYU Stern Center for Business and Human Rights: Research on third-party contracting and content moderation.
@@ -572,7 +623,9 @@ I believe AI can become more sustainable, but that means companies need to devel
 
 ---
 
-## Personal Reflection: Everyday AI Use
+## Reflection: Personal Use & Systemic Action
+
+### Personal Reflection: Everyday AI Use
 
 I find that I use AI to help simplify and explain assignments or terms to me. On average, I probably go into an AI search engine 5-6 times a week. The amount of energy I use is equivalent to the amount of electricity used if I run a microwave for ~20 seconds or keep a 10watt LED light bulb on for about 10 minutes. 
 
@@ -634,9 +687,9 @@ The future of artificial intelligence is not predetermined by computational laws
       prompt: "Reflect 1: What counts as 'making' in the age of AI? What might be gained/lost when machines participate in making?",
       status: "Complete",
       date: "Week 01",
-      markdown: `# Week 1 Reflection: Making in the Age of AI
+      markdown: `> **Course Prompt:** What counts as “making” in the age of AI? What might be gained/lost when machines participate in making?
 
-> **Course Prompt:** What counts as “making” in the age of AI? What might be gained/lost when machines participate in making?
+# Week 1 Reflection: Making in the Age of AI
 
 ## 1. Key Insight: The Shift from Execution to Intentionality
 Historically, "making" implied a direct haptic and material relationship between the creator, the tool, and the raw material—whether chiseling stone, typing code, or arranging sentences on a blank page. In the age of generative models, "making" undergoes an ontological shift: the primary human labor transitions from physical and syntactic execution to **conceptual framing, intentional constraint, and critical curation**.
@@ -656,20 +709,15 @@ In this week's Reverse Engineering make, I inspected algorithmic recommendation 
       prompt: "Reflect 2: Can AI help us define what it means to be human, or does it reduce us to patterns?",
       status: "Complete",
       date: "Week 02",
-      markdown: `# Week 2 Reflection: Patterns vs. The Human Condition
+      markdown: `> **Course Prompt:** Reflect 2: Can AI help us define what it means to be human, or does it reduce us to patterns?
 
-> **Course Prompt:** Can AI help us define what it means to be human, or does it reduce us to patterns?
+# Week 2 Reflection: Patterns vs. The Human Condition
 
-## 1. Key Insight: The Mirror of High-Dimensional Statistics
-Artificial intelligence operates by finding high-dimensional statistical regularities across human-produced corpora. In doing so, it acts as a mirror: it reveals our repetitive linguistic habits, cliches, societal stereotypes, and aggregate tendencies. In one sense, AI inherently reduces human expression to statistical probability.
+AI reduces us to patterns by showing and mirroring many aspects of human behavior and communication. Even though humans are more complicated than the data produced, AI is constantly analyzing and collecting data. It learns how certain demographics interact with it and would curate responses and products based on the recognized patterns humans unconsciously emit. AI takes the similarities between people and understands common human tendencies as well. 
 
-Yet, paradoxically, this reduction serves to highlight what is fundamentally *not* pattern-bound in human life: our capacity for deliberate refusal, moral contradiction, embodied vulnerability, and radical love. By observing what machines generate effortlessly (syntactic fluency, genre pastiche), we obtain a clearer appreciation for what remains irreducibly human (lived mortality, ethical commitment, and somatic grief).
+We end up being reduced because patterns leave out the individuality and personal meaning humans have. Human identity is shaped by experiences, memories, emotions, and choices that cannot be represented as data. People also change, contradict themselves, and are unpredictable. AI focuses on what we repeatedly do, which turns us into a pattern to continue analyzing. Therefore, AI reduces us to patterns since it treats the data we produce as an adequate representation of who we are rather than the complexities of what it actually means to be human (the things we don't input to its systems). 
 
-## 2. Evidence & Analysis
-When examining computational text generators, the most striking quality is their lack of existential stake. A model can generate an elegy or a philosophical confession, but it has never experienced loss. The words are mathematically probable, but existentially vacant.
-
-## 3. Looking Forward
-- Deepen reading on cultural analytics and how statistical modeling intersects with humanistic hermeneutics.`
+Tools such as GitHub or an AI assistance, for example, ChatGPT would respond back to you the same way you talk to it. If you talk professionally or in slang, it would respond to fit that vibe and curate personal needs off those specific words, phrases, etc that humans use. I've accepted the fact that AI has such a wide range of data on us.`
     },
     {
       weekNumber: 3,
@@ -677,17 +725,15 @@ When examining computational text generators, the most striking quality is their
       prompt: "Reflect 3: What does 'authenticity' mean when identity is co-constructed with AI?",
       status: "Complete",
       date: "Week 03",
-      markdown: `# Week 3 Reflection: Authenticity & Co-Constructed Identity
+      markdown: `> **Course Prompt:** Reflect 3: What does “authenticity” mean when identity is co-constructed with AI?
 
-> **Course Prompt:** What does “authenticity” mean when identity is co-constructed with AI?
+# Week 3 Reflection: Authenticity & Co-Constructed Identity
 
-## 1. Key Insight: Authenticity as Relational Agency
-If our photographic portraits, writing styles, and public personas are filtered through machine learning algorithms, "authenticity" can no longer be defined as an unmediated, pure self. Identity has always been socially co-constructed through language, dress, and institutional norms; AI simply adds another layer of algorithmic mediation.
+“Authenticity” when identity is co-constructed with AI means that there is an active choice in being and expressing who you are. That there is originality. Especially in whatever is being input into the AI. Authenticity means that there is still recognition in whatever is original and expressed by a person. 
 
-Authenticity in an AI-saturated culture becomes a matter of **transparency and intentional agency**: acknowledging the feedback loops between algorithmic recommendations and self-expression, rather than pretending our tastes exist in a vacuum.
+Identity is not always created by ourselves alone. Outside sources contribute to the making of each and every individual’s identity: family, culture, education, and technology influence how we think about ourselves. Co-constructing identity with AI is just an influence on ones-self and a change in relationships that help build an identity. 
 
-## 2. Studio Evidence
-In generating latent portrait variations for Week 3's make, the diffusion model constantly steered facial features toward generic homogenized beauty standards. Claiming authenticity required deliberately subverting those automated averages.`
+We can still be authentic when being co-constructed with AI because there is still an aspect of using our own thinking and biases when interacting with AI. If an output still represents what a person believes and follows their choices, there is still an aspect of authenticity. Therefore, authenticity is less about creating with AI and more about maintaining autonomy (of thoughts and decisions). AI only acts as a tool for discovery.`
     },
     {
       weekNumber: 4,
@@ -697,16 +743,21 @@ In generating latent portrait variations for Week 3's make, the diffusion model 
       date: "Week 04",
       markdown: `> **Course Prompt:** Reflect 4: Is AI a collaborator, tool, or plagiarist in storytelling?
 
-# Week 4 Reflection: AI in Storytelling & Comic Creation
+# Week 4 Reflection: Comic and Storytelling
 
-In creating my comic *Counting the Words*, I explored how prevalent AI has become in writing and how deceptive its initial speed can be. When first discovering AI as a creative tool, you can be amazed at how efficient and productive it appears—in the comic, the protagonist activates "creative mode" and suddenly watches 4,872 words stream across her screen in a single hour, gathering and organizing ideas in seconds. 
+## Course Prompt Reflection: AI as Tool vs. Collaborator
+In my opinion, AI is a tool in storytelling because it is a good resource for editing personal ideas. To me, storytelling comes from imagination and original ideas that you, as a person, have. AI is not able to exactly/fully replicate a human's personal vision for a story since it is made up by an individual (and each individual has a different way of thinking). AI is used as a tool to help further develop stories, but having it create the story may go against your own imagination. 
 
-However, making this artifact demonstrated the real limits of treating AI as an autonomous collaborator or substitute for human authorship. While the AI easily generated a baseline narrative after I presented my initial ideas, it did not fully reflect the specific vision I had. It lacked genuine human imagination: it creates by recombining descriptions according to its own probabilistic logic rather than lived emotional understanding. 
+For AI to be a collaborator, it would have to help you come up with ideas and then build off combined prompts for an output. AI being a tool is similar to being a collaborator, but without the auto-generated ideas it produces for you. As I learned in Make 3, AI only knows what to output based on my description, yet it would also come up with its own depiction of certain panels. This made it clear to me that it is only used as a tool to visually create my ideas and even condense them down to something more concise. 
 
-The formatting and details generated by the AI were full of visual errors, misaligned compositions, and duplicate words. The AI decided what everything would look like on its own terms, obscuring what I actually envisioned. Without manual human intervention—carefully editing the dialogue, redesigning panel layouts, and correcting errors—the story would be messy, incoherent, and capable of conveying an entirely different message than what was intended.
+There will always be a collaboration aspect of AI because you are using it, but I still think that having it as a collaborator means having unintentional biases input into the work and your own personal ideas will not be fully reflected. If AI is used as a tool, it will be more specific to your own ideas and will leave more originality in the final output.
 
-Ultimately, AI functions not as an authorial partner or simple plagiarist, but as an imperfect, high-speed drafting tool. It can produce rapid volume, but the imagination, critical curation, and emotional resonance necessary to make a story meaningful still belong fundamentally to human intention.
-`
+## Studio Reflection: Comic Creation & Process (Counting the Words)
+In this comic, I wanted to show how prevalent AI is in writing. I wanted to show that when you first discover it as a tool, you can be amazed as to how efficient and effective it may be. In the comic, not only does the girl write an absurd amount of words within an hour, but all her ideas are gathered, stored, and used in one place at one time. Similarly to how I created the comic, the AI easily generated the story and helped me come up with a baseline for the comic after I presented my ideas to it. 
+
+On the other hand, AI didn’t fully reflect the ideas I had for the comic, leading me to manually continue to design the panels and tweak the dialogue to match my vision.
+
+The formatting of some of the panels was also off, as it had some visual errors and a lot of duplicate words. The AI decided what everything would look like and the vision that I had was not shown. This also made me realize how AI doesn’t have the same imagination as humans. It can create, but it’s creating a description that it interprets in its own way. Without editing the panels and dialogues after AI, the comic would be messy, not make sense, and may even convey a different message than what I intended it to.`
     },
     {
       weekNumber: 5,
@@ -718,12 +769,19 @@ Ultimately, AI functions not as an authorial partner or simple plagiarist, but a
 
 # Week 5 Reflection: GIF & Remix Culture
 
+## Course Prompt Reflection: Authorship and Remix Culture
+AI makes remixing so powerful and automated that we have to reconsider where we draw the boundary between using a tool creatively and having the tool create for us. With traditional art, when a person creates a work, the person is the author. With AI, it can become that a human idea becomes a generated output then edits, leading to the final work. 
+
+AI dramatically expands the process of context and authorship because of the difference in scale and automation. Humans must make contributions to own art. This connects to what digital creativity is and the difference between using AI as a tool and delegating a creation to AI. Because AI performs transformations and creations itself, it forces us to reconsider how much human intentions necessary for something to count as genuinely authored. Therefore, ownership of AI-made art is dependent on whether AI was being used as a tool or not.
+
+## Studio Reflection: Looping Motion, Remix, and the GIF (Outta there!)
 When an image repeats instead of standing still, it creates something continuous and gives dimension to something that was originally still. Unlike a still image that people just glance at, looping can draw attention to the subject longer because of how there is constant movement. Depending on what is being looped and the movement, there can be meaning in the loop, as its repetitiveness can change the way things are thought out and at the same time, it leaves room for individual interpretation. 
 
-The caption and the swirly moving effect shows the human choice in my GIF since it was changed from the original photo. In terms of automation and pattern, the original photo is in a repeated swirl motion. Although I didn’t use AI, I realized how it can complicate ideas of authorship and originality because using a photo that isn’t original is recontextualizing everything. GIF creators are actively reshaping existing media rather than simply consuming and AI is so powerful and automated that we have to reconsider where we draw the boundary between using a tool creatively and having the tool create for us. 
+The caption and the swirly moving effect shows the human choice in my GIF since it was changed from the original photo. In terms of automation and pattern, the original photo is in a repeated swirl motion. 
 
-The creation of GIFs has the human connection in the meme and idea part, but because AI can help create it, the process of context and authorship may be blurred because it might not be clear where humans make contributions. There’s a difference between using AI as a tool and delegating creation to it.
-`
+Although I didn’t use AI, I realized how it can complicate ideas of authorship and originality because using a photo that isn’t original is recontextualizing everything. GIF creators are actively reshaping existing media rather than simply consuming and AI is so powerful and automated that we have to reconsider where we draw the boundary between using a tool creatively and having the tool create for us. 
+
+The creation of GIFs has the human connection in the meme and idea part, but because AI can help create it, the process of context and authorship may be blurred because it might not be clear where humans make contributions. There’s a difference between using AI as a tool and delegating creation to it.`
     },
     {
       weekNumber: 6,
@@ -733,14 +791,15 @@ The creation of GIFs has the human connection in the meme and idea part, but bec
       date: "Week 06",
       markdown: `> **Course Prompt:** Reflect 6: What do we gain/lose when machines “read” literature for us?
 
-# Week 6 Reflection: Reading Literature with Machines
+# Week 6 Reflection: Compare Voyant vs. GPT Text Analysis
 
-When we ask machines or different AI tools to “read” literature for us, we lose the aspect of human thinking and connection to the real world and real experiences. This assignment made me realize that we also lose emotion and imagination in analysis. Machines may reduce literature to numbers and patterns instead of meaning (as shown by Voyant). Other people created original works of literature, and using a machine may take away from the purpose of having humanly-created works of writing: to interpret and find the deeper meaning of the work based on one’s personal thoughts and experiences. 
+When we ask machines/different AI tools to “read” literature for us, we lose the aspect of human thinking and connection to the real world and real experiences. This assignment made me realize that we also lose emotion and imagination in analysis. Machines may reduce literature to numbers and patterns instead of meaning (as shown by Voyant). Other people created original works of literature, and using a machine may take away from the purpose of having humanly-created works of writing: to interpret and find the deeper meaning of the work based on one’s personal thoughts and experiences. 
 
-On the other hand, we gain deeper insight on certain aspects we might’ve missed. Machines can analyze literature quickly and efficiently, compare and contrast, provide different perspectives, and can assist us in understanding and finding patterns that humans may overlook. 
+Literature is subjective. A lot of times, its meaning comes from human interpretation based on cultural perspectives and social experiences that machines do not have. Not only do we think less critically, but machines may make literature become less emotional because they are not connecting it to their own feelings like humans tend to do. 
 
-Something that I noticed was that both machines interpreted the same prompt differently. Voyant focused on specific words and phrases while GPT did a broader analysis and dove deeper in the whole meaning rather than showing graphs and visuals of the word analysis. Overall, machines are useful for telling us what patterns exist and can give reasons as to why, but humans are better at considering why those patterns matter.
-`
+On the other hand, we gain deeper insight on certain aspects we might’ve missed. Machines can analyze literature quickly and efficiently, compare and contrast, provide different perspectives, and can assist us in understanding and finding patterns that humans may overlook. Machines are way more efficient than humans and could provide analysis with less bias as well.
+
+Something that I noticed was that both machines interpreted the same prompt differently. Voyant focused on specific words and phrases while GPT did a broader analysis and dove deeper in the whole meaning rather than showing graphs and visuals of the word analysis. Overall, machines are useful for telling us what patterns exist and can give reasons as to why, but humans are better at considering why those patterns matter.`
     },
     {
       weekNumber: 7,
@@ -750,17 +809,23 @@ Something that I noticed was that both machines interpreted the same prompt diff
       date: "Week 07",
       markdown: `> **Course Prompt:** Reflect 7: How does AI reshape global geographies of power, labor, and environment?
 
-# Week 7 Reflection: Global Geographies of AI Infrastructure
+# Week 7 Reflection: Build a Digital Map of AI’s Infrastructure
 
-The most surprising discovery when investigating AI infrastructure is how much human labor and physical infrastructure are hidden behind a digital service that is so accessible to everyone anywhere. AI systems require so much electricity and physical resources that the responsibility and environmental burden are spread across vastly different regions of the world, yet so much of this information is actively kept hidden from the public.
+## Course Prompt Reflection: Global Geographies of Power, Labor, and Environment
+AI reshapes global geographies of power, labor, and environment because it has so much influence on where technology is developed, who controls it, where people work, and which communities and environments suffer and benefit from it. AI seems like something that exists only and mostly online, but underneath the surface, it is a tool that greatly depends on physical resources, human workers, and data centers all around the world. 
 
-Mapping corporate headquarters, data centers, and mining sites shows that AI is not simply digital. Although people interact with it effortlessly through websites, applications, and conversational chatbots, these interfaces depend on a global network of physical extraction and human labor. The geography of this system highlights an extreme, uneven distribution of costs and benefits:
-- **Corporate Power:** Major tech corporations headquartered in affluent, dense hubs like Silicon Valley capture the vast majority of financial wealth, intellectual property, and decision-making power.
-- **Resource Extraction & Dangerous Labor:** Mining centers like those in the Democratic Republic of the Congo (DRC) suffer severe labor exploitation, hazardous artisanal mining conditions, low pay, and environmental destruction to provide cobalt and copper essential for electronic hardware.
-- **Hidden Energy Corridors:** Hyperscale data centers are tucked away in rural regions, quietly drawing immense quantities of local electricity and cooling water.
+For example, a company headquartered in the U.S. might develop an AI system using tools and resources that would be manufactured in China. There is a global network in which different places contribute resources but do not necessarily receive equal economic benefit or decision-making power because the connection (corporate headquarters) between human interactions and the internal side of AI is located somewhere else. This also shows how wealthy countries have advantages. 
 
-This research connects directly to the core tenets of **Data Feminism**: the locations and connections we choose to map influence what forms of power become visible and which remain obscured. Mapping AI cannot be limited to cataloging technology companies; it must interrogate whose labor makes computational intelligence possible, who profits from its deployment, and whose lived experiences are systematically marginalized in the global supply chain.
-`
+In terms of labor, AI is something that is growing so fast that it changes employment. It automates tasks, changes existing jobs, and leads to many inequalities in the job market. This connects to the cost of AI on the environment. Not only does AI require more human support behind the scenes in gathering materials and feeding it information, but it requires large amounts of electricity, water, and overall physical resources. Data centers use powerful computers and systems to train and operate the AI systems and keep them running. Growing demand for AI can increase pressure on local electricity grids and water supply (especially in areas that might already experience shortages). One more thing is that the environmental costs are very unevenly distributed. Communities near data centers and mining operations may experience more local environmental impacts while the benefits of AI are enjoyed by people farther away.
+
+## Studio Reflection: Digital Map Artist Statement
+Firstly, at a glance, a pattern is that the different categories of infrastructure are placed in similar areas. The hardware factories, software companies, and data centers are close together, while extraction sites are placed further away. This is because natural resources are naturally found in areas with the right conditions. This pattern reveals that high-resource operations, such as extraction sites and large data centers, are typically placed away from major cities because of the environmental and infrastructural demands. 
+
+On the other hand, software companies and manufacturing plants are closer to tech hubs, where companies and human capital are concentrated. This spatial distribution reinforces how geography reflects power in the AI supply chain. Wealthier countries control the high-value sectors, like software design and data architecture, while poorer regions often bear the burden of extraction and low-wage processing. 
+
+This map challenges the idea that AI is entirely virtual. It makes viewers realize that AI has physical impacts on the real world, as they are able to visually connect where technology is created with the communities and environments it affects. Seeing the locations pinned on a map makes the global supply chain feel tangible, rather than just an abstract concept. 
+
+Overall, my map visualizes the unequal distribution of benefits and consequences of AI. Creating this map made me realize that even if AI systems seem separated from nature and human labor, they are dependent on both.`
     },
     {
       weekNumber: 8,
@@ -770,31 +835,37 @@ This research connects directly to the core tenets of **Data Feminism**: the loc
       date: "Week 08",
       markdown: `> **Course Prompt:** Reflect 8: Who is visible/invisible in AI networks? How does visualization reveal or obscure power?
 
-# Week 8 Reflection: Visibility and Invisibility in Networks
+# Week 8 Reflection: Networks of Knowledge & Power
 
-AI is not merely software or algorithmic code: it is an extensive planetary network of physical resources, human labor and expertise, capital investment, and corporate governance. Mapping these relationships in a network graph reveals that what is least visible in popular culture is often what is most essential to AI's actual existence.
+## Course Prompt Reflection: Visibility, Invisibility, and Power in AI Networks
+AI networks involve many people and resources but they are not equally visible. On the surface, people usually see the large tech companies, engineers, and AI tools instead of the people and resources behind them. For example, AI depends on workers who review and feed data to train the algorithms. It also depends on artwork, writing, and other information that is curated by humans. In addition, AI required data centers, electricity, water, and other natural resources to operate. These parts are often more invisible. 
 
-In network visualizations, visibility directly correlates with perceived authority:
-- **Visible Power:** Mega-corporations like Google, Microsoft, and OpenAI, alongside physical processing hubs like hyperscale data centers, occupy central positions with high node connectivity and extensive edge networks.
-- **Invisibilized Labor & Impact:** Front-line laborers, cobalt miners in the DRC, local farming communities affected by water table depletion, and gig annotators training models are relegated to peripheral nodes or excluded entirely from corporate reporting.
+Visualization can help reveal these hidden connections by showing how data, workers, companies, and resources are connected. You get to see which companies and countries have the most power, the type of labor behind AI creation, etc. This helps us understand who contributes and benefits from AI. 
 
-Their position in the network raises critical questions about who captures the benefits of artificial intelligence and who bears the physical, health, and environmental costs of its production.
+However, visualization can also hide important information/details depending on the focus. An example where visualization obscures power is that if there is more focus on the creation of batteries and chips like CPUs or GPUs, there is less focus on the companies and mining aspect; like how the lithium for batteries is extracted from the ground and what companies from what countries control it. In Chile, the mines are controlled by multiple joint countries and most economic revenue goes to them (companies like Mitsubishi). Another example would be in my own AI networking map. My focus was on the process from mine to the community. This blurs the line of economic aspects and affects that AI has. 
 
-Furthermore, creating this network visualization proves that network graphs are never neutral representations of objective fact. Every design decision—which entities to include, how clusters are classified, what colors are chosen, and which relationships are drawn—fundamentally dictates which forms of power become visible and which remain hidden. If I had structured the network around venture capital and equity holdings rather than the physical flow of materials, completely different entities would dominate the center. Visualizations inherently reflect the values and critical agenda of the person designing them.
-`
+Therefore, it is important to look beyond what is immediately visible through visualization because it can help us understand AI networks on a deeper level since the way AI is presented can influence how people understand and judge the technology.
+
+## Studio Reflection: Network Visualization Artist Statement (Mine to AI)
+Visualizations help show which companies and countries have the most power, the type of labor behind AI creation, etc. This helps us understand who contributes and benefits from AI. However, visualization can also hide important information and details depending on the focus. 
+
+In my own AI networking map, *Mine to AI: The Hidden Supply Chain*, my focus was on tracing lithium from Chilean brine extraction pools to global tech consumers. While this made the physical journey visible, it necessarily blurred some of the intricate economic layers and international treaties. Visualization gives us critical sight, but we must remain conscious of what remains off-screen.`
     },
     {
       weekNumber: 9,
       title: "Creativity in Endless Generation",
       prompt: "Reflect 9: What is creativity when AI can generate endlessly? Where is the human in generative work?",
-      status: "In Progress",
+      status: "Complete",
       date: "Week 09",
-      markdown: `# Week 9 Reflection: Creativity in Endless Generation
+      markdown: `> **Course Prompt:** Reflect 9: What is creativity when AI can generate endlessly? Where is the human in generative work?
 
-> **Course Prompt:** What is creativity when AI can generate endlessly? Where is the human in generative work?
+# Week 9 Reflection: Creativity in Endless Generation
 
-## 1. Key Insight: Scarcity, Care, and Human Curation
-When synthetic text and images can be produced with zero marginal cost, infinite quantity devalues mere output. Creativity is no longer defined by the ability to fill blank pages, but by the capacity for discernment, thematic depth, emotional truth, and ethical restraint.`
+Because AI can generate endlessly, creativity is more than just producing something new or visually appealing. It means having an original idea, experimenting with different possibilities, and making decisions about what you want to create. Even though AI can generate endless images, not every result represents what someone actually imagines. This shows how important human creativity and input is in terms of art. 
+
+In generative work, humans come up with original ideas and pave the direction it should go. In my project, for example, I imagined a medieval kingdom in the clouds and decided what elements to include, what vibe there should be, etc. I also made decisions on changing the perspective, lighting, and overall atmosphere to get it as close to my imagination as possible. Like I introduced a balcony perspective because I wanted the world to feel smaller and the viewer feel more like they are in it. These decisions came from my own imagination, rather than AI dividing everything independently. 
+
+My experience building this was interesting because I could see how the simplest instruction on a change could produce a completely different image. I started with a very basic idea and told it to change simple things, but the AI still went ahead and changed more. I had control over the direction of where the images would go, but not complete control over the final results. I could decide what I wanted to change, what I wanted to include, but AI sometimes interpreted my prompts differently than I intended and it would add details I didn’t ask for. And even if I were to be specific, the way that I interpret my description of my vision is very different from how the AI or someone else may view it. This made me struggle because I didn’t know how to make the AI produce what I wanted it to.`
     },
     {
       weekNumber: 10,
@@ -804,20 +875,23 @@ When synthetic text and images can be produced with zero marginal cost, infinite
       date: "Week 10",
       markdown: `> **Course Prompt:** Reflect 10: How does AI change our relationship to play, rules, and narrative?
 
-# Week 10 Reflection: Games, Rules, and Interactive Play
+# Week 10 Reflection: Games and Play
 
-Games communicate ideas in fundamentally different ways than traditional writing. Instead of simply explaining a situation from a passive distance, interactive games allow players to actively participate, experiment with choices, and experience how specific decisions influence outcomes.
+## Course Prompt Reflection: Play, Rules, and Narrative
+AI changes our relationship to play, rules, and narrative by making games more interactive and adaptable. In terms of playing games, traditionally, games follow rules created by developers, and players make choices within those boundaries. However, with how extensive AI can be and having it in hand, AI changes how these rules work by allowing games to respond to players actions, adjust difficulty, and create new challenges. 
 
-In developing my game *the perfect lyrics*, play became a tool to model the reality of human-AI interaction. Through the framing of a music assignment where a student attempts to generate lyrics for a 120bpm track, the game forces players to confront the real frictions of prompt engineering:
-- How much contextual information to give the AI,
-- When to push back and correct its hallucinations or stylistic errors,
-- When to accept unexpected creative suggestions, and
-- When to revise a prompt versus accepting an imperfect result.
+AI can make games more personalized because it stores patterns and data to make future decisions. Players can interact with AI and will respond differently because there is a blurred line between what is and is not allowed in game rules. This makes games feel less predictable. This also changes the player's relationship with control because the game no longer has restrictive boundaries. Therefore, AI changes our relationship to games by not making players out to always follow a predetermined story and more like participants that shape the gaming experience. 
 
-Instead of reading abstract theories about algorithmic creativity, the interactive game reveals the necessity of human guidance. AI can be a useful creative tool, but it does not intrinsically understand human emotional intentions, musical rhythm, or poetic subtext. It demands continuous human direction, active evaluation, and personal judgment.
+It also raises questions about who has control over a game: the developer, player, or is it fully AI, and what boundaries can AI produce? Play becomes less predictable because the interactions change completely when AI is implemented into gaming. Additionally, when AI is implemented, there begins a question of originality within creativity. It makes me wonder if the thing that is creating the game is truly AI because it is the one doing things its own way and interpretations while humans are the ones adjusting and working with it. Yes, we try to get results from AI that meet our expectations, but if we are the ones always changing our thoughts and phrasing, does that mean we are the ones creating it when we conform to AI interpretation? AI has infinite possibilities and can help with tuning one's imagination and making it reality, but can also limit our creativity because we have to work with what is given to us, not using our own creative interpretations.
 
-Furthermore, implementing AI in creative production alters our concept of authorship and play. Even when a game or song originates from a human idea, delegating generation to AI introduces machine interpretations that make players question traditional originality. Ultimately, game design reveals that creativity does not belong exclusively to humans or machines—it develops through the dynamic, interactive choices made between them.
-`
+## Studio Reflection: Twine Game Artist Statement ("the perfect lyrics")
+I learned that games communicate ideas in different ways than traditional writing. Instead of simply explaining a situation, interactive games allow players to actively participate and make decisions that influence the experience. I learned that choices are important because they give the player a sense of involvement and allow them to explore different outcomes. 
+
+In my game, the player experiences the challenges of communicating with AI by deciding how to write prompts, correct mistakes, and respond to unexpected results to get to what they need. AI collaborations helped me through the process, especially when brainstorming ideas and learning how to use Twine. However, I still had to make creative decisions myself, similar to in the game, I had to decide what the player would experience, what problems AI would create, and what message the ending would communicate. I learned that using AI does not mean giving up human creativity though, since someone still needs to guide the process and evaluate the results. 
+
+One thing I would do differently is that I would plan the branching structure first, before building it on Twine. I found it challenging to connect choices properly when going straight into it with half a plan. I also found it hard to choose what decisions the player makes, since I had to consider what was meaningful. It also took a while to figure everything out from working Twine to linking each choice. I would’ve had a better plan so I had more time to add more choices. 
+
+One more thing I would do differently is experiment with more possible outcomes since it seems like a pretty short game. It would be nice to have a little bit more purpose and challenge. Overall, this project helped me understand how games can explore human-AI relationships through interaction, rather than explanation.`
     },
     {
       weekNumber: 11,
@@ -827,19 +901,17 @@ Furthermore, implementing AI in creative production alters our concept of author
       date: "Week 11",
       markdown: `> **Course Prompt:** Reflect 11: Who does the invisible work of AI, and who profits from it?
 
-# Week 11 Reflection: The Invisible Labor of AI & Content Moderation
+# Week 11 Reflection: AI & Labor (Content Moderation)
 
-My research for Make #10 focused on the people behind content moderation and the human labor required to keep AI systems and social media platforms safe. One of the most critical lessons from this research is that content moderation is **not completely automated**. Although AI can identify certain automated patterns and flag obvious violations, human moderators are constantly required to make high-stakes decisions that demand cultural context, nuance, and human judgment. Furthermore, human moderators actively label data and evaluate outputs to train AI systems, making their labor the foundational bedrock upon which modern AI models are built.
+## Course Prompt Reflection: The Invisible Laborers of AI
+Behind AI is thousands of human workers who help make those systems function. Content moderators and outsourced workers review harmful material, organize information, and help train and improve AI systems. Many of these workers are employed through third-party companies often in the Philippines and India. Although their work is essential, they frequently remain hidden from the people using these technologies. 
 
-Despite their essential role, these workers are systematically rendered invisible. Many moderators are outsourced through third-party contracting companies rather than being directly employed by major technology corporations. Research from NYU Stern and the Harvard Journal of Law and Technology demonstrates how this contracting structure deliberately separates workers from the companies directly profiting from their labor. It isolates workers legally and socially, preventing them from accessing corporate benefits, equity, or formal recognition.
+Meanwhile, large tech companies and social media platforms benefit financially from those people’s labor. They have guard-rails and improved products that are very visible from the surface. Outsourcing companies also earn money by providing these services and labor. This creates an imbalance. Workers perform the difficult and often overlooked labor, while larger companies receive the recognition and financial benefits. Ultimately, AI is not independent. It relies on human labor whose contributions are essential, yet undervalued.
 
-Investigating this topic also revealed how difficult it is to find first-hand accounts of working conditions. Workers are bound by strict Non-Disclosure Agreements (NDAs), and technology companies enforce intense secrecy around their facilities and compensation scales. 
+## Studio Reflection: Content Moderation & Corporate Profits
+My research reveals that the high-tech, “frictionless” perception of AI often hides the human labor that makes it possible. Content moderation is not automated—it is powered by low-wage workers who are exposed to disturbing and harmful content daily so that users and AI models are protected from it. These workers often face low wages, long shifts, strict performance targets, and a lack of adequate mental health support. Strict Non-Disclosure Agreements (NDAs) further silence them, preventing them from speaking out about their working conditions. By understanding this, it shows that AI is not a completely self-sufficient system, but one that is built on the exploitation of invisible labor.
 
-The most disturbing aspect of this research was learning about the psychological and economic toll borne by moderators:
-- **Psychological Trauma:** Workers review thousands of graphic, violent, and emotionally distressing posts every shift, often under punishing algorithmic quotas, with negligible mental health counseling or psychological support.
-- **Economic Injustice:** Content moderators—frequently located in low-wage countries or economically vulnerable regions—are severely underpaid, while tech platforms generate billions of dollars in revenue and advertiser confidence made possible solely by this sanitized environment.
-
-Ultimately, artificial intelligence does not operate independently of people: it depends entirely on human work that is deliberately hidden from view. This raises urgent questions about corporate accountability, worker protections, and fair compensation. When we ask who benefits from AI, the answer is major tech corporations and their shareholders; when we ask who bears the human cost, the answer is the invisible global workforce of content moderators.`
+This visual project highlights the systemic nature of this labor by breaking down where it happens, who performs it, and why it remains hidden. By bringing attention to the human cost of AI, it challenges the idea of AI being purely autonomous and encourages us to consider the ethical responsibilities of tech companies toward the workers who sustain their platforms.`
     },
     {
       weekNumber: 12,
@@ -849,25 +921,23 @@ Ultimately, artificial intelligence does not operate independently of people: it
       date: "Week 12",
       markdown: `> **Course Prompt:** Reflect 12: Is AI sustainable? What ecological trade-offs are we willing to accept?
 
-# Week 12 Reflection: AI & Ecological Sustainability
+# Week 12 Reflection: AI & Ecology (Carbon Footprint)
 
-In my research for Make #11 on AI's carbon footprint, I investigated the overlooked environmental consequences of artificial intelligence. Because people interact with AI primarily through sleek glass screens and instant web interfaces, it is easy to forget that every algorithmic query and model training cycle consumes physical electricity, heats physical server racks, and produces real carbon emissions.
+## Course Prompt Reflection: Sustainability and Ecological Trade-offs
+Currently, I don't think AI is sustainable. It comes with significant environmental costs and requires large amounts of electricity and energy to train and operate models along with other natural resources to power data centers and keep them running. And since AI is becoming more popular, these demands increase and that puts more pressure on the environment. 
 
-### Personal AI Usage & Energy Equivalencies
-Looking at my own habits as an AI user, I find that I use AI primarily to help simplify and explain complex assignments or terminology. On average, I query an AI search engine 5 to 6 times a week. The electricity consumed by that weekly usage is roughly equivalent to running a household microwave for approximately 20 seconds, or leaving a 10-watt LED light bulb illuminated for about 10 minutes. 
+AI has benefits since it is convenient, easy to use, and useful for education, research, and solving problems. This creates the trade-off. I think some environmental costs are reasonable when AI is being used for important purposes. However, using large amounts of electricity, energy, and water just to generate unnecessary content that a simpler search engine can help with is harder to justify. We need to prioritize the environment over constant technological progress. Make AI more sustainable and find a way to stop harming the environment, then we can accept its effects a bit more.
 
-Examining this footprint forced me to evaluate which trade-offs I am personally willing to accept:
-- **What I am willing to change:** I am willing to resort to standard Google search instead of querying an AI chatbot for simple definitions and word meanings. This simple shift could cut about half of my current generative energy consumption.
-- **What I cannot change:** I rely on the chatbot to break down and simplify complex assignments for my personal understanding. The chatbot explains concepts tailored to my learning style in a manner that traditional search engines simply cannot replicate. Because it serves as an indispensable educational aid, I will not give up this aspect of my AI use.
+## Personal Reflection: Everyday AI Use
+I find that I use AI to help simplify and explain assignments or terms to me. On average, I probably go into an AI search engine 5-6 times a week. The amount of energy I use is equivalent to the amount of electricity used if I run a microwave for ~20 seconds or keep a 10watt LED light bulb on for about 10 minutes. I am willing to start resorting to google instead of an AI chatbox for things as simple as asking for definitions of words and phrases. This could save about half the energy I currently use. Something I cannot change is probably asking the chatbox to simplify assignments for me to understand. At this point, the chatbox knows how to explain things to me for my own personal understanding, and because it is a useful and helpful tool for me and this is something that the google search engine cannot do, I won’t change this part of my AI usage.
 
-### The Limits of Individual Action & The Need for Systemic Reform
-While individual awareness matters, individuals cannot solve AI's ecological footprint on their own. The primary reason AI is overused today is that the public is kept unaware of its physical consequences. Digital technology companies actively obscure the energy consumption of their datacenters and make precise per-request calculations difficult to obtain.
+## Systemic vs. Individual Action
+Individuals can change the way they use AI and learn to use it in a way where it acts as a tool. Currently, people use it to do simple things and even input unnecessary prompts. Individuals should start using it for things that regular search engines/technology can’t do. Except, individuals cannot do it all themselves. I think that the main reason AI is overused is because people don’t know the impact it has. There needs to be a systemic change. This can include putting educating pop-ups on the AI pages themselves. This way, users can understand the effect that their usage has on the planet and technology. This change would make people more mindful about AI use since it forces people to have knowledge on the topic. AI companies are their product.
 
-We need urgent **systemic change**:
-1. **Mandatory Educational Disclosures:** AI interfaces should include visible educational pop-ups informing users of the environmental impact of their queries. Forcing transparency onto the interface itself would make users much more mindful and reduce frivolous prompting.
-2. **Corporate & Algorithmic Accountability:** Tech companies must be held responsible for developing energy-efficient architectures, transitioning server farms to 100% renewable energy, and adhering to strict governmental environmental standards. 
+## Artist Statement: Visualizing the Scale of Emissions
+For my project, I focused on the carbon emissions produced by artificial intelligence. The environmental cost that concerns me the most is the amount of electricity required to operate AI systems and the increasing demand placed on data centers. I think this is important because AI is becoming a normal part of everyday life, but most people don’t consider the physical resources required to make it work. One of my main creative decisions was using comparisons to make large amounts of carbon emissions easier to understand. I compared the amount of carbon dioxide emissions it takes to train one GPT-3 model to household emissions, airplane flights, and even trees. I wanted viewers to understand the scale of the environmental impact rather than just look at the numbers and think “oh, that’s a lot”. 
 
-AI can be a powerful tool for education and creativity, and completely avoiding it is neither necessary nor realistic. However, we cannot treat computation as free or weightless. Every digital output has planetary consequences, and genuine sustainability requires holding the companies that profit from AI accountable for its ecological footprint.`
+I believe AI can become more sustainable, but that means companies need to develop more energy-efficient models, use renewable energy, and become more transparent about their environmental impact. Governments should also establish environmental standards that encourage companies to reduce emissions. This ties to personal responsibility as well. As an AI user myself, I need to be more conscious of when and why I use the technology. And I don’t think completely avoiding AI is necessary because it can be useful for education and creativity. However, people should understand that digital technology still has environmental consequences.`
     },
     {
       weekNumber: 13,
@@ -875,9 +945,9 @@ AI can be a powerful tool for education and creativity, and completely avoiding 
       prompt: "Reflect 13: Do we imagine AI futures as utopian, dystopian, or something in between? What do those visions reveal about us?",
       status: "In Progress",
       date: "Week 13",
-      markdown: `# Week 13 Reflection: Futures of AI & Humanity
+      markdown: `> **Course Prompt:** Reflect 13: Do we imagine AI futures as utopian, dystopian, or something in between? What do those visions reveal about us?
 
-> **Course Prompt:** Do we imagine AI futures as utopian, dystopian, or something in between? What do those visions reveal about us?
+# Week 13 Reflection: Futures of AI & Humanity
 
 ## 1. Key Insight: Beyond the Binary of Ruin and Salvation
 Popular culture oscillates between apocalyptic narratives of robotic obsolescence and techno-utopian fantasies of effortless abundance. Both extremes are forms of fatalism: they assume technology happens to us, absolving us of political responsibility. The real future is negotiated through regulation, cultural resistance, pedagogical reform, and grassroots digital making.`

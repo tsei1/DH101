@@ -102,6 +102,7 @@
     src = src.replace(/_([^_]+)_/g, '<em>$1</em>');
 
     // Images & Links
+    src = src.replace(/!\[([^\]]*)\]\((\.\.\/)+([^)]+)\)/g, '![$1]($3)');
     src = src.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, '<img src="$2" alt="$1">');
     src = src.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" class="inline-link" target="_blank" rel="noopener">$1</a>');
 

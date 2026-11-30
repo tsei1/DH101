@@ -1,5 +1,9 @@
-> **Markdown help:** See [markdown-guide.md](../pages/markdown-guide.md) for formatting tips and a reflection template.
+> **Course Prompt:** Reflect 9: What is creativity when AI can generate endlessly? Where is the human in generative work?
 
-# Week 9 Reflection
+# Week 9 Reflection: Creativity in Endless Generation
 
-Reflect 9: What is creativity when AI can generate endlessly? Where is the human in generative work?
+Because AI can generate endlessly, creativity is more than just producing something new or visually appealing. It means having an original idea, experimenting with different possibilities, and making decisions about what you want to create. Even though AI can generate endless images, not every result represents what someone actually imagines. This shows how important human creativity and input is in terms of art. 
+
+In generative work, humans come up with original ideas and pave the direction it should go. In my project, for example, I imagined a medieval kingdom in the clouds and decided what elements to include, what vibe there should be, etc. I also made decisions on changing the perspective, lighting, and overall atmosphere to get it as close to my imagination as possible. Like I introduced a balcony perspective because I wanted the world to feel smaller and the viewer feel more like they are in it. These decisions came from my own imagination, rather than AI dividing everything independently. 
+
+My experience building this was interesting because I could see how the simplest instruction on a change could produce a completely different image. I started with a very basic idea and told it to change simple things, but the AI still went ahead and changed more. I had control over the direction of where the images would go, but not complete control over the final results. I could decide what I wanted to change, what I wanted to include, but AI sometimes interpreted my prompts differently than I intended and it would add details I didn’t ask for. And even if I were to be specific, the way that I interpret my description of my vision is very different from how the AI or someone else may view it. This made me struggle because I didn’t know how to make the AI produce what I wanted it to.
