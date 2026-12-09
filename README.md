@@ -1,7 +1,7 @@
 # DH 101: Digital Humanities Portfolio
 
 **Student:** Isabel Tse  
-**Term:** Spring 2026  
+**Term:** Fall 2026  
 **Course:** Introduction to Digital Humanities  
 **Website:** [index.html](index.html)
 

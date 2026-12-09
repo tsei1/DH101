@@ -8,7 +8,7 @@ const SITE_CONTENT = {
   profile: {
     name: "Isabel Tse",
     course: "DH 101: Introduction to Digital Humanities",
-    term: "Spring 2026",
+    term: "Fall 2026",
     tagline: "Digital Humanities · Critical Making · Generative Systems",
     bio: "Undergraduate researcher exploring the boundaries of computational culture, algorithmic agency, and humanistic inquiry. This portfolio documents weekly creative reverse-engineering makes, critical reflections, and ethical frameworks for collaborating with artificial intelligence."
   },

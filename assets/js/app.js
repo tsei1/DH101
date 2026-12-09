@@ -378,7 +378,7 @@
     getArtifactMarkdown(make) {
       if (!make || !make.markdown) return '';
       let md = make.markdown;
-      md = md.replace(/\n+---\n+## Weekly Reflection[\s\S]*?(?=\n---\n)/, '');
+      md = md.replace(/\n+## Weekly Reflection(?: \(Reflection \d+\))?[\s\S]*?(?=\n+## (?!Weekly Reflection)|\n+---\n|$)/, '');
       md = md.replace(/\n+## Reflection\n[\s\S]*?(?=\n+## Attribution)/, '');
       return md;
     },
@@ -409,7 +409,7 @@
 
     renderMakeView(current, requestedView = 'artifact') {
       const hasReflection = Boolean(current.reflection && current.reflection.markdown);
-      const view = (requestedView === 'reflection' && !hasReflection) ? 'artifact' : requestedView;
+      const view = requestedView === 'full' ? 'full' : 'artifact';
       this.currentMakeView = view;
 
       if (this.subtabsEl) {
@@ -427,11 +427,7 @@
       let mdToRender = current.markdown;
       let extraClass = '';
 
-      if (view === 'reflection' && hasReflection) {
-        mdToRender = `# Week ${current.weekNumber}: ${current.title}\n\n${current.reflection.markdown}`;
-        extraClass = ' reflection-reading-view';
-        this.currentRawMarkdown = current.reflection.markdown;
-      } else if (view === 'artifact' && hasReflection) {
+      if (view === 'full' || (view === 'artifact' && hasReflection)) {
         mdToRender = this.getArtifactMarkdown(current);
         this.currentRawMarkdown = mdToRender;
       } else {
@@ -443,69 +439,9 @@
         this.bodyEl.scrollTop = 0;
       }
 
-      // Update footer crosslink controls for the active Make tab
+      // Keep make readers focused on their artifact and notes.
       if (this.crosslinkEl) {
-        const matchRef = this.getReflectionMatch(current);
-        if (view === 'artifact' && hasReflection) {
-          this.crosslinkEl.innerHTML = `
-            <button class="reader-crosslink-btn" id="switch-to-make-reflection">
-              <span>📖 Switch to Weekly Reflection</span>
-              <span style="opacity: 0.8; font-size: 0.78rem;">(Reflect ${current.reflection.number}) →</span>
-            </button>
-          `;
-          const switchBtn = document.getElementById('switch-to-make-reflection');
-          if (switchBtn) {
-            switchBtn.addEventListener('click', () => this.switchMakeView('reflection', true));
-          }
-        } else if (view === 'reflection') {
-          this.crosslinkEl.innerHTML = `
-            <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
-              <button class="reader-crosslink-btn" id="switch-to-make-artifact">
-                <span>🎨 Back to Artifact &amp; Notes</span>
-              </button>
-              ${matchRef ? `
-                <button class="reader-close-btn" id="crosslink-to-reflection">
-                  Open in Reflections Tab ↗
-                </button>
-              ` : ''}
-            </div>
-          `;
-          const backBtn = document.getElementById('switch-to-make-artifact');
-          if (backBtn) {
-            backBtn.addEventListener('click', () => this.switchMakeView('artifact', true));
-          }
-          const crossBtn = document.getElementById('crosslink-to-reflection');
-          if (crossBtn && matchRef) {
-            crossBtn.addEventListener('click', () => {
-              ReaderModal.close();
-              NavigationController.switchTab('reflections', false);
-              window.location.hash = `reflections/week${matchRef.weekNumber}`;
-              if (window.location.hash === `#reflections/week${matchRef.weekNumber}`) {
-                NavigationController.showReflectionWeek(matchRef.weekNumber);
-              }
-            });
-          }
-        } else if (matchRef) {
-          this.crosslinkEl.innerHTML = `
-            <button class="reader-crosslink-btn" id="crosslink-to-reflection">
-              <span>📖 Open in Reflections Tab</span>
-              <span style="opacity: 0.8; font-size: 0.78rem;">(${matchRef.title}) →</span>
-            </button>
-          `;
-          const crossBtn = document.getElementById('crosslink-to-reflection');
-          if (crossBtn) {
-            crossBtn.addEventListener('click', () => {
-              ReaderModal.close();
-              NavigationController.switchTab('reflections', false);
-              window.location.hash = `reflections/week${matchRef.weekNumber}`;
-              if (window.location.hash === `#reflections/week${matchRef.weekNumber}`) {
-                NavigationController.showReflectionWeek(matchRef.weekNumber);
-              }
-            });
-          }
-        } else {
-          this.crosslinkEl.innerHTML = '';
-        }
+        this.crosslinkEl.innerHTML = '';
       }
     },
 
@@ -752,8 +688,6 @@
       }
 
       container.innerHTML = filtered.map(make => {
-        const hasReflection = Boolean(make.reflection && make.reflection.markdown);
-        const refNum = hasReflection ? make.reflection.number : make.weekNumber;
         return `
           <article class="item-card" data-make-id="${make.id}">
             <div class="item-card-top">
@@ -769,14 +703,6 @@
                 ${make.tags.map(tag => `<span class="mini-tag">#${tag}</span>`).join('')}
               </div>
               <div class="item-card-actions">
-                ${hasReflection ? `
-                  <button class="card-reflection-btn" data-open-make-reflection="${make.id}" title="Read Reflection ${refNum}">
-                    📖 Reflect ${refNum}
-                  </button>
-                  <button class="card-reflection-btn" data-open-reflection-tab="${refNum}" title="Open Reflection ${refNum} in the Reflections tab">
-                    Reflection ${refNum} ↗
-                  </button>
-                ` : ''}
                 <span class="read-more-btn">
                   Artifact →
                 </span>
@@ -786,34 +712,9 @@
         `;
       }).join('');
 
-      // Click to open make in modal (either directly on Reflection tab or Artifact tab)
+      // Click a make card to open its artifact and notes.
       container.querySelectorAll('.item-card').forEach(card => {
         card.addEventListener('click', (e) => {
-          const refBtn = e.target.closest('[data-open-make-reflection]');
-          if (refBtn) {
-            e.stopPropagation();
-            const makeId = refBtn.getAttribute('data-open-make-reflection');
-            const make = SITE_CONTENT.makes.find(m => m.id === makeId);
-            if (make) {
-              window.location.hash = `makes/${make.id}/reflection`;
-              ReaderModal.openItem('make', make, SITE_CONTENT.makes, 'reflection');
-            }
-            return;
-          }
-
-          const reflectionTabBtn = e.target.closest('[data-open-reflection-tab]');
-          if (reflectionTabBtn) {
-            e.stopPropagation();
-            const refNum = Number(reflectionTabBtn.getAttribute('data-open-reflection-tab'));
-            const reflection = SITE_CONTENT.reflections.find(r => r.weekNumber === refNum);
-            if (reflection) {
-              NavigationController.switchTab('reflections', false);
-              ReaderModal.openItem('reflection', reflection, SITE_CONTENT.reflections);
-              window.location.hash = `reflections/week${reflection.weekNumber}`;
-            }
-            return;
-          }
-
           const makeId = card.getAttribute('data-make-id');
           const make = SITE_CONTENT.makes.find(m => m.id === makeId);
           if (make) {
@@ -838,7 +739,7 @@
         about: {
           title: "About Me",
           category: "Course Introduction",
-          markdown: `# About Me\n\nHello! I am **Isabel Tse**, a student in **DH 101: Digital Humanities** for Spring 2026.\n\nMy work in this course investigates the intersections of digital humanities, critical computational making, and artificial intelligence. I am interested in how emerging technologies reshape traditional humanistic questions: What does it mean to create? How do algorithmic systems encode cultural assumptions, history, and labor? And how can we develop ethical, critical frameworks for collaborating with generative tools rather than passively consuming them?\n\n## Academic Interests & Focus\n- **Critical Making & Creative Technologies**: Exploring how physical and digital artifacts embody cultural narratives and computational logic.\n- **Distant Reading & Cultural Analytics**: Applying computational text analysis, corpus linguistics, and visualization to literary and historical archives.\n- **Human-AI Interaction & Ethics**: Investigating labor practices, environmental footprints, algorithmic biases, and transparency in machine learning.\n- **Accessible Design & Public Humanities**: Building digital tools and web spaces that prioritize universal access, clarity, and open scholarship.\n\n## About This Portfolio\nThis website serves as my semester-long working portfolio, studio log, and critical research journal for DH 101. Feel free to explore the makes, reflections, and my AI workflow.`
+          markdown: `# About Me\n\nHello! I am **Isabel Tse**, a student in **DH 101: Digital Humanities** for Fall 2026.\n\nMy work in this course investigates the intersections of digital humanities, critical computational making, and artificial intelligence. I am interested in how emerging technologies reshape traditional humanistic questions: What does it mean to create? How do algorithmic systems encode cultural assumptions, history, and labor? And how can we develop ethical, critical frameworks for collaborating with generative tools rather than passively consuming them?\n\n## Academic Interests & Focus\n- **Critical Making & Creative Technologies**: Exploring how physical and digital artifacts embody cultural narratives and computational logic.\n- **Distant Reading & Cultural Analytics**: Applying computational text analysis, corpus linguistics, and visualization to literary and historical archives.\n- **Human-AI Interaction & Ethics**: Investigating labor practices, environmental footprints, algorithmic biases, and transparency in machine learning.\n- **Accessible Design & Public Humanities**: Building digital tools and web spaces that prioritize universal access, clarity, and open scholarship.\n\n## About This Portfolio\nThis website serves as my semester-long working portfolio, studio log, and critical research journal for DH 101. Feel free to explore the makes, reflections, and my AI workflow.`
         },
         accessibility: {
           title: "Accessibility Statement",

@@ -2,16 +2,15 @@
 
 **Isabel Tse**  
 Digital Humanities Scholar & Creative Technologist  
-Email: `isabeltse@example.edu` | GitHub: `github.com/isabeltse` | Portfolio: `DH101 Spring 2026`
+Email: [tse_i1@denison.edu](mailto:tse_i1@denison.edu) | GitHub: [github.com/isabeltse](https://github.com/isabeltse) | Portfolio: `DH101 Fall 2026`
 
 ---
 
 ## Education
 
-**Bachelor of Arts in Digital Humanities & Media Studies**  
-*Spring 2026 (Expected)*  
+**Class in digital humanities: the study of “making” in the age of AI**  
+*(Fall 2026 course)*  
 - **Relevant Coursework:** DH 101: Introduction to Digital Humanities, Critical AI Studies, Cultural Analytics & Distant Reading, Web Design & Human-Computer Interaction, Data Visualization for the Social Sciences, Algorithmic Ethics & Digital Labor.
-- **Academic Honors:** Dean's Honors List (multiple semesters).
 
 ---
 
@@ -27,7 +26,7 @@ Email: `isabeltse@example.edu` | GitHub: `github.com/isabeltse` | Portfolio: `DH
 ## Selected Digital Humanities Projects & Studio Makes
 
 ### DH 101 Digital Humanities Portfolio & Research Hub
-*Lead Developer & Researcher (Spring 2026)*
+*Lead Developer & Researcher (Fall 2026)*
 - Architected a responsive, accessible digital monograph portfolio featuring client-side markdown parsing, dark/light theme switching, and zero external build dependencies.
 - Documented 12 studio makes, 13 critical reflections, and a transparent, auditable AI usage log.
 

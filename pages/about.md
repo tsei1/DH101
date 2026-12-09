@@ -1,6 +1,6 @@
 # About Me
 
-Hello! I am **Isabel Tse**, a student in **DH 101: Digital Humanities** for Spring 2026. 
+Hello! I am **Isabel Tse**, a student in **DH 101: Digital Humanities** for Fall 2026. 
 
 My work in this course investigates the intersections of digital humanities, critical computational making, and artificial intelligence. I am interested in how emerging technologies reshape traditional humanistic questions: What does it mean to create? How do algorithmic systems encode cultural assumptions, history, and labor? And how can we develop ethical, critical frameworks for collaborating with generative tools rather than passively consuming them?
 
