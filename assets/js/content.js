@@ -18,18 +18,24 @@ const SITE_CONTENT = {
       id: "week01",
       weekNumber: 1,
       file: "makes/week01.md",
-      reflectionWeek: 1,
+      reflectionWeek: 2,
       title: "Reverse Engineering",
       category: "Critical Making",
       tags: ["Deconstruction", "Algorithms", "Affordances"],
       summary: "Deconstructing computational platforms and algorithmic curation to examine how interfaces nudge human attention and structure knowledge.",
       reflection: {
-        number: 1,
-        title: "What counts as 'making' in the age of AI?",
-        prompt: "Reflect 1: What counts as 'making' in the age of AI? What might be gained/lost when machines participate in making?",
-        markdown: `> **Course Prompt:** Reflect 1: What counts as “making” in the age of AI? What might be gained/lost when machines participate in making?
+        number: 2,
+        title: "Patterns vs. The Human Condition",
+        prompt: "Reflect 2: Can AI help us define what it means to be human, or does it reduce us to patterns?",
+        markdown: `> **Course Prompt (Reflect 2):** Can AI help us define what it means to be human, or does it reduce us to patterns?
 
-In the age of AI, making something doesn't necessarily mean creating every part of it yourself. It can mean having an original idea, making creative devisions, and guiding AI to generate content. There should be human interaction. When machines participate in making, we gain access to more creative possibilities, faster production, and the ability to experiment with ideas that might otherwise be difficult to achieve. On the negative end, we may lose personal effort and skill(s), and the experiences that traditionally make creative work meaningful and impressive. When AI does so much of the work, it can become harder to distinguish between human creativity and machine-generated content, making authorship and originality more complicated. There is also a risk that people may become more focused on producing results rather than appreciating the process of learning, experimenting, and developing their own abilities. Ultimately, AI expands how we create, but to be "making" in this age and consider it original, there needs to be some human interaction within the making.`
+## Weekly Reflection (Reflection 2)
+
+AI reduces us to patterns by showing and mirroring many aspects of human behavior and communication. Even though humans are more complicated than the data produced, AI is constantly analyzing and collecting data. It learns how certain demographics interact with it and would curate responses and products based on the recognized patterns humans unconsciously emit. AI takes the similarities between people and understands common human tendencies as well.
+
+We end up being reduced because patterns leave out the individuality and personal meaning humans have. Human identity is shaped by experiences, memories, emotions, and choices that cannot be represented as data. People also change, contradict themselves, and are unpredictable. AI focuses on what we repeatedly do, which turns us into a pattern to continue analyzing. Therefore, AI reduces us to patterns since it treats the data we produce as an adequate representation of who we are rather than the complexities of what it actually means to be human (the things we don't input to its systems).
+
+Tools such as GitHub or an AI assistance, for example, ChatGPT would respond back to you the same way you talk to it. If you talk professionally or in slang, it would respond to fit that vibe and curate personal needs off those specific words, phrases, etc that humans use. I've accepted the fact that AI has such a wide range of data on us.`
       },
       markdown: `# Week 1, Make #1: Reverse Engineering & Algorithmic Patterns
 
@@ -43,6 +49,16 @@ In the age of AI, making something doesn't necessarily mean creating every part 
 *An analytical teardown and reverse engineering of recommendation and conversational interfaces to uncover how digital systems track and interpret human user patterns.*
 
 ---
+
+## Weekly Reflection (Reflection 2)
+
+> **Course Prompt (Reflect 2):** Can AI help us define what it means to be human, or does it reduce us to patterns?
+
+AI reduces us to patterns by showing and mirroring many aspects of human behavior and communication. Even though humans are more complicated than the data produced, AI is constantly analyzing and collecting data. It learns how certain demographics interact with it and would curate responses and products based on the recognized patterns humans unconsciously emit. AI takes the similarities between people and understands common human tendencies as well.
+
+We end up being reduced because patterns leave out the individuality and personal meaning humans have. Human identity is shaped by experiences, memories, emotions, and choices that cannot be represented as data. People also change, contradict themselves, and are unpredictable. AI focuses on what we repeatedly do, which turns us into a pattern to continue analyzing. Therefore, AI reduces us to patterns since it treats the data we produce as an adequate representation of who we are rather than the complexities of what it actually means to be human (the things we don't input to its systems).
+
+Tools such as GitHub or an AI assistance, for example, ChatGPT would respond back to you the same way you talk to it. If you talk professionally or in slang, it would respond to fit that vibe and curate personal needs off those specific words, phrases, etc that humans use. I've accepted the fact that AI has such a wide range of data on us.
 
 ## Process Notes
 - Inspected network payloads and user interaction telemetry on social platforms.
@@ -1313,21 +1329,12 @@ const REFLECTION_DIVING_DEEPER = {
 
 SITE_CONTENT.reflections.forEach(reflection => {
   const questions = REFLECTION_DIVING_DEEPER[reflection.weekNumber];
-  if (!questions) return;
+  if (!questions) {
+    if (reflection.weekNumber >= 8 && reflection.weekNumber <= 13) {
+      reflection.markdown += `\n\n## Diving Deeper`;
+    }
+    return;
+  }
   reflection.markdown += `\n\n## Diving Deeper\n\n${questions.map(([question, answer]) => `- **${question}** ${answer}`).join('\n')}`;
 });
 
-// Keep each make's reflection aligned with the reflection from the same week.
-SITE_CONTENT.makes.forEach(make => {
-  const reflection = SITE_CONTENT.reflections.find(item => item.weekNumber === make.weekNumber);
-  if (!reflection || !make.reflection) return;
-  make.reflection.number = reflection.weekNumber;
-  make.reflection.title = reflection.title;
-  make.reflection.prompt = reflection.prompt;
-  make.reflection.markdown = reflection.markdown;
-  make.reflectionWeek = reflection.weekNumber;
-  make.markdown = make.markdown.replace(
-    /## Weekly Reflection \(Reflection \d+\)[\s\S]*?(?=\n---\n|\n## (?!Weekly Reflection)[^\n]+)/,
-    `## Weekly Reflection (Reflection ${reflection.weekNumber})\n\n${reflection.markdown}`
-  );
-});

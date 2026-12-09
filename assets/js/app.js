@@ -385,7 +385,8 @@
 
     getReflectionMatch(make) {
       if (!make) return null;
-      return SITE_CONTENT.reflections.find(r => r.weekNumber === make.weekNumber) || null;
+      const targetNum = make.reflection ? make.reflection.number : make.weekNumber;
+      return SITE_CONTENT.reflections.find(r => r.weekNumber === targetNum) || null;
     },
 
     getMakeHash(make, view) {
@@ -525,7 +526,7 @@
 
       const displayTitle = type === 'make'
         ? `Week ${current.weekNumber}: ${current.title}`
-        : `Week ${current.weekNumber} Reflection: ${current.title}`;
+        : `Reflection #${current.weekNumber} · Week ${current.weekNumber}: ${current.title}`;
 
       if (this.titleEl) this.titleEl.textContent = displayTitle;
 
@@ -551,7 +552,7 @@
         }
         if (this.crosslinkEl) {
           const matchMake = SITE_CONTENT.makes.find(m =>
-            m.weekNumber === current.weekNumber
+            (m.reflection && m.reflection.number === current.weekNumber)
           );
           if (matchMake) {
             this.crosslinkEl.innerHTML = `
@@ -752,7 +753,7 @@
 
       container.innerHTML = filtered.map(make => {
         const hasReflection = Boolean(make.reflection && make.reflection.markdown);
-        const refNum = make.weekNumber;
+        const refNum = hasReflection ? make.reflection.number : make.weekNumber;
         return `
           <article class="item-card" data-make-id="${make.id}">
             <div class="item-card-top">
@@ -772,8 +773,8 @@
                   <button class="card-reflection-btn" data-open-make-reflection="${make.id}" title="Read Reflection ${refNum}">
                     📖 Reflect ${refNum}
                   </button>
-                  <button class="card-reflection-btn" data-open-reflection-tab="${make.weekNumber}" title="Open Week ${make.weekNumber} in the Reflections tab">
-                    Week ${make.weekNumber} Reflection ↗
+                  <button class="card-reflection-btn" data-open-reflection-tab="${refNum}" title="Open Reflection ${refNum} in the Reflections tab">
+                    Reflection ${refNum} ↗
                   </button>
                 ` : ''}
                 <span class="read-more-btn">
@@ -999,14 +1000,14 @@
 
       container.innerHTML = filtered.map(ref => {
         const matchMake = SITE_CONTENT.makes.find(m =>
-          m.weekNumber === ref.weekNumber
+          (m.reflection && m.reflection.number === ref.weekNumber)
         );
         return `
           <article class="item-card" id="reflection-week-${ref.weekNumber}" data-ref-id="week${ref.weekNumber}">
             <div class="item-card-top">
               <div class="item-card-meta">
                 <span class="week-pill">Week ${String(ref.weekNumber).padStart(2, '0')}</span>
-                <span class="status-badge">${ref.status}</span>
+                <span class="status-badge">Reflection #${ref.weekNumber}</span>
                 ${matchMake ? `<button class="item-card-crosslink" data-crosslink-make="${matchMake.id}" title="View Week ${matchMake.weekNumber} Studio Make">Make ↗</button>` : ''}
               </div>
               <h3 class="item-card-title">${ref.title}</h3>
