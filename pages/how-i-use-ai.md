@@ -2,6 +2,10 @@
 
 In DH 101, artificial intelligence is neither treated as an infallible oracle nor as a shortcut to bypass original thought. Instead, I treat generative AI as an **experimental research instrument, critical foil, and interlocutor** that must be rigorously audited, contextualized, and cited.
 
+## My AI Policy
+
+I believe AI should be used as a tool to support human creativity rather than replace it. I used AI like ChatGPT for brainstorming, organization, and technical guidance, but I made my own decisions about the game's concept, direction, choices, and final message. I think humans should remain responsible for evaluating AI-generated suggestions and deciding what they want to include in their work.
+
 ---
 
 ## The Four Core Principles

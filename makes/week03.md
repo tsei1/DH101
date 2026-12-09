@@ -7,14 +7,24 @@
 
 ## The Artifact
 
-*A digital exploration into how identity is represented, categorized, and co-constructed through interaction with algorithmic systems and generative tools.*
+*A comparison of an AI-generated selfie with a remixed version using personal details.*
 
 ---
 
 ## Process Notes
-- Mapped personal daily digital traces, interaction habits, and communicative patterns.
-- Examined how algorithmic platforms categorize behavioral signals into demographic and consumer buckets.
-- Tested how generative tools interpret personal descriptions and stylistic voice.
+### Image Descriptions
+
+**Image 1: AI-Generated Selfie**  
+This first image shows a young person with symmetrical features, a neutral expression, and a minimal background. The face is generic but has some features of myself.
+
+**Image 2: Remixed Selfie**  
+For this second image, I specified more personal details about my features to tweak the first photo to look more similar to me. The AI smoothed the skin out and changed some features. The most noticeable difference is the change in color palette.
+
+![Side-by-side comparison of the AI-generated selfie and the remixed selfie](../assets/images/week03-ai-selfie-pair.png)
+
+### Reflection
+
+When I look at both versions of the AI-generated image, I see myself in the hair and all the features except the eyebrows and face shape. The hair has similar coloring and even the detail of my cowlick, so it’s not completely flat. What’s interesting is that I did not have to describe the fact that I have a cowlick or that I wanted volume at the top of the selfie’s head, yet the AI still got the detail that one side of my hair sits higher up than the other side, which is shown in the second photo. The color on both pictures are different, but the money pieces in the first photo are the same as the ones in my hair and the color in the second photo overall is more accurate. Despite this, there are still differences, especially in the texture of the hair. For both photos, there is no resemblance in the eyebrows or eye color. My eyebrows are a lot thinner than the photos and my eye color is a lighter brown. The first photo has thick eyebrows and dark eyes; the second photo has thicker, arched eyebrows and a medium hazel eye color. If the features were to be separated from the face, it does look similar to mine: the eye, nose, lip shape and size are pretty accurate. I see all these similarities, yet the reason the AI generated image does not look like me is because of the feature placement, proportions, and because I look younger than the AI generated girls.
 
 ---
 

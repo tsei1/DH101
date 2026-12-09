@@ -1276,6 +1276,18 @@ main {
   font-size: 1.02rem;
 }
 
+.markdown-content img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 36rem;
+  height: auto;
+  margin: 1.25rem auto 2rem;
+  border: 1px solid var(--maroon-border);
+  border-radius: 0.5rem;
+  object-fit: contain;
+}
+
 .markdown-content ul, 
 .markdown-content ol {
   margin-bottom: 1.35rem;

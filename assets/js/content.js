@@ -105,14 +105,24 @@ We can still be authentic when being co-constructed with AI because there is sti
 
 ## The Artifact
 
-*A digital exploration into how identity is represented, categorized, and co-constructed through interaction with algorithmic systems and generative tools.*
+*A comparison of an AI-generated selfie with a remixed version using personal details.*
 
 ---
 
 ## Process Notes
-- Mapped personal daily digital traces, interaction habits, and communicative patterns.
-- Examined how algorithmic platforms categorize behavioral signals into demographic and consumer buckets.
-- Tested how generative tools interpret personal descriptions and stylistic voice.
+### Image Descriptions
+
+**Image 1: AI-Generated Selfie**  
+This first image shows a young person with symmetrical features, a neutral expression, and a minimal background. The face is generic but has some features of myself.
+
+**Image 2: Remixed Selfie**  
+For this second image, I specified more personal details about my features to tweak the first photo to look more similar to me. The AI smoothed the skin out and changed some features. The most noticeable difference is the change in color palette.
+
+![Side-by-side comparison of the AI-generated selfie and the remixed selfie](assets/images/week03-ai-selfie-pair.png)
+
+### Reflection
+
+When I look at both versions of the AI-generated image, I see myself in the hair and all the features except the eyebrows and face shape. The hair has similar coloring and even the detail of my cowlick, so it’s not completely flat. What’s interesting is that I did not have to describe the fact that I have a cowlick or that I wanted volume at the top of the selfie’s head, yet the AI still got the detail that one side of my hair sits higher up than the other side, which is shown in the second photo. The color on both pictures are different, but the money pieces in the first photo are the same as the ones in my hair and the color in the second photo overall is more accurate. Despite this, there are still differences, especially in the texture of the hair. For both photos, there is no resemblance in the eyebrows or eye color. My eyebrows are a lot thinner than the photos and my eye color is a lighter brown. The first photo has thick eyebrows and dark eyes; the second photo has thicker, arched eyebrows and a medium hazel eye color. If the features were to be separated from the face, it does look similar to mine: the eye, nose, lip shape and size are pretty accurate. I see all these similarities, yet the reason the AI generated image does not look like me is because of the feature placement, proportions, and because I look younger than the AI generated girls.
 
 ---
 
@@ -569,10 +579,10 @@ Ultimately, this network shows that visualizations aren’t neutral whatsoever. 
       weekNumber: 9,
       file: "makes/week09.md",
       reflectionWeek: 9,
-      title: "Make #8: Synthetic Media & Generation",
+      title: "Make #8: Build a Bot or Generator with a No-Code AI Tool",
       category: "Bots & Code",
       tags: ["Chatbots", "Procedural Generation", "Satire"],
-      summary: "An interactive pedagogical bot that interrogates users on copyright, labor attribution, and the philosophical status of synthetic text.",
+      summary: "A no-code AI image-generation project documenting iterative prompts for a floating medieval kingdom.",
       reflection: {
         number: 9,
         title: "Creativity in Endless Generation",
@@ -587,28 +597,34 @@ In generative work, humans come up with original ideas and pave the direction it
 
 My experience building this was interesting because I could see how the simplest instruction on a change could produce a completely different image. I started with a very basic idea and told it to change simple things, but the AI still went ahead and changed more. I had control over the direction of where the images would go, but not complete control over the final results. I could decide what I wanted to change, what I wanted to include, but AI sometimes interpreted my prompts differently than I intended and it would add details I didn’t ask for. And even if I were to be specific, the way that I interpret my description of my vision is very different from how the AI or someone else may view it. This made me struggle because I didn’t know how to make the AI produce what I wanted it to.`
       },
-      markdown: `# Week 9, Make #8: Synthetic Media & Generation
+      markdown: `# Week 9, Make #8: Build a Bot or Generator with a No-Code AI Tool
 
-**Project Title:** *Medieval Kingdom in the Clouds*  
-**Theme:** Iterative Prompt Engineering, Visual Framing, Perspective, and Human-AI Co-Creation  
-**Tools Used:** Generative AI Image Tools (Prompt-to-Image)
+**Theme:** No-Code AI Tools and Image Generation  
+**Tool:** DALL·E
 
 ---
 
 ## The Artifact
 
-*A synthetic media generation experiment exploring the limits of AI image generation when translating a personal artistic vision into reality—specifically, creating a fantasy medieval kingdom floating in the clouds.*
+### Process: Prompts Entered into DALL·E in Chronological Order
 
----
+1. Create a floating medieval kingdom in the clouds with waterfalls, islands spread out, hues of light, simple colors, and make it feel magical.
+2. Center one of the islands and make it bigger and taller.
+3. Make the central focus be a castle.
+4. Add a pop of color.
+5. Add some blue hues to the clouds.
+6. Expand it and fill the scene with brighter light.
+7. Make it look less artificial and clear.
+8. Zoom into it a little more.
+9. Make it have a more timeless feel.
+10. Change the angle so it doesn’t look too crowded.
+11. Change the color scheme.
+12. Make it seem like you’re looking out another window or building.
+13. Add some floating ships.
+14. Make it feel more magical.
+15. Change the color scheme again.
 
-## Process & Iterative Prompting
-
-In this make, I explored how iterative prompting and specific directional adjustments shape generative visual outputs. Rather than accepting the initial raw image generated by the AI, I guided the process through several design iterations:
-
-1. **Initial Concept:** Started with a baseline concept of a medieval kingdom floating high in the clouds, establishing the architectural style and fantasy setting.
-2. **Camera & Perspective Shift (The Balcony Angle):** To change how the viewer experiences the space, I introduced a balcony perspective. Rather than an impersonal aerial wide shot, framing the scene from a balcony makes the world feel smaller and places the viewer directly inside the environment as an inhabitant or visitor.
-3. **Atmospheric Lighting & Vibe:** Adjusted the lighting, cloud density, and overall atmospheric mood to match the specific emotional tone of my imagination.
-4. **Wrestling with AI Over-Interpretation:** Handled the tendency of generative models to add extraneous decorative details or deviate from subtle instructions when simple changes were prompted.
+![A floating medieval castle and islands among bright clouds](assets/images/week09-medieval-kingdom.png)
 
 ---
 
