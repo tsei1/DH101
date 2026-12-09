@@ -18,7 +18,9 @@
 
 ---
 
-## Reflection
+## Weekly Reflection (Reflection 2)
+
+> **Course Prompt (Reflect 2):** Can AI help us define what it means to be human, or does it reduce us to patterns?
 
 AI reduces us to patterns by showing and mirroring many aspects of human behavior and communication. Even though humans are more complicated than the data produced, AI is constantly analyzing and collecting data. It learns how certain demographics interact with it and would curate responses and products based on the recognized patterns humans unconsciously emit. AI takes the similarities between people and understands common human tendencies as well. 
 

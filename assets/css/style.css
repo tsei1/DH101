@@ -826,6 +826,8 @@ main {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   padding-top: 1.2rem;
   border-top: 1px solid var(--border-subtle);
   margin-top: auto;
@@ -1071,6 +1073,116 @@ main {
 .item-card-crosslink:hover {
   background-color: var(--maroon-base);
   color: #FFFBF7;
+}
+
+.item-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.card-reflection-btn {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--maroon-base);
+  background-color: var(--maroon-light);
+  border: 1px solid var(--maroon-border);
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.card-reflection-btn:hover {
+  background-color: var(--maroon-base);
+  color: #FFFBF7;
+  border-color: var(--maroon-deep);
+}
+
+/* Make Reader Sub-Tabs */
+.reader-subtabs {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 2rem;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+  overflow-x: auto;
+}
+
+.reader-subtabs[hidden] {
+  display: none;
+}
+
+.reader-subtab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background-color: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+}
+
+.reader-subtab-btn:hover {
+  color: var(--maroon-base);
+  background-color: var(--maroon-light);
+}
+
+.reader-subtab-btn.active {
+  background-color: var(--maroon-base);
+  color: #FFFBF7;
+  border-color: var(--maroon-deep);
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(110, 26, 41, 0.22);
+}
+
+.reader-subtab-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  padding: 0.1rem 0.42rem;
+  border-radius: var(--radius-full);
+  background-color: var(--maroon-subtle);
+  color: var(--maroon-base);
+  border: 1px solid var(--maroon-border);
+  font-weight: 600;
+}
+
+.reader-subtab-btn.active .reader-subtab-badge {
+  background-color: rgba(255, 255, 255, 0.22);
+  color: #FFFBF7;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.reader-subtab-badge:empty {
+  display: none;
+}
+
+/* Easy-to-read reflection prose column */
+.reflection-reading-view {
+  max-width: 68ch;
+  margin: 0 auto;
+}
+
+.reflection-reading-view p {
+  font-size: 1.07rem;
+  line-height: 1.88;
+  margin-bottom: 1.45rem;
+}
+
+.reflection-reading-view h2:first-of-type {
+  margin-top: 1.25rem;
 }
 
 .reader-body {
@@ -1743,6 +1855,10 @@ main {
 
   .reader-body {
     padding: 1.75rem;
+  }
+
+  .reader-subtabs {
+    padding: 0.55rem 1.25rem;
   }
 
   .form-grid {

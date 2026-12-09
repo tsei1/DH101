@@ -225,15 +225,17 @@
       const parts = hash.split('/');
       const primary = parts[0];
       const sub = parts[1];
+      const viewParam = parts[2];
 
       if (this.tabs.includes(primary)) {
         this.switchTab(primary, false);
 
-        // Sub-routes for deep links (e.g. #makes/week01, #reflections/week03, #pages/about)
+        // Sub-routes for deep links (e.g. #makes/week01, #makes/week04/reflection, #reflections/week03, #pages/about)
         if (primary === 'makes' && sub) {
           const make = SITE_CONTENT.makes.find(m => m.id === sub || `week${m.weekNumber}` === sub || `week0${m.weekNumber}` === sub);
           if (make) {
-            ReaderModal.openItem('make', make, SITE_CONTENT.makes);
+            const makeView = (viewParam === 'reflection' || viewParam === 'full') ? viewParam : 'artifact';
+            ReaderModal.openItem('make', make, SITE_CONTENT.makes, makeView);
           }
         } else if (primary === 'reflections' && sub) {
           const ref = SITE_CONTENT.reflections.find(r => `week${r.weekNumber}` === sub || `week0${r.weekNumber}` === sub);
@@ -290,8 +292,11 @@
     counterEl: null,
     typePillEl: null,
     crosslinkEl: null,
+    subtabsEl: null,
+    reflectionBadgeEl: null,
     currentRawMarkdown: '',
     currentType: 'make', // 'make' | 'reflection'
+    currentMakeView: 'artifact', // 'artifact' | 'reflection' | 'full'
     currentList: [],
     currentIndex: -1,
 
@@ -307,10 +312,23 @@
       this.counterEl = document.getElementById('reader-modal-counter');
       this.typePillEl = document.getElementById('reader-modal-type-pill');
       this.crosslinkEl = document.getElementById('reader-modal-crosslink-container');
+      this.subtabsEl = document.getElementById('reader-subtabs');
+      this.reflectionBadgeEl = document.getElementById('reader-reflection-badge');
 
       if (closeBtn) closeBtn.addEventListener('click', () => this.close());
       if (bottomCloseBtn) bottomCloseBtn.addEventListener('click', () => this.close());
       if (this.copyBtn) this.copyBtn.addEventListener('click', () => this.copyMarkdown());
+
+      if (this.subtabsEl) {
+        this.subtabsEl.querySelectorAll('.reader-subtab-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const view = btn.getAttribute('data-make-view');
+            if (view) {
+              this.switchMakeView(view, true);
+            }
+          });
+        });
+      }
 
       if (this.prevBtn) {
         this.prevBtn.addEventListener('click', () => this.prevItem());
@@ -339,7 +357,135 @@
       });
     },
 
-    openItem(type, item, list) {
+    getArtifactMarkdown(make) {
+      if (!make || !make.markdown) return '';
+      let md = make.markdown;
+      md = md.replace(/\n+---\n+## Weekly Reflection[\s\S]*?(?=\n---\n)/, '');
+      md = md.replace(/\n+## Reflection\n[\s\S]*?(?=\n+## Attribution)/, '');
+      return md;
+    },
+
+    getReflectionMatch(make) {
+      if (!make) return null;
+      const targetNum = make.reflection ? make.reflection.number : make.weekNumber;
+      return SITE_CONTENT.reflections.find(r => r.weekNumber === targetNum) || null;
+    },
+
+    getMakeHash(make, view) {
+      if (!make) return 'makes';
+      if (view === 'reflection' || view === 'full') {
+        return `makes/${make.id}/${view}`;
+      }
+      return `makes/${make.id}`;
+    },
+
+    switchMakeView(view, updateHash = true) {
+      if (this.currentType !== 'make' || this.currentIndex < 0) return;
+      const current = this.currentList[this.currentIndex];
+      if (!current) return;
+      this.renderMakeView(current, view);
+      if (updateHash) {
+        window.location.hash = this.getMakeHash(current, this.currentMakeView);
+      }
+    },
+
+    renderMakeView(current, requestedView = 'artifact') {
+      const hasReflection = Boolean(current.reflection && current.reflection.markdown);
+      const view = (requestedView === 'reflection' && !hasReflection) ? 'artifact' : requestedView;
+      this.currentMakeView = view;
+
+      if (this.subtabsEl) {
+        this.subtabsEl.hidden = !hasReflection;
+        if (this.reflectionBadgeEl) {
+          this.reflectionBadgeEl.textContent = hasReflection ? `Reflect ${current.reflection.number}` : '';
+        }
+        this.subtabsEl.querySelectorAll('.reader-subtab-btn').forEach(btn => {
+          const isActive = btn.getAttribute('data-make-view') === view;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        });
+      }
+
+      let mdToRender = current.markdown;
+      let extraClass = '';
+
+      if (view === 'reflection' && hasReflection) {
+        mdToRender = `# Week ${current.weekNumber}: ${current.title}\n\n${current.reflection.markdown}`;
+        extraClass = ' reflection-reading-view';
+        this.currentRawMarkdown = current.reflection.markdown;
+      } else if (view === 'artifact' && hasReflection) {
+        mdToRender = this.getArtifactMarkdown(current);
+        this.currentRawMarkdown = mdToRender;
+      } else {
+        this.currentRawMarkdown = current.markdown;
+      }
+
+      if (this.bodyEl) {
+        this.bodyEl.innerHTML = `<div class="markdown-content${extraClass}">${parseMarkdown(mdToRender)}</div>`;
+        this.bodyEl.scrollTop = 0;
+      }
+
+      // Update footer crosslink controls for the active Make tab
+      if (this.crosslinkEl) {
+        const matchRef = this.getReflectionMatch(current);
+        if (view === 'artifact' && hasReflection) {
+          this.crosslinkEl.innerHTML = `
+            <button class="reader-crosslink-btn" id="switch-to-make-reflection">
+              <span>📖 Switch to Weekly Reflection</span>
+              <span style="opacity: 0.8; font-size: 0.78rem;">(Reflect ${current.reflection.number}) →</span>
+            </button>
+          `;
+          const switchBtn = document.getElementById('switch-to-make-reflection');
+          if (switchBtn) {
+            switchBtn.addEventListener('click', () => this.switchMakeView('reflection', true));
+          }
+        } else if (view === 'reflection') {
+          this.crosslinkEl.innerHTML = `
+            <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+              <button class="reader-crosslink-btn" id="switch-to-make-artifact">
+                <span>🎨 Back to Artifact &amp; Notes</span>
+              </button>
+              ${matchRef ? `
+                <button class="reader-close-btn" id="crosslink-to-reflection">
+                  Open in Reflections Tab ↗
+                </button>
+              ` : ''}
+            </div>
+          `;
+          const backBtn = document.getElementById('switch-to-make-artifact');
+          if (backBtn) {
+            backBtn.addEventListener('click', () => this.switchMakeView('artifact', true));
+          }
+          const crossBtn = document.getElementById('crosslink-to-reflection');
+          if (crossBtn && matchRef) {
+            crossBtn.addEventListener('click', () => {
+              NavigationController.switchTab('reflections', false);
+              ReaderModal.openItem('reflection', matchRef, SITE_CONTENT.reflections);
+              window.location.hash = `reflections/week${matchRef.weekNumber}`;
+            });
+          }
+        } else if (matchRef) {
+          this.crosslinkEl.innerHTML = `
+            <button class="reader-crosslink-btn" id="crosslink-to-reflection">
+              <span>📖 Open in Reflections Tab</span>
+              <span style="opacity: 0.8; font-size: 0.78rem;">(${matchRef.title}) →</span>
+            </button>
+          `;
+          const crossBtn = document.getElementById('crosslink-to-reflection');
+          if (crossBtn) {
+            crossBtn.addEventListener('click', () => {
+              NavigationController.switchTab('reflections', false);
+              ReaderModal.openItem('reflection', matchRef, SITE_CONTENT.reflections);
+              window.location.hash = `reflections/week${matchRef.weekNumber}`;
+            });
+          }
+        } else {
+          this.crosslinkEl.innerHTML = '';
+        }
+      }
+    },
+
+    openItem(type, item, list, makeView = 'artifact') {
       if (!this.overlay || !item) return;
       this.currentType = type;
       this.currentList = (list && list.length) ? list : (type === 'make' ? SITE_CONTENT.makes : SITE_CONTENT.reflections);
@@ -347,7 +493,6 @@
       if (this.currentIndex === -1) this.currentIndex = 0;
 
       const current = this.currentList[this.currentIndex];
-      this.currentRawMarkdown = current.markdown;
 
       if (this.typePillEl) {
         this.typePillEl.textContent = type === 'make' 
@@ -361,11 +506,6 @@
 
       if (this.titleEl) this.titleEl.textContent = displayTitle;
 
-      if (this.bodyEl) {
-        this.bodyEl.innerHTML = `<div class="markdown-content">${parseMarkdown(current.markdown)}</div>`;
-        this.bodyEl.scrollTop = 0;
-      }
-
       // Update Prev / Next buttons and counter
       if (this.counterEl) {
         this.counterEl.textContent = `${this.currentIndex + 1} / ${this.currentList.length}`;
@@ -377,34 +517,24 @@
         this.nextBtn.disabled = this.currentIndex >= this.currentList.length - 1;
       }
 
-      // Render Cross-link container
-      if (this.crosslinkEl) {
-        if (type === 'make') {
-          const matchRef = SITE_CONTENT.reflections.find(r => r.weekNumber === current.weekNumber);
-          if (matchRef) {
-            this.crosslinkEl.innerHTML = `
-              <button class="reader-crosslink-btn" id="crosslink-to-reflection">
-                <span>📖 Read Week ${current.weekNumber} Reflection</span>
-                <span style="opacity: 0.8; font-size: 0.78rem;">(${matchRef.title}) →</span>
-              </button>
-            `;
-            const crossBtn = document.getElementById('crosslink-to-reflection');
-            if (crossBtn) {
-              crossBtn.addEventListener('click', () => {
-                NavigationController.switchTab('reflections', false);
-                ReaderModal.openItem('reflection', matchRef, SITE_CONTENT.reflections);
-                window.location.hash = `reflections/week${matchRef.weekNumber}`;
-              });
-            }
-          } else {
-            this.crosslinkEl.innerHTML = '';
-          }
-        } else {
-          const matchMake = SITE_CONTENT.makes.find(m => m.weekNumber === current.weekNumber);
+      if (type === 'make') {
+        this.renderMakeView(current, makeView);
+      } else {
+        if (this.subtabsEl) this.subtabsEl.hidden = true;
+        this.currentRawMarkdown = current.markdown;
+        if (this.bodyEl) {
+          this.bodyEl.innerHTML = `<div class="markdown-content reflection-reading-view">${parseMarkdown(current.markdown)}</div>`;
+          this.bodyEl.scrollTop = 0;
+        }
+        if (this.crosslinkEl) {
+          const matchMake = SITE_CONTENT.makes.find(m =>
+            m.weekNumber === current.weekNumber ||
+            (m.reflection && m.reflection.number === current.weekNumber)
+          );
           if (matchMake) {
             this.crosslinkEl.innerHTML = `
               <button class="reader-crosslink-btn" id="crosslink-to-make">
-                <span>🎨 View Week ${current.weekNumber} Studio Make</span>
+                <span>🎨 View Week ${matchMake.weekNumber} Studio Make</span>
                 <span style="opacity: 0.8; font-size: 0.78rem;">(${matchMake.title}) →</span>
               </button>
             `;
@@ -412,7 +542,7 @@
             if (crossBtn) {
               crossBtn.addEventListener('click', () => {
                 NavigationController.switchTab('makes', false);
-                ReaderModal.openItem('make', matchMake, SITE_CONTENT.makes);
+                ReaderModal.openItem('make', matchMake, SITE_CONTENT.makes, 'artifact');
                 window.location.hash = `makes/${matchMake.id}`;
               });
             }
@@ -428,6 +558,7 @@
 
     open(title, markdown) {
       if (!this.overlay) return;
+      if (this.subtabsEl) this.subtabsEl.hidden = true;
       this.currentRawMarkdown = markdown;
       if (this.titleEl) this.titleEl.textContent = title;
       if (this.bodyEl) {
@@ -445,10 +576,11 @@
     prevItem() {
       if (this.currentIndex > 0) {
         const prev = this.currentList[this.currentIndex - 1];
-        this.openItem(this.currentType, prev, this.currentList);
         if (this.currentType === 'make') {
-          window.location.hash = `makes/${prev.id}`;
+          this.openItem(this.currentType, prev, this.currentList, this.currentMakeView);
+          window.location.hash = this.getMakeHash(prev, this.currentMakeView);
         } else {
+          this.openItem(this.currentType, prev, this.currentList);
           window.location.hash = `reflections/week${prev.weekNumber}`;
         }
       }
@@ -457,10 +589,11 @@
     nextItem() {
       if (this.currentIndex < this.currentList.length - 1) {
         const next = this.currentList[this.currentIndex + 1];
-        this.openItem(this.currentType, next, this.currentList);
         if (this.currentType === 'make') {
-          window.location.hash = `makes/${next.id}`;
+          this.openItem(this.currentType, next, this.currentList, this.currentMakeView);
+          window.location.hash = this.getMakeHash(next, this.currentMakeView);
         } else {
+          this.openItem(this.currentType, next, this.currentList);
           window.location.hash = `reflections/week${next.weekNumber}`;
         }
       }
@@ -596,14 +729,14 @@
       }
 
       container.innerHTML = filtered.map(make => {
-        const matchRef = SITE_CONTENT.reflections.find(r => r.weekNumber === make.weekNumber);
+        const hasReflection = Boolean(make.reflection && make.reflection.markdown);
+        const refNum = hasReflection ? make.reflection.number : make.weekNumber;
         return `
           <article class="item-card" data-make-id="${make.id}">
             <div class="item-card-top">
               <div class="item-card-meta">
                 <span class="week-pill">Week ${String(make.weekNumber).padStart(2, '0')}</span>
                 <span class="status-badge">${make.category}</span>
-                ${matchRef ? `<button class="item-card-crosslink" data-crosslink-ref="week${make.weekNumber}" title="Read Week ${make.weekNumber} Reflection">Reflection ↗</button>` : ''}
               </div>
               <h3 class="item-card-title">${make.title}</h3>
               <p class="item-card-snippet">${make.summary}</p>
@@ -612,27 +745,32 @@
               <div class="item-card-tags">
                 ${make.tags.map(tag => `<span class="mini-tag">#${tag}</span>`).join('')}
               </div>
-              <span class="read-more-btn">
-                Read Artifact →
-              </span>
+              <div class="item-card-actions">
+                ${hasReflection ? `
+                  <button class="card-reflection-btn" data-open-make-reflection="${make.id}" title="Read Reflection ${refNum}">
+                    📖 Reflect ${refNum}
+                  </button>
+                ` : ''}
+                <span class="read-more-btn">
+                  Artifact →
+                </span>
+              </div>
             </div>
           </article>
         `;
       }).join('');
 
-      // Click to open make in modal
+      // Click to open make in modal (either directly on Reflection tab or Artifact tab)
       container.querySelectorAll('.item-card').forEach(card => {
         card.addEventListener('click', (e) => {
-          const crossBtn = e.target.closest('[data-crosslink-ref]');
-          if (crossBtn) {
+          const refBtn = e.target.closest('[data-open-make-reflection]');
+          if (refBtn) {
             e.stopPropagation();
-            const refWeek = crossBtn.getAttribute('data-crosslink-ref');
-            const weekNum = parseInt(refWeek.replace('week', ''), 10);
-            const ref = SITE_CONTENT.reflections.find(r => r.weekNumber === weekNum);
-            if (ref) {
-              NavigationController.switchTab('reflections', false);
-              ReaderModal.openItem('reflection', ref, SITE_CONTENT.reflections);
-              window.location.hash = `reflections/week${ref.weekNumber}`;
+            const makeId = refBtn.getAttribute('data-open-make-reflection');
+            const make = SITE_CONTENT.makes.find(m => m.id === makeId);
+            if (make) {
+              window.location.hash = `makes/${make.id}/reflection`;
+              ReaderModal.openItem('make', make, SITE_CONTENT.makes, 'reflection');
             }
             return;
           }
@@ -641,7 +779,7 @@
           const make = SITE_CONTENT.makes.find(m => m.id === makeId);
           if (make) {
             window.location.hash = `makes/${make.id}`;
-            ReaderModal.openItem('make', make, SITE_CONTENT.makes);
+            ReaderModal.openItem('make', make, SITE_CONTENT.makes, 'artifact');
           }
         });
       });
@@ -822,14 +960,17 @@
       }
 
       container.innerHTML = filtered.map(ref => {
-        const matchMake = SITE_CONTENT.makes.find(m => m.weekNumber === ref.weekNumber);
+        const matchMake = SITE_CONTENT.makes.find(m =>
+          m.weekNumber === ref.weekNumber ||
+          (m.reflection && m.reflection.number === ref.weekNumber)
+        );
         return `
           <article class="item-card" data-ref-id="week${ref.weekNumber}">
             <div class="item-card-top">
               <div class="item-card-meta">
                 <span class="week-pill">Week ${String(ref.weekNumber).padStart(2, '0')}</span>
                 <span class="status-badge">${ref.status}</span>
-                ${matchMake ? `<button class="item-card-crosslink" data-crosslink-make="${matchMake.id}" title="View Week ${ref.weekNumber} Studio Make">Make ↗</button>` : ''}
+                ${matchMake ? `<button class="item-card-crosslink" data-crosslink-make="${matchMake.id}" title="View Week ${matchMake.weekNumber} Studio Make">Make ↗</button>` : ''}
               </div>
               <h3 class="item-card-title">${ref.title}</h3>
               <p class="item-card-snippet">${ref.prompt}</p>

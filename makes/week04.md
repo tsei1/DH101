@@ -29,7 +29,19 @@
 
 ---
 
-## Reflection
+## Weekly Reflection (Reflection 4)
+
+> **Course Prompt (Reflect 4):** Is AI a collaborator, tool, or plagiarist in storytelling?
+
+In my opinion, AI is a tool in storytelling because it is a good resource for editing personal ideas. To me, storytelling comes from imagination and original ideas that you, as a person, have. AI is not able to exactly/fully replicate a human's personal vision for a story since it is made up by an individual (and each individual has a different way of thinking). AI is used as a tool to help further develop stories, but having it create the story may go against your own imagination.
+
+For AI to be a collaborator, it would have to help you come up with ideas and then build off combined prompts for an output. AI being a tool is similar to being a collaborator, but without the auto-generated ideas it produces for you. As I learned in Make 3, AI only knows what to output based on my description, yet it would also come up with its own depiction of certain panels. This made it clear to me that it is only used as a tool to visually create my ideas and even condense them down to something more concise.
+
+There will always be a collaboration aspect of AI because you are using it, but I still think that having it as a collaborator means having unintentional biases input into the work and your own personal ideas will not be fully reflected. If AI is used as a tool, it will be more specific to your own ideas and will leave more originality in the final output.
+
+---
+
+## Studio Reflection: Comic Creation & Process (Counting the Words)
 
 In this comic, I wanted to show how prevalent AI is in writing. I wanted to show that when you first discover it as a tool, you can be amazed as to how efficient and effective it may be. In the comic, not only does the girl write an absurd amount of words within an hour, but all her ideas are gathered, stored, and used in one place at one time. Similarly to how I created the comic, the AI easily generated the story and helped me come up with a baseline for the comic after I presented my ideas to it. 
 

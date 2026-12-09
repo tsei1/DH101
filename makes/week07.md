@@ -30,7 +30,19 @@ The most surprising discovery was how much human labor and physical infrastructu
 
 ---
 
-## Reflection: Artist Statement
+## Weekly Reflection (Reflection 7)
+
+> **Course Prompt (Reflect 7):** How does AI reshape global geographies of power, labor, and environment?
+
+AI reshapes global geographies of power, labor, and environment because it has so much influence on where technology is developed, who controls it, where people work, and which communities and environments suffer and benefit from it. AI seems like something that exists only and mostly online, but underneath the surface, it is a tool that greatly depends on physical resources, human workers, and data centers all around the world.
+
+For example, a company headquartered in the U.S. might develop an AI system using tools and resources that would be manufactured in China. There is a global network in which different places contribute resources but do not necessarily receive equal economic benefit or decision-making power because the connection (corporate headquarters) between human interactions and the internal side of AI is located somewhere else. This also shows how wealthy countries have advantages.
+
+In terms of labor, AI is something that is growing so fast that it changes employment. It automates tasks, changes existing jobs, and leads to many inequalities in the job market. This connects to the cost of AI on the environment. Not only does AI require more human support behind the scenes in gathering materials and feeding it information, but it requires large amounts of electricity, water, and overall physical resources. Data centers use powerful computers and systems to train and operate the AI systems and keep them running. Growing demand for AI can increase pressure on local electricity grids and water supply (especially in areas that might already experience shortages). One more thing is that the environmental costs are very unevenly distributed. Communities near data centers and mining operations may experience more local environmental impacts while the benefits of AI are enjoyed by people farther away.
+
+---
+
+## Studio Reflection: Artist Statement
 
 Firstly, at a glance, a pattern is that the different categories of infrastructure are placed in similar regions and conditions to each other. Corporate Headquarters are heavily concentrated in primary tech hubs like Silicon Valley, where it is also very population dense. I noticed that the AI data centers are in more rural places. Due to space and limited information, my map is missing specific components of locations and details for each category and only looks at a select few. Despite this, after looking deeper, it is shown that my map argues that AI is not simply something digital. Although people use it often through websites, apps, and chatbots, these services depend on a global network of physical infrastructure and human labor.
 

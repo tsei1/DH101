@@ -44,7 +44,17 @@ Visually, I wanted to show the complicated, yet organized nature of AI in the sl
 
 ---
 
-## Reflection
+## Weekly Reflection (Reflection 11)
+
+> **Course Prompt (Reflect 11):** Who does the invisible work of AI, and who profits from it?
+
+Behind AI is thousands of human workers who help make those systems function. Content moderators and outsourced workers review harmful material, organize information, and help train and improve AI systems. Many of these workers are employed through third-party companies often in the Philippines and India. Although their work is essential, they frequently remain hidden from the people using these technologies.
+
+Meanwhile, large tech companies and social media platforms benefit financially from those people’s labor. They have guard-rails and improved products that are very visible from the surface. Outsourcing companies also earn money by providing these services and labor. This creates an imbalance. Workers perform the difficult and often overlooked labor, while larger companies receive the recognition and financial benefits. Ultimately, AI is not independent. It relies on human labor whose contributions are essential, yet undervalued.
+
+---
+
+## Studio Reflection: Content Moderation & Corporate Profits
 
 My research showed me that content moderation is not completely automated. Although AI can identify certain types of harmful content, human moderators are still needed to make decisions that require context and judgement. Moderators help train AI systems, which make their work an important part of how these technologies develop. Many moderators are outsourced through third-party companies rather than directly employed by the major platforms as well. Research from NYU Stern and Harvard highlight how this arrangement can separate workers from the companies benefiting from their labor. 
 

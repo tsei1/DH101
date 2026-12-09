@@ -18,7 +18,9 @@
 
 ---
 
-## Reflection
+## Weekly Reflection (Reflection 3)
+
+> **Course Prompt (Reflect 3):** What does “authenticity” mean when identity is co-constructed with AI?
 
 “Authenticity” when identity is co-constructed with AI means that there is an active choice in being and expressing who you are. That there is originality. Especially in whatever is being input into the AI. Authenticity means that there is still recognition in whatever is original and expressed by a person. 
 

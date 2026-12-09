@@ -23,7 +23,9 @@ In this make, I explored how iterative prompting and specific directional adjust
 
 ---
 
-## Reflection
+## Weekly Reflection (Reflection 9)
+
+> **Course Prompt (Reflect 9):** What is creativity when AI can generate endlessly? Where is the human in generative work?
 
 Because AI can generate endlessly, creativity is more than just producing something new or visually appealing. It means having an original idea, experimenting with different possibilities, and making decisions about what you want to create. Even though AI can generate endless images, not every result represents what someone actually imagines. This shows how important human creativity and input is in terms of art. 
 
