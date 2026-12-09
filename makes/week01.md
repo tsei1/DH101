@@ -18,15 +18,20 @@
 
 ---
 
-## Weekly Reflection (Reflection 2)
+## Weekly Reflection (Reflection 1)
 
-> **Course Prompt (Reflect 2):** Can AI help us define what it means to be human, or does it reduce us to patterns?
+> **Course Prompt:** Reflect 1: What counts as “making” in the age of AI? What might be gained/lost when machines participate in making?
 
-AI reduces us to patterns by showing and mirroring many aspects of human behavior and communication. Even though humans are more complicated than the data produced, AI is constantly analyzing and collecting data. It learns how certain demographics interact with it and would curate responses and products based on the recognized patterns humans unconsciously emit. AI takes the similarities between people and understands common human tendencies as well. 
+# Week 1 Reflection: What Counts as Making in the Age of AI?
 
-We end up being reduced because patterns leave out the individuality and personal meaning humans have. Human identity is shaped by experiences, memories, emotions, and choices that cannot be represented as data. People also change, contradict themselves, and are unpredictable. AI focuses on what we repeatedly do, which turns us into a pattern to continue analyzing. Therefore, AI reduces us to patterns since it treats the data we produce as an adequate representation of who we are rather than the complexities of what it actually means to be human (the things we don't input to its systems). 
+In the age of AI, making something doesn't necessarily mean creating every part of it yourself. It can mean having an original idea, making creative devisions, and guiding AI to generate content. There should be human interaction. When machines participate in making, we gain access to more creative possibilities, faster production, and the ability to experiment with ideas that might otherwise be difficult to achieve. On the negative end, we may lose personal effort and skill(s), and the experiences that traditionally make creative work meaningful and impressive. When AI does so much of the work, it can become harder to distinguish between human creativity and machine-generated content, making authorship and originality more complicated. There is also a risk that people may become more focused on producing results rather than appreciating the process of learning, experimenting, and developing their own abilities. Ultimately, AI expands how we create, but to be "making" in this age and consider it original, there needs to be some human interaction within the making.
 
-Tools such as GitHub or an AI assistance, for example, ChatGPT would respond back to you the same way you talk to it. If you talk professionally or in slang, it would respond to fit that vibe and curate personal needs off those specific words, phrases, etc that humans use. I've accepted the fact that AI has such a wide range of data on us.
+## Diving Deeper
+
+- **Why does human involvement matter in creativity?** AI can generate products that meet specific criterias, but it does not understand the personal meaning or intention behind them. Human involvement gives a creation direction and purpose.
+- **How does AI change the meaning of being a creator?** it shifts creativity from physically producing to developing ideas, guiding processes, and making flexible decisions about the outcome, that don’t even truly represent what you truly want.
+- **What is lost when AI does most of the work?** people may miss opportunities to develop their own skills through trial and error. The process of making something can be just as valuable as the final result.
+- **What makes AI assisted work original?** originality depends partly on how much personal thought, intention, and decision making a person contributes, rather than just accepting whatever AI produces.
 
 ---
 

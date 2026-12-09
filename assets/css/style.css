@@ -744,6 +744,42 @@ main {
   gap: 1.85rem;
 }
 
+#reflections-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+#reflections-grid .item-card {
+  scroll-margin-top: 9rem;
+}
+
+.reflection-inline-heading {
+  margin: 1.5rem 0 0.6rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border-subtle);
+  color: var(--maroon-base);
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.reflection-inline-content {
+  display: block;
+  max-width: 82ch;
+  height: auto;
+  overflow: visible;
+  visibility: visible;
+  opacity: 1;
+}
+
+.reflection-inline-content h2 {
+  margin-top: 1.5rem;
+}
+
+.reflection-inline-content p:last-child,
+.reflection-inline-content ul:last-child {
+  margin-bottom: 0;
+}
+
 .item-card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);

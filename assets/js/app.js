@@ -240,7 +240,13 @@
         } else if (primary === 'reflections' && sub) {
           const ref = SITE_CONTENT.reflections.find(r => `week${r.weekNumber}` === sub || `week0${r.weekNumber}` === sub);
           if (ref) {
-            ReaderModal.openItem('reflection', ref, SITE_CONTENT.reflections);
+            const readerIsOpen = ReaderModal.overlay && ReaderModal.overlay.classList.contains('active');
+            if (readerIsOpen && ReaderModal.currentType === 'reflection') {
+              ReaderModal.openItem('reflection', ref, SITE_CONTENT.reflections);
+            } else {
+              if (readerIsOpen) ReaderModal.close();
+              this.showReflectionWeek(ref.weekNumber);
+            }
           }
         } else if (primary === 'pages' && sub) {
           PagesManager.selectPage(sub);
@@ -276,6 +282,18 @@
 
     navigateTo(route) {
       window.location.hash = route;
+    },
+
+    showReflectionWeek(weekNumber) {
+      ReflectionsManager.selectedWeek = 'All';
+      ReflectionsManager.searchQuery = '';
+      const searchInput = document.getElementById('reflections-search-input');
+      if (searchInput) searchInput.value = '';
+      ReflectionsManager.renderWeekJumpBar();
+      ReflectionsManager.renderReflections();
+      window.requestAnimationFrame(() => {
+        document.getElementById(`reflection-week-${weekNumber}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
     }
   };
 
@@ -367,8 +385,7 @@
 
     getReflectionMatch(make) {
       if (!make) return null;
-      const targetNum = make.reflection ? make.reflection.number : make.weekNumber;
-      return SITE_CONTENT.reflections.find(r => r.weekNumber === targetNum) || null;
+      return SITE_CONTENT.reflections.find(r => r.weekNumber === make.weekNumber) || null;
     },
 
     getMakeHash(make, view) {
@@ -459,9 +476,12 @@
           const crossBtn = document.getElementById('crosslink-to-reflection');
           if (crossBtn && matchRef) {
             crossBtn.addEventListener('click', () => {
+              ReaderModal.close();
               NavigationController.switchTab('reflections', false);
-              ReaderModal.openItem('reflection', matchRef, SITE_CONTENT.reflections);
               window.location.hash = `reflections/week${matchRef.weekNumber}`;
+              if (window.location.hash === `#reflections/week${matchRef.weekNumber}`) {
+                NavigationController.showReflectionWeek(matchRef.weekNumber);
+              }
             });
           }
         } else if (matchRef) {
@@ -474,9 +494,12 @@
           const crossBtn = document.getElementById('crosslink-to-reflection');
           if (crossBtn) {
             crossBtn.addEventListener('click', () => {
+              ReaderModal.close();
               NavigationController.switchTab('reflections', false);
-              ReaderModal.openItem('reflection', matchRef, SITE_CONTENT.reflections);
               window.location.hash = `reflections/week${matchRef.weekNumber}`;
+              if (window.location.hash === `#reflections/week${matchRef.weekNumber}`) {
+                NavigationController.showReflectionWeek(matchRef.weekNumber);
+              }
             });
           }
         } else {
@@ -528,8 +551,7 @@
         }
         if (this.crosslinkEl) {
           const matchMake = SITE_CONTENT.makes.find(m =>
-            m.weekNumber === current.weekNumber ||
-            (m.reflection && m.reflection.number === current.weekNumber)
+            m.weekNumber === current.weekNumber
           );
           if (matchMake) {
             this.crosslinkEl.innerHTML = `
@@ -730,7 +752,7 @@
 
       container.innerHTML = filtered.map(make => {
         const hasReflection = Boolean(make.reflection && make.reflection.markdown);
-        const refNum = hasReflection ? make.reflection.number : make.weekNumber;
+        const refNum = make.weekNumber;
         return `
           <article class="item-card" data-make-id="${make.id}">
             <div class="item-card-top">
@@ -749,6 +771,9 @@
                 ${hasReflection ? `
                   <button class="card-reflection-btn" data-open-make-reflection="${make.id}" title="Read Reflection ${refNum}">
                     📖 Reflect ${refNum}
+                  </button>
+                  <button class="card-reflection-btn" data-open-reflection-tab="${make.weekNumber}" title="Open Week ${make.weekNumber} in the Reflections tab">
+                    Week ${make.weekNumber} Reflection ↗
                   </button>
                 ` : ''}
                 <span class="read-more-btn">
@@ -771,6 +796,19 @@
             if (make) {
               window.location.hash = `makes/${make.id}/reflection`;
               ReaderModal.openItem('make', make, SITE_CONTENT.makes, 'reflection');
+            }
+            return;
+          }
+
+          const reflectionTabBtn = e.target.closest('[data-open-reflection-tab]');
+          if (reflectionTabBtn) {
+            e.stopPropagation();
+            const refNum = Number(reflectionTabBtn.getAttribute('data-open-reflection-tab'));
+            const reflection = SITE_CONTENT.reflections.find(r => r.weekNumber === refNum);
+            if (reflection) {
+              NavigationController.switchTab('reflections', false);
+              ReaderModal.openItem('reflection', reflection, SITE_CONTENT.reflections);
+              window.location.hash = `reflections/week${reflection.weekNumber}`;
             }
             return;
           }
@@ -961,11 +999,10 @@
 
       container.innerHTML = filtered.map(ref => {
         const matchMake = SITE_CONTENT.makes.find(m =>
-          m.weekNumber === ref.weekNumber ||
-          (m.reflection && m.reflection.number === ref.weekNumber)
+          m.weekNumber === ref.weekNumber
         );
         return `
-          <article class="item-card" data-ref-id="week${ref.weekNumber}">
+          <article class="item-card" id="reflection-week-${ref.weekNumber}" data-ref-id="week${ref.weekNumber}">
             <div class="item-card-top">
               <div class="item-card-meta">
                 <span class="week-pill">Week ${String(ref.weekNumber).padStart(2, '0')}</span>
@@ -974,12 +1011,12 @@
               </div>
               <h3 class="item-card-title">${ref.title}</h3>
               <p class="item-card-snippet">${ref.prompt}</p>
+              <h4 class="reflection-inline-heading">Weekly Reflection</h4>
+              <div class="markdown-content reflection-inline-content">${parseMarkdown(ref.markdown)}</div>
             </div>
             <div class="item-card-footer">
               <span class="mini-tag">Prompt Response</span>
-              <span class="read-more-btn">
-                Read Essay →
-              </span>
+              <span class="read-more-btn">Full essay shown above ↑</span>
             </div>
           </article>
         `;
@@ -1000,13 +1037,6 @@
             return;
           }
 
-          const refId = card.getAttribute('data-ref-id');
-          const weekNum = parseInt(refId.replace('week', ''), 10);
-          const ref = SITE_CONTENT.reflections.find(r => r.weekNumber === weekNum);
-          if (ref) {
-            window.location.hash = `reflections/week${ref.weekNumber}`;
-            ReaderModal.openItem('reflection', ref, SITE_CONTENT.reflections);
-          }
         });
       });
     }
