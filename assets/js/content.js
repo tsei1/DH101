@@ -985,7 +985,14 @@ The future of artificial intelligence is not predetermined by computational laws
 
 # Week 1 Reflection: What Counts as Making in the Age of AI?
 
-In the age of AI, making something doesn't necessarily mean creating every part of it yourself. It can mean having an original idea, making creative devisions, and guiding AI to generate content. There should be human interaction. When machines participate in making, we gain access to more creative possibilities, faster production, and the ability to experiment with ideas that might otherwise be difficult to achieve. On the negative end, we may lose personal effort and skill(s), and the experiences that traditionally make creative work meaningful and impressive. When AI does so much of the work, it can become harder to distinguish between human creativity and machine-generated content, making authorship and originality more complicated. There is also a risk that people may become more focused on producing results rather than appreciating the process of learning, experimenting, and developing their own abilities. Ultimately, AI expands how we create, but to be "making" in this age and consider it original, there needs to be some human interaction within the making.`
+In the age of AI, making something doesn't necessarily mean creating every part of it yourself. It can mean having an original idea, making creative devisions, and guiding AI to generate content. There should be human interaction. When machines participate in making, we gain access to more creative possibilities, faster production, and the ability to experiment with ideas that might otherwise be difficult to achieve. On the negative end, we may lose personal effort and skill(s), and the experiences that traditionally make creative work meaningful and impressive. When AI does so much of the work, it can become harder to distinguish between human creativity and machine-generated content, making authorship and originality more complicated. There is also a risk that people may become more focused on producing results rather than appreciating the process of learning, experimenting, and developing their own abilities. Ultimately, AI expands how we create, but to be "making" in this age and consider it original, there needs to be some human interaction within the making. 
+
+## Diving Deeper
+
+- **Why does human involvement matter in creativity?** AI can generate products that meet specific criterias, but it does not understand the personal meaning or intention behind them. Human involvement gives a creation direction and purpose. 
+- **How does AI change the meaning of being a creator?** it shifts creativity from physically producing to developing ideas, guiding processes, and making flexible decisions about the outcome, that don’t even truly represent what you truly want. 
+- **What is lost when AI does most of the work?**   people may miss opportunities to develop their own skills through trial and error. The process of making something can be just as valuable as the final result.
+- **What makes AI assisted work original?** originality depends partly on how much personal thought, intention, and decision making a person contributes, rather than just accepting whatever AI produces. `
     },
     {
       weekNumber: 2,
@@ -997,11 +1004,14 @@ In the age of AI, making something doesn't necessarily mean creating every part 
 
 # Week 2 Reflection: Patterns vs. The Human Condition
 
-AI reduces us to patterns by showing and mirroring many aspects of human behavior and communication. Even though humans are more complicated than the data produced, AI is constantly analyzing and collecting data. It learns how certain demographics interact with it and would curate responses and products based on the recognized patterns humans unconsciously emit. AI takes the similarities between people and understands common human tendencies as well.
+AI reduces us to patterns by showing and mirroring many aspects of human behavior and communication. Even though humans are more complicated than the data produced, AI is constantly analyzing and collecting data. It learns how certain demographics interact with it and would curate responses and products based on the recognized patterns humans unconsciously emit. AI takes the similarities between people and understands common human tendencies as well. We end up being reduced because patterns leave out the individuality and personal meaning humans have. Human identity is shaped by experiences, memories, emotions, and choices that cannot be represented as data. People also change, contradict themselves, and are unpredictable. AI focuses on what we repeatedly do, which turns us into a pattern to continue analyzing. Therefore, AI reduces us to patterns since it treats the data we produce as an adequate representation of who we are rather than the complexities of what it actually means to be human (the things we don't input to its systems). Tools such as GitHub or an AI assistance, for example, ChatGPT would respond back to you the same way you talk to it. If you talk professionally or in slang, it would respond to fit that vibe and curate personal needs off those specific words, phrases, etc that humans use. I've accepted the fact that AI has such a wide range of data on us.
 
-We end up being reduced because patterns leave out the individuality and personal meaning humans have. Human identity is shaped by experiences, memories, emotions, and choices that cannot be represented as data. People also change, contradict themselves, and are unpredictable. AI focuses on what we repeatedly do, which turns us into a pattern to continue analyzing. Therefore, AI reduces us to patterns since it treats the data we produce as an adequate representation of who we are rather than the complexities of what it actually means to be human (the things we don't input to its systems).
+## Diving Deeper
 
-Tools such as GitHub or an AI assistance, for example, ChatGPT would respond back to you the same way you talk to it. If you talk professionally or in slang, it would respond to fit that vibe and curate personal needs off those specific words, phrases, etc that humans use. I've accepted the fact that AI has such a wide range of data on us.`
+- **Why does AI rely on patterns to understand people?** AI identifies repeated behaviors, language, and preferences because that is what it can collect and analyze. This helps it predict what people might want or how people might respond.
+- **How does this affect our understanding of human identity?** It can make people seem more predictable. Data captures what we express through technology but cannot fully represent our experiences, emotions, or reasons behind our decisions.
+- **What happens when AI personalizes its responses?** It creates the impression that it understands us individually, when it may actually be recognizing common patterns in how we communicate.
+- **What is missing from this process?** People are constantly changing and can act differently depending on their circumstances. This shows that human identity cannot be completely understood through data alone.`
     },
     {
       weekNumber: 3,
@@ -1013,11 +1023,14 @@ Tools such as GitHub or an AI assistance, for example, ChatGPT would respond bac
 
 # Week 3 Reflection: Authenticity & Co-Constructed Identity
 
-“Authenticity” when identity is co-constructed with AI means that there is an active choice in being and expressing who you are. That there is originality. Especially in whatever is being input into the AI. Authenticity means that there is still recognition in whatever is original and expressed by a person.
+“Authenticity” when identity is co-constructed with AI means that there is an active choice in being and expressing who you are. That there is originality. Especially in whatever is being input into the AI. Authenticity means that there is still recognition in whatever is original and expressed by a person. Identity is not always created by ourselves alone. Outside sources contribute to the making of each and every individual’s identity: family, culture, education, and technology influence how we think about ourselves. Co-constructing identity with AI is just an influence on ones-self and a change in relationships that help build an identity. We can still be authentic when being co-constructed with AI because there is still an aspect of using our own thinking and biases when interacting with AI. If an output still represents what a person believes and follows their choices, there is still an aspect of authenticity. Therefore, authenticity is less about creating with AI and more about maintaining autonomy (of thoughts and decisions). AI only acts as a tool for discovery.
 
-Identity is not always created by ourselves alone. Outside sources contribute to the making of each and every individual’s identity: family, culture, education, and technology influence how we think about ourselves. Co-constructing identity with AI is just an influence on ones-self and a change in relationships that help build an identity.
+## Diving Deeper
 
-We can still be authentic when being co-constructed with AI because there is still an aspect of using our own thinking and biases when interacting with AI. If an output still represents what a person believes and follows their choices, there is still an aspect of authenticity. Therefore, authenticity is less about creating with AI and more about maintaining autonomy (of thoughts and decisions). AI only acts as a tool for discovery.`
+- **Why is AI better understood as a tool?** Stories often come from individual experiences, imagination, and perspectives. AI can help develop these ideas, but it cannot fully reproduce the personal meaning behind them.
+- **How does AI influence the original vision?** It interprets prompts based on its training and may introduce details or ideas that the creator never intended. This can make the final story different from what the person originally imagined.
+- **What is the difference between a tool and a collaborator?** A tool helps someone carry out an existing vision, while a collaborator contributes ideas that influence the direction of the work. AI can do both, depending on how it is used.
+- **What did Make 3 reveal about creative control?** AI could visually develop and simplify the ideas provided, but its interpretations did not always match the intended vision. This showed that using AI still requires human judgment and revision.`
     },
     {
       weekNumber: 4,
@@ -1029,11 +1042,14 @@ We can still be authentic when being co-constructed with AI because there is sti
 
 # Week 4 Reflection: Comic and Storytelling
 
-In my opinion, AI is a tool in storytelling because it is a good resource for editing personal ideas. To me, storytelling comes from imagination and original ideas that you, as a person, have. AI is not able to exactly/fully replicate a human's personal vision for a story since it is made up by an individual (and each individual has a different way of thinking). AI is used as a tool to help further develop stories, but having it create the story may go against your own imagination.
+In my opinion, AI is a tool in storytelling because it is a good resource for editing personal ideas. To me, storytelling comes from imagination and original ideas that you, as a person, have. AI is not able to exactly/fully replicate a human's personal vision for a story since it is made up by an individual (and each individual has a different way of thinking). AI is used as a tool to help further develop stories, but having it create the story may go against your own imagination. For AI to be a collaborator, it would have to help you come up with ideas and then build off combined prompts for an output. AI being a tool is similar to being a collaborator, but without the auto-generated ideas it produces for you. As I learned in Make 3, AI only knows what to output based on my description, yet it would also come up with its own depiction of certain panels. This made it clear to me that it is only used as a tool to visually create my ideas and even condense them down to something more concise. There will always be a collaboration aspect of AI because you are using it, but I still think that having it as a collaborator means having unintentional biases input into the work and your own personal ideas will not be fully reflected. If AI is used as a tool, it will be more specific to your own ideas and will leave more originality in the final output. 
 
-For AI to be a collaborator, it would have to help you come up with ideas and then build off combined prompts for an output. AI being a tool is similar to being a collaborator, but without the auto-generated ideas it produces for you. As I learned in Make 3, AI only knows what to output based on my description, yet it would also come up with its own depiction of certain panels. This made it clear to me that it is only used as a tool to visually create my ideas and even condense them down to something more concise.
+## Diving Deeper
 
-There will always be a collaboration aspect of AI because you are using it, but I still think that having it as a collaborator means having unintentional biases input into the work and your own personal ideas will not be fully reflected. If AI is used as a tool, it will be more specific to your own ideas and will leave more originality in the final output.`
+- **Why is AI better understood as a tool in personal storytelling?** Stories often come from individual experiences, imagination, and perspectives. AI can help develop these ideas, but it cannot fully reproduce the personal meaning behind them.
+- **How does AI influence the original vision?** It interprets prompts based on its training and may introduce details or ideas that the creator never intended. This can make the final story different from what the person originally imagined.
+- **What is the difference between a tool and a collaborator?** A tool helps someone carry out an existing vision, while a collaborator contributes ideas that influence the direction of the work. AI can do both, depending on how it is used.
+- **What did Make 3 reveal about creative control?** AI could visually develop and simplify the ideas provided, but its interpretations did not always match the intended vision. This showed that using AI still requires human judgment and revision.`
     },
     {
       weekNumber: 5,
@@ -1045,9 +1061,14 @@ There will always be a collaboration aspect of AI because you are using it, but 
 
 # Week 5 Reflection: GIF & Remix Culture
 
-AI makes remixing so powerful and automated that we have to reconsider where we draw the boundary between using a tool creatively and having the tool create for us. With traditional art, when a person creates a work, the person is the author. With AI, it can become that a human idea becomes a generated output then edits, leading to the final work.
+AI makes remixing so powerful and automated that we have to reconsider where we draw the boundary between using a tool creatively and having the tool create for us. With traditional art, when a person creates a work, the person is the author. With AI, it can become that a human idea becomes a generated output then edits, leading to the final work. AI dramatically expands the process of context and authorship because of the difference in scale and automation. Humans must make contributions to own art. This connects to what digital creativity is and the difference between using AI as a tool and delegating a creation to AI. Because AI performs transformations and creations itself, it forces us to reconsider how much human intentions necessary for something to count as genuinely authored. Therefore, ownership of AI-made art is dependent on whether AI was being used as a tool or not.
 
-AI dramatically expands the process of context and authorship because of the difference in scale and automation. Humans must make contributions to own art. This connects to what digital creativity is and the difference between using AI as a tool and delegating a creation to AI. Because AI performs transformations and creations itself, it forces us to reconsider how much human intentions necessary for something to count as genuinely authored. Therefore, ownership of AI-made art is dependent on whether AI was being used as a tool or not.`
+## Diving Deeper
+
+- **Why is authorship more complicated with AI?** Traditional creative work usually has a clear creator, but AI introduces another source of contribution between the original idea and the final product.
+- **How much human involvement is necessary to claim something as your own?** Having an idea alone may not represent much creative involvement if AI makes nearly all the decisions. The creator's choices, edits, and direction help establish their contribution.
+- **What is the difference between using AI and delegating creativity to it?** Using AI means actively guiding and shaping the result, while delegating means allowing it to make most of the creative decisions independently.
+- **What does this reveal about ownership?** Ownership should consider more than who generated the final image or text. It should also consider who contributed the original ideas, made meaningful decisions, and shaped the final result.`
     },
     {
       weekNumber: 6,
@@ -1059,11 +1080,14 @@ AI dramatically expands the process of context and authorship because of the dif
 
 # Week 6 Reflection: Reading Literature with Machines
 
-When we ask machines/different AI tools to “read” literature for us, we lose the aspect of human thinking and connection to the real world and real experiences. This assignment made me realize that we also lose emotion and imagination in analysis. Machines may reduce literature to numbers and patterns instead of meaning (as shown by Voyant). Other people created original works of literature, and using a machine may take away from the purpose of having humanly-created works of writing: to interpret and find the deeper meaning of the work based on one’s personal thoughts and experiences.
+When we ask machines/different AI tools to “read” literature for us, we lose the aspect of human thinking and connection to the real world and real experiences. This assignment made me realize that we also lose emotion and imagination in analysis. Machines may reduce literature to numbers and patterns instead of meaning (as shown by Voyant). Other people created original works of literature, and using a machine may take away from the purpose of having humanly-created works of writing: to interpret and find the deeper meaning of the work based on one’s personal thoughts and experiences. Literature is subjective. A lot of times, its meaning comes from human interpretation based on cultural perspectives and social experiences that machines do not have. Not only do we think less critically, but machines may make literature become less emotional because they are not connecting it to their own feelings like humans tend to do. On the other hand, we gain deeper insight on certain aspects we might’ve missed. Machines can analyze literature quickly and efficiently, compare and contrast, provide different perspectives, and can assist us in understanding and finding patterns that humans may overlook. Machines are way more efficient than humans and could provide analysis with less bias as well.
 
-Literature is subjective. A lot of times, its meaning comes from human interpretation based on cultural perspectives and social experiences that machines do not have. Not only do we think less critically, but machines may make literature become less emotional because they are not connecting it to their own feelings like humans tend to do.
+## Diving Deeper
 
-On the other hand, we gain deeper insight on certain aspects we might’ve missed. Machines can analyze literature quickly and efficiently, compare and contrast, provide different perspectives, and can assist us in understanding and finding patterns that humans may overlook. Machines are way more efficient than humans and could provide analysis with less bias as well.`
+- **Why is human interpretation important in literature?** Literature often explores emotions, relationships, and experiences that readers understand differently depending on their own lives. Personal interpretation allows people to connect with meanings that cannot always be measured.
+- **What can machines reveal that humans might overlook?** Tools like Voyant can identify patterns in language and word frequency that may be difficult to recognize through regular reading. This can introduce new ways of understanding a text.
+- **Can efficiency replace emotional understanding?** AI can help organize and compare information, but recognizing a pattern is different from understanding why a particular passage matters to someone.
+- **What is the most important balance?** AI should support literary analysis rather than replace personal interpretation. The strongest understanding comes from combining observable patterns with human thought and experience.`
     },
     {
       weekNumber: 7,
@@ -1075,11 +1099,15 @@ On the other hand, we gain deeper insight on certain aspects we might’ve misse
 
 # Week 7 Reflection: Global Geographies of AI Infrastructure
 
-AI reshapes global geographies of power, labor, and environment because it has so much influence on where technology is developed, who controls it, where people work, and which communities and environments suffer and benefit from it. AI seems like something that exists only and mostly online, but underneath the surface, it is a tool that greatly depends on physical resources, human workers, and data centers all around the world.
+AI reshapes global geographies of power, labor, and environment because it has so much influence on where technology is developed, who controls it, where people work, and which communities and environments suffer and benefit from it. AI seems like something that exists only and mostly online, but underneath the surface, it is a tool that greatly depends on physical resources, human workers, and data centers all around the world. For example, a company headquartered in the U.S. might develop an AI system using tools and resources that would be manufactured in China. There is a global network in which different places contribute resources but do not necessarily receive equal economic benefit or decision-making power because the connection (corporate headquarters) between human interactions and the internal side of AI is located somewhere else. This also shows how wealthy countries have advantages. In terms of labor, AI is something that is growing so fast that it changes employment. It automates tasks, changes existing jobs, and leads to many inequalities in the job market. This connects to the cost of AI on the environment. Not only does AI require more human support behind the scenes in gathering materials and feeding it information, but it requires large amounts of electricity, water, and overall physical resources. Data centers use powerful computers and systems to train and operate the AI systems and keep them running. Growing demand for AI can increase pressure on local electricity grids and water supply (especially in areas that might already experience shortages). One more thing is that the environmental costs are very unevenly distributed. Communities near data centers and mining operations may experience more local environmental impacts while the benefits of AI are enjoyed by people farther away. 
 
-For example, a company headquartered in the U.S. might develop an AI system using tools and resources that would be manufactured in China. There is a global network in which different places contribute resources but do not necessarily receive equal economic benefit or decision-making power because the connection (corporate headquarters) between human interactions and the internal side of AI is located somewhere else. This also shows how wealthy countries have advantages.
+## Diving Deeper
 
-In terms of labor, AI is something that is growing so fast that it changes employment. It automates tasks, changes existing jobs, and leads to many inequalities in the job market. This connects to the cost of AI on the environment. Not only does AI require more human support behind the scenes in gathering materials and feeding it information, but it requires large amounts of electricity, water, and overall physical resources. Data centers use powerful computers and systems to train and operate the AI systems and keep them running. Growing demand for AI can increase pressure on local electricity grids and water supply (especially in areas that might already experience shortages). One more thing is that the environmental costs are very unevenly distributed. Communities near data centers and mining operations may experience more local environmental impacts while the benefits of AI are enjoyed by people farther away.`
+- **Why is AI more than just an online technology?** AI depends on physical infrastructure, including data centers, electricity, water, minerals, and human labor. This reveals that digital technology has real-world costs.
+- **How does AI create unequal relationships between countries?** Different countries contribute resources, manufacturing, and labor, but the companies controlling AI receive most of the economic benefits. This creates an imbalance between those who support the technology and who profits from it.
+- **Who benefits and who carries the costs?** Technology companies and users gain access to AI, while communities near mining operations and data centers may experience the environmental pressures.
+- **Why does location matter in understanding AI?** Where resources are extracted, technology is manufactured, and data centers operate determines which communities experience the greatest effects.
+- **What does this reveal about technological progress?** Progress in one part of the world can depend on resources and labor from another. Understanding AI requires looking beyond the companies developing it and examining the global systems supporting it.`
     },
     {
       weekNumber: 8,
@@ -1091,13 +1119,14 @@ In terms of labor, AI is something that is growing so fast that it changes emplo
 
 # Week 8 Reflection: Networks of Knowledge & Power
 
-AI networks involve many people and resources but they are not equally visible. On the surface, people usually see the large tech companies, engineers, and AI tools instead of the people and resources behind them. For example, AI depends on workers who review and feed data to train the algorithms. It also depends on artwork, writing, and other information that is curated by humans. In addition, AI required data centers, electricity, water, and other natural resources to operate. These parts are often more invisible.
+AI networks involve many people and resources but they are not equally visible. On the surface, people usually see the large tech companies, engineers, and AI tools instead of the people and resources behind them. For example, AI depends on workers who review and feed data to train the algorithms. It also depends on artwork, writing, and other information that is curated by humans. In addition, AI required data centers, electricity, water, and other natural resources to operate. These parts are often more invisible. Visualization can help reveal these hidden connections by showing how data, workers, companies, and resources are connected. You get to see which companies and countries have the most power, the type of labor behind AI creation, etc. This helps us understand who contributes and benefits from AI. However, visualization can also hide important information/details depending on the focus. An example where visualization obscures power is that if there is more focus on the creation of batteries and chips like CPUs or GPUs, there is less focus on the companies and mining aspect; like how the lithium for batteries is extracted from the ground and what companies from what countries control it. In Chile, the mines are controlled by multiple joint countries and most economic revenue goes to them (companies like Mitsubishi). Another example would be in my own AI networking map. My focus was on the process from mine to the community. This blurs the line of economic aspects and affects that AI has. Therefore, it is important to look beyond what is immediately visible through visualization because it can help us understand AI networks on a deeper level since the way AI is presented can influence how people understand and judge the technology.
 
-Visualization can help reveal these hidden connections by showing how data, workers, companies, and resources are connected. You get to see which companies and countries have the most power, the type of labor behind AI creation, etc. This helps us understand who contributes and benefits from AI.
+## Diving Deeper
 
-However, visualization can also hide important information/details depending on the focus. An example where visualization obscures power is that if there is more focus on the creation of batteries and chips like CPUs or GPUs, there is less focus on the companies and mining aspect; like how the lithium for batteries is extracted from the ground and what companies from what countries control it. In Chile, the mines are controlled by multiple joint countries and most economic revenue goes to them (companies like Mitsubishi). Another example would be in my own AI networking map. My focus was on the process from mine to the community. This blurs the line of economic aspects and affects that AI has.
-
-Therefore, it is important to look beyond what is immediately visible through visualization because it can help us understand AI networks on a deeper level since the way AI is presented can influence how people understand and judge the technology.`
+- **Why are some contributors to AI more visible than others?** Large technology companies and engineers receive public attention because they are associated with innovation. Meanwhile, workers, mining operations, and resource suppliers receive less recognition.
+- **How can visualization reveal hidden power structures?** Mapping connections between companies, workers, countries, and resources makes it easier to see who controls AI and who contributes to its development.
+- **How can visualization also hide information?** A map only presents the information its creator chooses to include. Focusing on technology and infrastructure leaves out economic control, working conditions, and the communities affected.
+- **What did my own AI network map reveal?** Focusing on the process from mining to communities helped show the physical connections behind AI, but it also limited how much attention was given to the other relationships between companies and countries.`
     },
     {
       weekNumber: 9,
@@ -1109,11 +1138,14 @@ Therefore, it is important to look beyond what is immediately visible through vi
 
 # Week 9 Reflection: Creativity in Endless Generation
 
-Because AI can generate endlessly, creativity is more than just producing something new or visually appealing. It means having an original idea, experimenting with different possibilities, and making decisions about what you want to create. Even though AI can generate endless images, not every result represents what someone actually imagines. This shows how important human creativity and input is in terms of art.
+Because AI can generate endlessly, creativity is more than just producing something new or visually appealing. It means having an original idea, experimenting with different possibilities, and making decisions about what you want to create. Even though AI can generate endless images, not every result represents what someone actually imagines. This shows how important human creativity and input is in terms of art. In generative work, humans come up with original ideas and pave the direction it should go. In my project, for example, I imagined a medieval kingdom in the clouds and decided what elements to include, what vibe there should be, etc. I also made decisions on changing the perspective, lighting, and overall atmosphere to get it as close to my imagination as possible. Like I introduced a balcony perspective because I wanted the world to feel smaller and the viewer feel more like they are in it. These decisions came from my own imagination, rather than AI dividing everything independently. My experience building this was interesting because I could see how the simplest instruction on a change could produce a completely different image. I started with a very basic idea and told it to change simple things, but the AI still went ahead and changed more. I had control over the direction of where the images would go, but not complete control over the final results. I could decide what I wanted to change, what I wanted to include, but AI sometimes interpreted my prompts differently than I intended and it would add details I didn’t ask for. And even if I were to be specific, the way that I interpret my description of my vision is very different from how the AI or someone else may view it. This made me struggle because I didn’t know how to make the AI produce what I wanted it to. 
 
-In generative work, humans come up with original ideas and pave the direction it should go. In my project, for example, I imagined a medieval kingdom in the clouds and decided what elements to include, what vibe there should be, etc. I also made decisions on changing the perspective, lighting, and overall atmosphere to get it as close to my imagination as possible. Like I introduced a balcony perspective because I wanted the world to feel smaller and the viewer feel more like they are in it. These decisions came from my own imagination, rather than AI dividing everything independently.
+## Diving Deeper
 
-My experience building this was interesting because I could see how the simplest instruction on a change could produce a completely different image. I started with a very basic idea and told it to change simple things, but the AI still went ahead and changed more. I had control over the direction of where the images would go, but not complete control over the final results. I could decide what I wanted to change, what I wanted to include, but AI sometimes interpreted my prompts differently than I intended and it would add details I didn’t ask for. And even if I were to be specific, the way that I interpret my description of my vision is very different from how the AI or someone else may view it. This made me struggle because I didn’t know how to make the AI produce what I wanted it to.`
+- **How did human decisions shape my medieval kingdom project?** I decided on the setting, atmosphere, perspective, and lighting. For example, choosing a balcony perspective helped create the feeling of looking into another world.
+- **Why was it difficult to get the exact result I imagined?** AI interpreted descriptions differently than intended and sometimes changed details beyond the requested adjustments. This revealed the difference between imagining something and translating that imagination into instructions.
+- **How much control does a person actually have?** The creator controls the direction through prompts and selections, but AI still influences the final appearance. Creativity becomes a process of negotiating between personal intention and machine interpretation.
+- **What does this teach us about human creativity?** The human role involves recognizing what is missing, deciding what works, and developing a vision through experimentation.`
     },
     {
       weekNumber: 10,
@@ -1125,11 +1157,15 @@ My experience building this was interesting because I could see how the simplest
 
 # Week 10 Reflection: Games and Play
 
-AI changes our relationship to play, rules, and narrative by making games more interactive and adaptable. In terms of playing games, traditionally, games follow rules created by developers, and players make choices within those boundaries. However, with how extensive AI can be and having it in hand, AI changes how these rules work by allowing games to respond to players actions, adjust difficulty, and create new challenges.
+AI changes our relationship to play, rules, and narrative by making games more interactive and adaptable. In terms of playing games, traditionally, games follow rules created by developers, and players make choices within those boundaries. However, with how extensive AI can be and having it in hand, AI changes how these rules work by allowing games to respond to players actions, adjust difficulty, and create new challenges. AI can make games more personalized because it stores patterns and data to make future decisions. Players can interact with AI and will respond differently because there is a blurred line between what is and is not allowed in game rules. This makes games feel less predictable. This also changes the player's relationship with control because the game no longer has restrictive boundaries. Therefore, AI changes our relationship to games by not making players out to always follow a predetermined story and more like participants that shape the gaming experience. It also raises questions about who has control over a game: the developer, player, or is it fully AI, and what boundaries can AI produce? Play becomes less predictable because the interactions change completely when AI is implemented into gaming. Additionally, when AI is implemented, there begins a question of originality within creativity. It makes me wonder if the thing that is creating the game is truly AI because it is the one doing things its own way and interpretations while humans are the ones adjusting and working with it. Yes, we try to get results from AI that meet our expectations, but if we are the ones always changing our thoughts and phrasing, does that mean we are the ones creating it when we conform to AI interpretation? AI has infinite possibilities and can help with tuning one's imagination and making it reality, but can also limit our creativity because we have to work with what is given to us, not using our own creative interpretations. 
 
-AI can make games more personalized because it stores patterns and data to make future decisions. Players can interact with AI and will respond differently because there is a blurred line between what is and is not allowed in game rules. This makes games feel less predictable. This also changes the player's relationship with control because the game no longer has restrictive boundaries. Therefore, AI changes our relationship to games by not making players out to always follow a predetermined story and more like participants that shape the gaming experience.
+## Diving Deeper
 
-It also raises questions about who has control over a game: the developer, player, or is it fully AI, and what boundaries can AI produce? Play becomes less predictable because the interactions change completely when AI is implemented into gaming. Additionally, when AI is implemented, there begins a question of originality within creativity. It makes me wonder if the thing that is creating the game is truly AI because it is the one doing things its own way and interpretations while humans are the ones adjusting and working with it. Yes, we try to get results from AI that meet our expectations, but if we are the ones always changing our thoughts and phrasing, does that mean we are the ones creating it when we conform to AI interpretation? AI has infinite possibilities and can help with tuning one's imagination and making it reality, but can also limit our creativity because we have to work with what is given to us, not using our own creative interpretations.`
+- **Why does AI make games less predictable?** Traditional games generally follow established rules and storylines, while AI can respond to individual choices and create different interactions.
+- **How does this change the player's role?** Players become more involved in shaping the experience instead of simply following a storyline designed in advance.
+- **Who has control when AI participates in a game?** Developers establish the original boundaries, players make choices, and AI interprets those choices. This creates a shared form of control that becomes difficult to define.
+- **Can AI expand creativity while also limiting it?** Yes, AI provides new possibilities, but players may have to adjust their ideas to fit what the system can understand and generate.
+- **What happens when humans adapt to AI instead of the other way around?** This raises an important question about creative freedom. If people constantly change their ideas to satisfy the technology, the tool may begin shaping their imagination rather than simply supporting it.`
     },
     {
       weekNumber: 11,
@@ -1141,9 +1177,14 @@ It also raises questions about who has control over a game: the developer, playe
 
 # Week 11 Reflection: AI & Labor (Content Moderation)
 
-Behind AI is thousands of human workers who help make those systems function. Content moderators and outsourced workers review harmful material, organize information, and help train and improve AI systems. Many of these workers are employed through third-party companies often in the Philippines and India. Although their work is essential, they frequently remain hidden from the people using these technologies.
+Behind AI is thousands of human workers who help make those systems function. Content moderators and outsourced workers review harmful material, organize information, and help train and improve AI systems. Many of these workers are employed through third-party companies often in the Philippines and India. Although their work is essential, they frequently remain hidden from the people using these technologies. Meanwhile, large tech companies and social media platforms benefit financially from those people’s labor. They have guard-rails and improved products that are very visible from the surface. Outsourcing companies also earn money by providing these services and labor. This creates an imbalance. Workers perform the difficult and often overlooked labor, while larger companies receive the recognition and financial benefits. Ultimately, AI is not independent. It relies on human labor whose contributions are essential, yet undervalued.
 
-Meanwhile, large tech companies and social media platforms benefit financially from those people’s labor. They have guard-rails and improved products that are very visible from the surface. Outsourcing companies also earn money by providing these services and labor. This creates an imbalance. Workers perform the difficult and often overlooked labor, while larger companies receive the recognition and financial benefits. Ultimately, AI is not independent. It relies on human labor whose contributions are essential, yet undervalued.`
+## Diving Deeper
+
+- **Why is AI not truly independent?** AI systems require people to organize information, review content, identify harmful material, and improve their performance. Their ability to function depends on human work that is often hidden
+- **How does outsourcing affect the recognition workers receive?** Companies can benefit from workers in other countries without making their contributions visible to users. This creates a separation between the people doing the work and the companies receiving recognition
+- **Why does this create an imbalance of power?** Workers perform essential tasks but may have less control over the technology and receive less recognition than the companies benefiting from their labor.
+- **What should we reconsider?** When evaluating AI, we should consider not only what the technology can accomplish but also the people whose work makes those accomplishments possible.`
     },
     {
       weekNumber: 12,
@@ -1155,9 +1196,14 @@ Meanwhile, large tech companies and social media platforms benefit financially f
 
 # Week 12 Reflection: AI & Ecology (Carbon Footprint)
 
-Currently, I don't think AI is sustainable. It comes with significant environmental costs and requires large amounts of electricity and energy to train and operate models along with other natural resources to power data centers and keep them running. And since AI is becoming more popular, these demands increase and that puts more pressure on the environment.
+Currently, I don't think AI is sustainable. It comes with significant environmental costs and requires large amounts of electricity and energy to train and operate models along with other natural resources to power data centers and keep them running. And since AI is becoming more popular, these demands increase and that puts more pressure on the environment. AI has benefits since it is convenient, easy to use, and useful for education, research, and solving problems. This creates the trade-off. I think some environmental costs are reasonable when AI is being used for important purposes. However, using large amounts of electricity, energy, and water just to generate unnecessary content that a simpler search engine can help with is harder to justify. We need to prioritize the environment over constant technological progress. Make AI more sustainable and find a way to stop harming the environment, then we can accept its effects a bit more.
 
-AI has benefits since it is convenient, easy to use, and useful for education, research, and solving problems. This creates the trade-off. I think some environmental costs are reasonable when AI is being used for important purposes. However, using large amounts of electricity, energy, and water just to generate unnecessary content that a simpler search engine can help with is harder to justify. We need to prioritize the environment over constant technological progress. Make AI more sustainable and find a way to stop harming the environment, then we can accept its effects a bit more.`
+## Diving Deeper
+
+- **Why is AI's environmental impact important?** AI requires electricity, water, and physical resources to operate. As demand increases, these requirements can place additional pressure on the environment.
+- **Where should we draw the line?** Not every use of AI provides enough value to justify its environmental impact. We should consider whether a task actually requires AI or whether an alternative would work.
+- **Can technological progress happen without environmental harm?** It requires companies to improve efficiency, reduce resource consumption, and consider the communities affected by their infrastructure
+- **What does this reveal about responsibility?** Convenience should not automatically be treated as more important than environmental protection. Technological development needs to consider long-term consequences rather than focusing only on the result.`
     },
     {
       weekNumber: 13,
@@ -1169,7 +1215,14 @@ AI has benefits since it is convenient, easy to use, and useful for education, r
 
 # Week 13 Reflection: Futures of AI & Humanity
 
-I imagined AI futures as somewhere in between utopian and dystopian because it has the potential to make everyday life easier, but can also create concerns if it is used in the wrong ways. It already creates concerns about job displacement, misinformation, privacy, and how much control we, as humans, give to technology. I don’t think it’ll create a completely terrible future though. Its impact depends on how we choose to develop, train, and use it. Humans’ excitement about AI reflects our desire for progress and convenience and new possibilities. At the same time, our fears reflect concerns about losing control, becoming too dependent on technology, and etc. The way we imagine the AI future obviously depends on how we use it in a responsible way. Therefore, I think that the future would be in between utopian and dystopian because it is dependent on how we regulate the dangers and benefits that come with technology.`
+I imagined AI futures as somewhere in between utopian and dystopian because it has the potential to make everyday life easier, but can also create concerns if it is used in the wrong ways. It already creates concerns about job displacement, misinformation, privacy, and how much control we, as humans, give to technology. I don’t think it’ll create a completely terrible future though. Its impact depends on how we choose to develop, train, and use it. Humans’ excitement about AI reflects our desire for progress and convenience and new possibilities. At the same time, our fears reflect concerns about losing control, becoming too dependent on technology, and etc. The way we imagine the AI future obviously depends on how we use it in a responsible way. Therefore, I think that the future would be in between utopian and dystopian because it is dependent on how we regulate the dangers and benefits that come with technology.
+
+## Diving Deeper
+
+- **Why is the future of AI difficult to predict?** AI has the potential to improve everyday life, but its effects depend on how people develop, regulate, and use it
+- **How do our hopes and fears reflect society today?** Our excitement reflects a desire for convenience, progress, and new possibilities. Our concerns about privacy, misinformation, and job displacement reflect fears about losing control over technology.
+- **Can AI create a better future without creating new problems?** Its benefits may come with trade-offs, meaning that improving one part of society could create challenges somewhere else. 
+- **What is the biggest lesson about imagining AI futures?** The future is not something technology determines on its own. It reflects the decisions people make today, including what they prioritize, what risks they accept, and what they choose to protect.`
     }
   ],
 
@@ -1295,62 +1348,3 @@ I imagined AI futures as somewhere in between utopian and dystopian because it h
     }
   ]
 };
-
-// Keep the supplied deeper-dive notes directly beneath each reflection.
-const REFLECTION_DIVING_DEEPER = {
-  1: [
-    ["Why does human involvement matter in creativity?", "AI can generate products that meet specific criterias, but it does not understand the personal meaning or intention behind them. Human involvement gives a creation direction and purpose."],
-    ["How does AI change the meaning of being a creator?", "It shifts creativity from physically producing to developing ideas, guiding processes, and making flexible decisions about the outcome, that don’t even truly represent what you truly want."],
-    ["What is lost when AI does most of the work?", "People may miss opportunities to develop their own skills through trial and error. The process of making something can be just as valuable as the final result."],
-    ["What makes AI assisted work original?", "Originality depends partly on how much personal thought, intention, and decision making a person contributes, rather than just accepting whatever AI produces."]
-  ],
-  2: [
-    ["Why does AI rely on patterns to understand people?", "AI identifies repeated behaviors, language, and preferences because that is what it can collect and analyze. This helps it predict what people might want or how people might respond."],
-    ["How does this affect our understanding of human identity?", "It can make people seem more predictable. Data captures what we express through technology but cannot fully represent our experiences, emotions, or reasons behind our decisions."],
-    ["What happens when AI personalizes its responses?", "It creates the impression that it understands us individually, when it may actually be recognizing common patterns in how we communicate."],
-    ["What is missing from this process?", "People are constantly changing and can act differently depending on their circumstances. This shows that human identity cannot be completely understood through data alone."]
-  ],
-  3: [
-    ["Why is AI better understood as a tool?", "Stories often come from individual experiences, imagination, and perspectives. AI can help develop these ideas, but it cannot fully reproduce the personal meaning behind them."],
-    ["How does AI influence the original vision?", "It interprets prompts based on its training and may introduce details or ideas that the creator never intended. This can make the final story different from what the person originally imagined."],
-    ["What is the difference between a tool and a collaborator?", "A tool helps someone carry out an existing vision, while a collaborator contributes ideas that influence the direction of the work. AI can do both, depending on how it is used."],
-    ["What did Make 3 reveal about creative control?", "AI could visually develop and simplify the ideas provided, but its interpretations did not always match the intended vision. This showed that using AI still requires human judgment and revision."]
-  ],
-  4: [
-    ["Why is AI better understood as a tool in personal storytelling?", "Stories often come from individual experiences, imagination, and perspectives. AI can help develop these ideas, but it cannot fully reproduce the personal meaning behind them."],
-    ["How does AI influence the original vision?", "It interprets prompts based on its training and may introduce details or ideas that the creator never intended. This can make the final story different from what the person originally imagined."],
-    ["What is the difference between a tool and a collaborator?", "A tool helps someone carry out an existing vision, while a collaborator contributes ideas that influence the direction of the work. AI can do both, depending on how it is used."],
-    ["What did Make 3 reveal about creative control?", "AI could visually develop and simplify the ideas provided, but its interpretations did not always match the intended vision. This showed that using AI still requires human judgment and revision."]
-  ],
-  5: [
-    ["Why is authorship more complicated with AI?", "Traditional creative work usually has a clear creator, but AI introduces another source of contribution between the original idea and the final product."],
-    ["How much human involvement is necessary to claim something as your own?", "Having an idea alone may not represent much creative involvement if AI makes nearly all the decisions. The creator's choices, edits, and direction help establish their contribution."],
-    ["What is the difference between using AI and delegating creativity to it?", "Using AI means actively guiding and shaping the result, while delegating means allowing it to make most of the creative decisions independently."],
-    ["What does this reveal about ownership?", "Ownership should consider more than who generated the final image or text. It should also consider who contributed the original ideas, made meaningful decisions, and shaped the final result."]
-  ],
-  6: [
-    ["Why is human interpretation important in literature?", "Literature often explores emotions, relationships, and experiences that readers understand differently depending on their own lives. Personal interpretation allows people to connect with meanings that cannot always be measured."],
-    ["What can machines reveal that humans might overlook?", "Tools like Voyant can identify patterns in language and word frequency that may be difficult to recognize through regular reading. This can introduce new ways of understanding a text."],
-    ["Can efficiency replace emotional understanding?", "AI can help organize and compare information, but recognizing a pattern is different from understanding why a particular passage matters to someone."],
-    ["What is the most important balance?", "AI should support literary analysis rather than replace personal interpretation. The strongest understanding comes from combining observable patterns with human thought and experience."]
-  ],
-  7: [
-    ["Why is AI more than just an online technology?", "AI depends on physical infrastructure, including data centers, electricity, water, minerals, and human labor. This reveals that digital technology has real-world costs."],
-    ["How does AI create unequal relationships between countries?", "Different countries contribute resources, manufacturing, and labor, but the companies controlling AI receive most of the economic benefits. This creates an imbalance between those who support the technology and who profits from it."],
-    ["Who benefits and who carries the costs?", "Technology companies and users gain access to AI, while communities near mining operations and data centers may experience the environmental pressures."],
-    ["Why does location matter in understanding AI?", "Where resources are extracted, technology is manufactured, and data centers operate determines which communities experience the greatest effects."],
-    ["What does this reveal about technological progress?", "Progress in one part of the world can depend on resources and labor from another. Understanding AI requires looking beyond the companies developing it and examining the global systems supporting it."]
-  ]
-};
-
-SITE_CONTENT.reflections.forEach(reflection => {
-  const questions = REFLECTION_DIVING_DEEPER[reflection.weekNumber];
-  if (!questions) {
-    if (reflection.weekNumber >= 8 && reflection.weekNumber <= 13) {
-      reflection.markdown += `\n\n## Diving Deeper`;
-    }
-    return;
-  }
-  reflection.markdown += `\n\n## Diving Deeper\n\n${questions.map(([question, answer]) => `- **${question}** ${answer}`).join('\n')}`;
-});
-
