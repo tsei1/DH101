@@ -185,7 +185,7 @@
   // Navigation & Tab Controller
   // --------------------------------------------------------------------------
   const NavigationController = {
-    tabs: ['overview', 'makes', 'pages', 'reflections', 'cv', 'how-i-use-ai'],
+    tabs: ['overview', 'makes', 'pages', 'reflections', 'cv', 'how-i-use-ai', 'course-takeaways'],
     currentTab: 'overview',
 
     init() {

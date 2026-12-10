@@ -1288,6 +1288,11 @@ main {
   object-fit: contain;
 }
 
+.course-takeaways-content .takeaway-intro,
+.course-takeaways-content .takeaway-lines {
+  text-align: center;
+}
+
 .markdown-content ul, 
 .markdown-content ol {
   margin-bottom: 1.35rem;
